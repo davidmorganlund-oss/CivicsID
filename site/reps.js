@@ -33,6 +33,7 @@
   var S = {
     en: {
       seat: 'Seat ', district: 'District ', website: 'Website', official: 'Official website', clerk: 'No city website: how to reach the city clerk',
+      emHeading: 'Emergency management', emAlerts: 'Sign up for emergency alerts', emZones: 'Find your evacuation zone', em911: 'In a life-threatening emergency, call 911.', emEn: '',
       boards: 'Boards and committees', commissionersLink: 'Commissioners (they appoint board members)', meetings: 'Meetings and agendas',
       mayor: 'Mayor', source: 'Source', mayorPage: 'Mayor’s page', council: 'City council members',
       commissioners: 'County Commissioners', noCommissioners: 'No commissioners listed.',
@@ -72,6 +73,7 @@
     },
     es: {
       seat: 'Escaño ', district: 'Distrito ', website: 'Sitio web', official: 'Sitio web oficial', clerk: 'La ciudad no tiene sitio web: cómo comunicarse con el secretario municipal',
+      emHeading: 'Manejo de emergencias', emAlerts: 'Inscríbase para recibir alertas de emergencia', emZones: 'Encuentre su zona de evacuación', em911: 'En una emergencia que ponga en peligro la vida, llame al 911.', emEn: ' (en inglés)',
       boards: 'Juntas y comités', commissionersLink: 'Comisionados (nombran a los miembros de las juntas)', meetings: 'Reuniones y agendas',
       mayor: 'Alcalde o alcaldesa', source: 'Fuente', mayorPage: 'Página de la alcaldía', council: 'Miembros del concejo municipal',
       commissioners: 'Comisionados del condado', noCommissioners: 'No hay comisionados en la lista.',
@@ -278,6 +280,26 @@
       p.appendChild(link(second[0], second[1]));
     }
     if (p.childNodes.length) card.appendChild(p);
+    emergencyLinks(card, place.emergency);
+  }
+
+  // County emergency management office, alert sign-up and evacuation zone
+  // lookup (data/local.json "emergency"). Links out only.
+  function emergencyLinks(card, em) {
+    if (!em || !(safeUrl(em.url) || safeUrl(em.alerts_url) || safeUrl(em.zones_url))) return;
+    card.appendChild(el('h4', null, S.emHeading));
+    var p = el('p');
+    if (safeUrl(em.url)) p.appendChild(link(em.url, (em.office || S.emHeading) + S.emEn));
+    if (safeUrl(em.alerts_url)) {
+      if (p.childNodes.length) p.appendChild(document.createTextNode(' · '));
+      p.appendChild(link(em.alerts_url, S.emAlerts + (em.alerts ? ' (' + em.alerts + ')' : '') + S.emEn));
+    }
+    if (safeUrl(em.zones_url)) {
+      if (p.childNodes.length) p.appendChild(document.createTextNode(' · '));
+      p.appendChild(link(em.zones_url, ((S.emEn ? em.zones_es : em.zones) || S.emZones) + S.emEn));
+    }
+    card.appendChild(p);
+    card.appendChild(el('p', 'muted', S.em911));
   }
 
   // Mayors confirmed on each city's own website (data/local.json), with a

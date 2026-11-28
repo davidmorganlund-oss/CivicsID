@@ -25,6 +25,7 @@
     citySite: 'Sitio web oficial: alcalde y concejo, departamentos y solicitudes de servicio (en inglés).',
     county: function (c) { return 'Condado de ' + c; },
     countySite: 'Sitio web oficial: comisionados, secretario, departamentos y servicios (en inglés).',
+    emOffice: 'Manejo de emergencias del condado (emergency management): planes para desastres, evacuaciones y cómo prepararse.', emAlerts: 'Inscríbase para recibir alertas de emergencia', emAlertsNote: 'Órdenes de evacuación y otros avisos urgentes por mensaje de texto, llamada o correo electrónico.', emZones: 'Encuentre su zona de evacuación', emZonesNote: 'Zonas o niveles de evacuación del condado. Revise dónde vive antes de una emergencia.', emEn: ' (en inglés)',
     meetingsIn: function (c) { return 'Reuniones públicas en el condado de ' + c; },
     meetingsInNote: 'El calendario de CivicsID, con su condado seleccionado.',
     cityMeetings: function (c) { return 'Reuniones de la ciudad de ' + c; },
@@ -66,6 +67,7 @@
     citySite: 'Official website: mayor and council, departments and service requests.',
     county: function (c) { return c + ' County'; },
     countySite: 'Official website: commissioners, clerk, departments and services.',
+    emOffice: 'County emergency management: disaster planning, evacuations and how to prepare.', emAlerts: 'Sign up for emergency alerts', emAlertsNote: 'Evacuation orders and other urgent warnings by text, call or email.', emZones: 'Find your evacuation zone', emZonesNote: 'Evacuation zones or levels from the county. Check where you live before an emergency.', emEn: '',
     meetingsIn: function (c) { return 'Public meetings in ' + c + ' County'; },
     meetingsInNote: 'The CivicsID calendar, set to your county.',
     cityMeetings: function (c) { return 'City of ' + c + ' meetings'; },
@@ -120,6 +122,15 @@
     li.appendChild(a);
     list.appendChild(li);
   }
+  // County emergency management office, alert sign-up and evacuation zone
+  // lookup (data/local.json "emergency"). Links out only.
+  function emergency(ul, em) {
+    var web = /^https?:\/\//i;
+    if (!em) return;
+    if (web.test(em.url || '')) item(ul, em.url, em.office + T.emEn, T.emOffice);
+    if (web.test(em.alerts_url || '')) item(ul, em.alerts_url, T.emAlerts + (em.alerts ? ' (' + em.alerts + ')' : '') + T.emEn, T.emAlertsNote);
+    if (web.test(em.zones_url || '')) item(ul, em.zones_url, ((T.emEn ? em.zones_es : em.zones) || T.emZones) + T.emEn, T.emZonesNote);
+  }
   function option(select, value, text, selected) {
     var o = el('option', null, text);
     o.value = value;
@@ -144,6 +155,7 @@
         if (city && city.site) item(ul, city.site, T.city(place.city), T.citySite);
         else if (city && city.clerk) item(ul, city.clerk, T.cityClerk(place.city), T.cityClerkNote);
         if (county && county.site) item(ul, county.site, T.county(place.county), T.countySite);
+        emergency(ul, county && county.emergency);
       }
       if (kind === 'schools') {
         ((county && county.schools) || []).forEach(function (d) { item(ul, d.site, d.name, T.schoolsNote); });

@@ -17,7 +17,16 @@
      "kind": "library",
      "site": "https://notaquietlibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Ada County Emergency Management & Community Resilience",
+    "url": "https://adacounty.id.gov/emergencymanagement/",
+    "alerts": "Ada Alert",
+    "alerts_url": "https://adaalert.genasys.com/portal/",
+    "zones": "Find your evacuation zone (Genasys Protect)",
+    "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
+    "zones_url": "https://protect.genasys.com/search"
+   }
   },
   "Adams": {
    "site": "https://www.co.adams.id.us/",
@@ -44,7 +53,11 @@
      "name": "Meadows Valley School District 11",
      "site": "https://www.mvsd11.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Adams County Emergency Management",
+    "url": "https://www.co.adams.id.us/emergency-management"
+   }
   },
   "Bannock": {
    "site": "https://www.bannockcounty.gov/",
@@ -68,7 +81,13 @@
      "name": "Marsh Valley Joint School District 21",
      "site": "https://www.mvsd21.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Bannock County Office of Emergency Management",
+    "url": "https://www.bannockcounty.gov/oem/",
+    "alerts": "AlertSense",
+    "alerts_url": "https://public.alertsense.com/signup/?regionid=1209"
+   }
   },
   "Bear Lake": {
    "site": "https://www.bearlakecounty.info/",
@@ -142,7 +161,11 @@
      "name": "Firth School District 59",
      "site": "https://sites.google.com/d59.k12.id.us/fsd/our-district"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Bingham County Office of Emergency Management",
+    "url": "https://www.binghamid.gov/departments/OEM"
+   }
   },
   "Blaine": {
    "site": "https://www.blainecountyid.gov/",
@@ -157,7 +180,13 @@
      "kind": "library",
      "site": "https://haileypubliclibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Blaine County Emergency Management",
+    "url": "https://www.co.blaine.id.us/151/Emergency-Management",
+    "alerts": "Smart911",
+    "alerts_url": "https://www.smart911.com/smart911/ref/reg.action?pa=blainecountyidaho"
+   }
   },
   "Boise": {
    "site": "https://www.boisecounty.us/",
@@ -186,7 +215,13 @@
      "name": "Horseshoe Bend School School District 73",
      "site": "https://www.hsbschools.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Boise County Emergency Management",
+    "url": "https://www.boisecounty.us/services/emergency-management/",
+    "alerts": "AlertSense",
+    "alerts_url": "https://www.boisecounty.us/?p=626"
+   }
   },
   "Bonner": {
    "site": "https://www.bonnercountyid.gov/",
@@ -196,7 +231,13 @@
      "kind": "library",
      "site": "https://www.westbonnerlibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Bonner County Emergency Management",
+    "url": "https://www.bonnercountyid.gov/departments/EmergencyManagement",
+    "alerts": "Nixle",
+    "alerts_url": "https://www.bonnercountyid.gov/departments/EmergencyManagement"
+   }
   },
   "Bonneville": {
    "site": "https://www.bonnevillecountyidaho.gov/",
@@ -213,7 +254,11 @@
      "name": "Swan Valley School District 92",
      "site": "https://sd92.k12.id.us/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Bonneville County Office of Emergency Management",
+    "url": "https://www.bonnevillecountyidaho.gov/county-departments/emergency-management"
+   }
   },
   "Boundary": {
    "site": "https://www.boundarycountyid.org/",
@@ -229,12 +274,24 @@
      "name": "Boundary County School District 101",
      "site": "https://www.bcsd101.com/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Boundary County Office of Emergency Management",
+    "url": "https://boundarycountyid.org/departments/office-emergency-management/",
+    "alerts": "Everbridge",
+    "alerts_url": "https://member.everbridge.net/311440963535101/login"
+   }
   },
   "Butte": {
    "site": "https://buttecountyid.us/",
    "commissioners": "https://buttecountyid.us/officials/butte-county-commissioners/",
-   "meetings": "https://buttecountyid.us/butte-county-public-meetings/"
+   "meetings": "https://buttecountyid.us/butte-county-public-meetings/",
+   "emergency": {
+    "office": "Butte County Emergency Management",
+    "url": "https://buttecountyid.us/departments/emergency-management/",
+    "alerts": "AlertSense",
+    "alerts_url": "http://public.alertsense.com/SignUp/?regionid=1092"
+   }
   },
   "Camas": {
    "site": "https://camascounty.id.gov/",
@@ -245,7 +302,13 @@
      "name": "Camas County School District 121",
      "site": "https://www.camascountyschools.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Camas County Emergency Management Services (EMS)",
+    "url": "https://camascounty.id.gov/departments-2/emergency-management-services-ems/",
+    "alerts": "Camas County Public Alerts",
+    "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1024"
+   }
   },
   "Canyon": {
    "site": "https://www.canyoncounty.id.gov/",
@@ -277,7 +340,11 @@
      "name": "Parma School District 137",
      "site": "https://www.parmaschools.org/home"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Canyon County Emergency Management",
+    "url": "https://www.canyoncounty.id.gov/sheriff/emergency-management/"
+   }
   },
   "Caribou": {
    "site": "https://www.cariboucounty.us/",
@@ -292,7 +359,13 @@
      "name": "Soda Springs Joint School District 150",
      "site": "https://www.sodaschools.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Caribou County Emergency Services",
+    "url": "https://www.cariboucounty.us/departments/ems.php",
+    "alerts": "AlertSense",
+    "alerts_url": "http://public.alertsense.com/SignUp/?regionid=1025"
+   }
   },
   "Cassia": {
    "site": "https://www.cassia.gov/",
@@ -310,7 +383,11 @@
      "name": "Cassia Joint School District 151",
      "site": "https://www.cassiaschools.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Cassia County Emergency Management",
+    "url": "https://www.cassia.gov/emergency-management"
+   }
   },
   "Clark": {
    "site": "https://www.clark-co.id.gov/",
@@ -320,7 +397,11 @@
      "name": "Clark County School District 161",
      "site": "https://www.clarkcountyschools161.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Clark County Emergency Management",
+    "url": "https://www.clark-co.id.gov/1216/Emergency-Management"
+   }
   },
   "Clearwater": {
    "site": "https://www.clearwatercounty.org/",
@@ -344,7 +425,11 @@
      "name": "Orofino Joint School District 171",
      "site": "https://www.sd171.k12.id.us/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Clearwater County Office of Emergency Management",
+    "url": "https://www.clearwatercounty.org/departments/emergency_management/index.php"
+   }
   },
   "Custer": {
    "site": "https://custercountyidaho.org/",
@@ -370,7 +455,13 @@
      "name": "Challis Joint School District 181",
      "site": "https://www.d181.k12.id.us/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Custer County Emergency Services",
+    "url": "https://custercountyidaho.org/departments/emergency-services/",
+    "alerts": "CodeRED",
+    "alerts_url": "https://custercountyidaho.org/documents/codered/"
+   }
   },
   "Elmore": {
    "site": "https://elmorecounty.org/",
@@ -396,7 +487,13 @@
      "kind": "library",
      "site": "https://www.glennsferryidaho.org/city/departments/library/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Elmore County Emergency Management",
+    "url": "https://elmorecounty.org/emergency-management/",
+    "alerts": "AlertSense",
+    "alerts_url": "http://public.alertsense.com/signup/?regionid=1265"
+   }
   },
   "Franklin": {
    "site": "https://www.franklincountyidaho.org/",
@@ -408,7 +505,13 @@
      "kind": "library",
      "site": "https://larsen-sant.lili.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Franklin County Civil Defense - Emergency Management",
+    "url": "https://www.franklincountyidaho.org/departments/civil_defense.php",
+    "alerts": "AlertSense",
+    "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1297"
+   }
   },
   "Fremont": {
    "site": "https://www.fremontcountyid.gov/",
@@ -418,7 +521,13 @@
      "kind": "library",
      "site": "https://fremont.lili.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Fremont County Emergency Management",
+    "url": "https://www.fremontcountyid.gov/175/Emergency-Management",
+    "alerts": "AlertSense",
+    "alerts_url": "https://www.fremontcountyid.gov/QuickLinks.aspx?CID=40"
+   }
   },
   "Gem": {
    "site": "https://www.gemcounty.org/",
@@ -436,7 +545,13 @@
      "kind": "library",
      "site": "https://www.cityofemmett.org/library-about"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Gem County Emergency Management",
+    "url": "https://www.gemcounty.org/residents/public_safety/emergency_management/index.php",
+    "alerts": "AlertSense",
+    "alerts_url": "http://public.alertsense.com/SignUp/?regionid=1190"
+   }
   },
   "Gooding": {
    "site": "https://www.goodingcounty.org/",
@@ -470,7 +585,11 @@
      "kind": "library",
      "site": "https://www.hagermanpubliclibrary.org"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Gooding County Office of Emergency Management",
+    "url": "https://goodingcounty.org/177/Disaster-Services"
+   }
   },
   "Idaho": {
    "site": "https://idahocounty.org/",
@@ -502,7 +621,11 @@
      "kind": "library",
      "site": "http://www.rigginsidaho.org/library.html"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Idaho County Office of Disaster Management",
+    "url": "https://idahocounty.org/planb/disaster-management/"
+   }
   },
   "Jefferson": {
    "site": "https://www.co.jefferson.id.us/",
@@ -538,7 +661,13 @@
      "name": "Ririe Joint School District 252",
      "site": "https://sites.google.com/ririe252.org/ririeschooldistrict252/home"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Jefferson County Emergency Management",
+    "url": "https://www.jcgov.us/219/Emergency-Management",
+    "alerts": "CodeRED",
+    "alerts_url": "https://accountportal.onsolve.net/JeffersonCountyAlerts"
+   }
   },
   "Jerome": {
    "site": "https://www.jeromecountyid.us/",
@@ -559,7 +688,13 @@
      "name": "Valley School District 262",
      "site": "https://www.valley262.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Jerome County Office of Emergency Management",
+    "url": "https://www.jeromecountyid.us/187/Emergency-Management",
+    "alerts": "SIRCOMM C.A.N. Citizen Alert Notification",
+    "alerts_url": "https://member.everbridge.net/1772417038942775/login"
+   }
   },
   "Kootenai": {
    "site": "https://www.kcgov.us/",
@@ -570,7 +705,16 @@
      "name": "Kootenai School District 274",
      "site": "https://www.sd274.com/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Kootenai County Office of Emergency Management",
+    "url": "https://www.kcsheriff.com/186/Emergency-Management",
+    "alerts": "Alert! Kootenai",
+    "alerts_url": "https://member.everbridge.net/892807736727064/login",
+    "zones": "Know your zone",
+    "zones_es": "Conozca su zona de evacuación",
+    "zones_url": "https://gis.kcgov.us/app/KCEarth_Evac_Zone_Pub/"
+   }
   },
   "Latah": {
    "site": "https://latahcountyid.gov/",
@@ -581,7 +725,13 @@
      "name": "Potlatch School District 285",
      "site": "https://www.psd285.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Latah County Disaster Services",
+    "url": "https://latahcountyid.gov/disaster_services/",
+    "alerts": "Genasys",
+    "alerts_url": "https://latahcountyalerts.genasys.com/portal/en"
+   }
   },
   "Lemhi": {
    "site": "https://www.lemhicountyidaho.org/",
@@ -619,7 +769,11 @@
      "name": "Nezperce School District 302",
      "site": "https://sites.google.com/nezpercesd.us/school"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Lewis County Emergency Management",
+    "url": "http://www.lewiscountyid.us/Departments/Emergency-Management"
+   }
   },
   "Lincoln": {
    "site": "https://www.lincolncountyid.gov/",
@@ -649,7 +803,13 @@
      "name": "Shoshone Joint School District 312",
      "site": "https://shoshonesd.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Lincoln County Office of Emergency Management",
+    "url": "https://www.lincolncountyid.gov/lincoln-county-office-emergency-management",
+    "alerts": "SIRCOMM C.A.N. Citizen Alert Notification",
+    "alerts_url": "https://member.everbridge.net/index/1772417038942775"
+   }
   },
   "Madison": {
    "site": "https://www.madisoncountyid.gov/",
@@ -674,7 +834,13 @@
      "name": "West Jefferson School District 253",
      "site": "https://www.wjsd.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Madison County Emergency Management",
+    "url": "https://bereadymadison.org/",
+    "alerts": "CodeRED",
+    "alerts_url": "https://accountportal.onsolve.net/madisoncountyalerts"
+   }
   },
   "Minidoka": {
    "site": "https://www.minidoka.id.us/",
@@ -685,7 +851,13 @@
      "kind": "library",
      "site": "https://demarylibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Minidoka County Disaster Services",
+    "url": "https://www.minidoka.id.us/273/Disaster-Services",
+    "alerts": "MyFreeAlerts",
+    "alerts_url": "https://minidoka-county-id.myfreealerts.com/"
+   }
   },
   "Nez Perce": {
    "site": "https://www.co.nezperce.id.us/",
@@ -715,7 +887,11 @@
      "name": "Lapwai School District 341",
      "site": "http://www.lapwai.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Lewiston-Nez Perce County Office of Emergency Management",
+    "url": "https://www.co.nezperce.id.us/Departments/Emergency-Management"
+   }
   },
   "Oneida": {
    "site": "https://oneidacountyid.com/",
@@ -731,7 +907,13 @@
      "kind": "library",
      "site": "https://www.oneidacountylibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Oneida County Emergency Services",
+    "url": "https://oneidaid.us/departments/emergency_services/index.php",
+    "alerts": "AlertSense",
+    "alerts_url": "https://oneidaid.us/Documents/Departments/Emergency%20Services/Alert%20Sense%20Reverse%20911.pdf"
+   }
   },
   "Owyhee": {
    "site": "https://owyheecounty.net/",
@@ -758,7 +940,13 @@
      "name": "Pleasant Valley School District 364",
      "site": "https://www.pleasantvalleyschools.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Owyhee County Emergency Management",
+    "url": "https://owyheecounty.net/",
+    "alerts": "AlertSense",
+    "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1047"
+   }
   },
   "Payette": {
    "site": "https://www.payettecounty.org/",
@@ -777,7 +965,13 @@
      "name": "New Plymouth School School District 372",
      "site": "https://www.npschools.us/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Payette County Office of Emergency Management",
+    "url": "https://www.payettecounty.org/pcemo",
+    "alerts": "Hyper-Reach",
+    "alerts_url": "http://hyper-reach.com/idpayettesignup.html"
+   }
   },
   "Power": {
    "site": "https://www.powercounty.gov/",
@@ -806,7 +1000,13 @@
      "name": "Rockland School District 382",
      "site": "https://rbulldogs.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Power County Disaster Services",
+    "url": "https://www.powercounty.gov/192/Disaster-Services",
+    "alerts": "Power County Alerts!",
+    "alerts_url": "https://public.alertsense.com/SignUp/PublicUser.aspx?regionid=1155"
+   }
   },
   "Shoshone": {
    "site": "https://shoshonecounty.id.gov/",
@@ -851,7 +1051,11 @@
      "name": "Wallace School District 393",
      "site": "https://www.wsd393.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Shoshone County Emergency Management",
+    "url": "https://shoshonecounty.id.gov/emergency-services/"
+   }
   },
   "Teton": {
    "site": "https://www.tetoncountyidaho.gov/",
@@ -870,7 +1074,13 @@
      "kind": "library",
      "site": "https://valleyofthetetonslibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Teton County Emergency Management",
+    "url": "https://www.tetoncountyidaho.gov/departments/emergency_management_-_civil_defense/index.php",
+    "alerts": "CodeRED",
+    "alerts_url": "https://accountportal.onsolve.net/tetoncountyidaho"
+   }
   },
   "Twin Falls": {
    "site": "https://twinfallscounty.org/",
@@ -919,7 +1129,13 @@
      "name": "Murtaugh Joint School District 418",
      "site": "https://www.murtaugh.k12.id.us/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Twin Falls County Office of Emergency Management",
+    "url": "https://twinfallscounty.org/des/",
+    "alerts": "SIRCOMM C.A.N. Citizen Alert Notification",
+    "alerts_url": "https://member.everbridge.net/index/1772417038942775"
+   }
   },
   "Valley": {
    "site": "https://www.valleycountyid.gov/",
@@ -946,7 +1162,16 @@
      "name": "Cascade School District 422",
      "site": "https://www.cascadeschools.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Valley County Emergency Management",
+    "url": "https://www.valleycountyid.gov/departments/EmergencyManagement",
+    "alerts": "CodeRED",
+    "alerts_url": "https://accountportal.onsolve.net/valleycountyid",
+    "zones": "Find your wildfire evacuation zone",
+    "zones_es": "Encuentre su zona de evacuación por incendios forestales",
+    "zones_url": "https://valleycounty.maps.arcgis.com/apps/instant/lookup/index.html?appid=57698168b4814db79ec92a6631154e53"
+   }
   },
   "Washington": {
    "site": "https://www.co.washington.id.us/",
@@ -978,7 +1203,13 @@
      "name": "Midvale School District 433",
      "site": "https://www.midvaleschools.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Washington County Office of Emergency Management",
+    "url": "https://www.co.washington.id.us/150/Emergency-Management",
+    "alerts": "AlertSense",
+    "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1382"
+   }
   }
  },
  "cities": {
