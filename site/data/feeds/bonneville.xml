@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-11-28T23:46:27-07:00</updated>
+  <updated>2026-11-29T00:15:01-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:8f28a05a4a29:new</id>
+    <title>New meeting: BOCC Quarterly Meeting with Board of Guardians (2026-12-11 10:00)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
+    <summary>Bonneville County · 2026-12-11 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4a9952412aba:new</id>
+    <title>New meeting: Urban Renewal Plan for the Skyline Broadway Urban Renewal Project (2026-12-10 18:30)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
+    <summary>Bonneville County · 2026-12-10 18:30 (MT) · TBD</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:22504ff2f26a:new</id>
     <title>New meeting: Board of Commissioner Regular Meeting with Public Works (2027-01-26 10:00)</title>
