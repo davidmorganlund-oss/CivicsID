@@ -202,11 +202,126 @@ def pick_highlights(titles):
     return picked
 
 
+AGENDA_TEXT_MAX = 1000
+
+
 def add_highlights(event, titles):
     items = pick_highlights(titles)
     if items:
         event["highlights"] = items[:HIGHLIGHT_COUNT]
         event["highlights_more"] = max(0, len(items) - HIGHLIGHT_COUNT)
+        # Every item, for the search box, so a search finds a meeting by
+        # anything on its agenda, not only the few shown on the card.
+        if len(items) > HIGHLIGHT_COUNT:
+            event["agenda_text"] = " · ".join(items)[:AGENDA_TEXT_MAX]
+
+
+# ---------- agenda PDFs ----------
+# Most Idaho cities and counties post their agendas as PDFs (CivicPlus
+# AgendaCenter and the like). For meetings in the next two weeks that have a
+# PDF agenda and nothing else, read its first pages and pull out the items.
+
+PDF_AGENDA = re.compile(r"/AgendaCenter/ViewFile/Agenda/|\.pdf(\?|$)|OpenDocument\?.*\.pdf", re.I)
+PDF_DAYS = 14          # how far ahead to read agendas
+PDF_MAX = 45           # agendas read per night, at most
+PDF_SECONDS = 300      # and no more than five minutes on it
+PDF_BYTES = 8_000_000  # skip anything bigger: a packet, not an agenda
+PDF_PAGES = 4
+ITEM_MARK = re.compile(r"^\s*(?:(?P<mark>[IVX]{1,5}|[A-Za-z]|\d{1,2}(?:\.\d{1,2})?)[.)]|\((?:[A-Za-z]|\d{1,2})\)|[–•*-])\s+(?P<text>\S.*)$")
+TIME_ITEM = re.compile(r"^\s*\d{1,2}:\d{2}\s*(?:[ap]\.?m\.?)?\s*[–-]\s*(?P<text>\S.*)$", re.I)
+ITEM_TAIL = re.compile(r"\s*[\(\[](?:action(?: item)?|discussion(?:/action)?|information(?:al)?|possible action|decision|motion)[\)\]]\s*$", re.I)
+ITEM_HEAD = re.compile(r"^(?:(?:action item|discussion item|information item|for possible action)\s*[:\-–]|discussion/(?:decision|action) (?:regarding|on))\s*", re.I)
+# Sections whose items are routine bookkeeping, not decisions to show.
+SECTION_SKIP = re.compile(r"consent|minutes|payables|claims|indigent|signatures|roll call|public comment|"
+                          r"executive session|adjourn|reports?$|announcements|correspondence", re.I)
+SECTION_FIRST = re.compile(r"business|action|hearing|ordinance|resolution|new|old", re.I)
+PDF_SKIP = re.compile(r"^(moment of silence|invocation|prayer|changes to (the )?agenda|amend(ments)? to (the )?agenda|"
+                      r"approv\w* .*(minutes|agenda|payables|claims|consent)|.*\bminutes$|(approve |sign and approve )?claims|"
+                      r"payables|consent (calendar|agenda)|(enter|go) into executive session|executive session|"
+                      r"commissioner reports?|approve time records|business and/or administrative matters|"
+                      r"read and approve minutes|old business|new business|legal counsel|indigent matters|"
+                      r"facts and conclusions|(meeting )?(open|opening)\b.*|open: call to order)", re.I)
+
+
+def pdf_agenda_items(text):
+    """The items on a PDF agenda, as plain lines: numbered, lettered or
+    bulleted lines, with wrapped lines joined back on. Items in routine
+    sections (consent calendar, minutes, claims) are left out, and items under
+    business, action or hearing headings come first."""
+    rows, section = [], ""
+    for raw in (text or "").splitlines():
+        line = " ".join(raw.split())
+        if not line or re.match(r"^page \d+( of \d+)?$", line, re.I):
+            continue
+        timed = TIME_ITEM.match(line)
+        m = timed or ITEM_MARK.match(line)
+        if not m:
+            # A continuation of the item above, while it's short of a full line.
+            # A line with its own label ("At conclusion of business: ...") is not one.
+            if rows and rows[-1][2] and len(rows[-1][1]) < 300 and not rows[-1][1].endswith(")") and ":" not in line:
+                rows[-1][1] += " " + line
+            continue
+        item = m.group("text").strip().lstrip("*").strip()
+        words = item.rstrip(":").split()
+        if timed:
+            section = ""  # a time slot is its own item, not under the heading above
+        heading = not timed and (item.endswith(":") and len(words) <= 5) or (len(words) <= 4 and not re.search(r"\d", item)
+                   and (item.isupper() or HEADING.match(item.rstrip(":")) or SECTION_SKIP.search(item)
+                        or re.match(r"^(\w+ )?business$", item, re.I)))
+        if heading:
+            section = item.rstrip(":")
+            rows.append([section, "", False])
+            continue
+        rows.append([section, item, True])
+    out = []
+    for section, item, _ in rows:
+        if not item or (section and SECTION_SKIP.search(section)):
+            continue
+        while ITEM_HEAD.match(item):
+            item = ITEM_HEAD.sub("", item, count=1)
+        item = ITEM_TAIL.sub("", item).strip()
+        # "Red Ridge Village: DF Development LLC is requesting..." -> the name.
+        head, sep, rest = item.partition(": ")
+        if sep and len(head.split()) >= 3 and len(rest) > 60:
+            item = head
+        if PDF_SKIP.match(item) or re.match(r"^[\w ]+\(\d+\)$", item):
+            continue
+        out.append((0 if section and SECTION_FIRST.search(section) else 1, item))
+    return [item for _, item in sorted(out, key=lambda r: r[0])]
+
+
+def pdf_highlights(events, old_events, start_day):
+    """Agenda items from PDF agendas, for soon meetings that have none yet.
+    An agenda read on an earlier night is reused while its link is unchanged."""
+    import io
+    import time
+    import pypdf
+    before = {(e["id"], e.get("agenda_url")): e for e in old_events if e.get("highlights")}
+    deadline, read = time.monotonic() + PDF_SECONDS, 0
+    for e in events:
+        url = e.get("agenda_url") or ""
+        if e.get("highlights") or e.get("cancelled") or not PDF_AGENDA.search(url):
+            continue
+        if datetime.fromisoformat(e["start"]).date() > start_day + timedelta(days=PDF_DAYS):
+            continue
+        old = before.get((e["id"], url))
+        if old:
+            for k in ("highlights", "highlights_more", "agenda_text"):
+                if k in old:
+                    e[k] = old[k]
+            continue
+        if read >= PDF_MAX or time.monotonic() > deadline:
+            continue
+        read += 1
+        try:
+            resp = get(url)
+            body = resp.content
+            if len(body) > PDF_BYTES or not body.startswith(b"%PDF"):
+                continue
+            pages = pypdf.PdfReader(io.BytesIO(body)).pages[:PDF_PAGES]
+            add_highlights(e, pdf_agenda_items("\n".join(pg.extract_text() or "" for pg in pages)))
+        except Exception as exc:  # an unreadable agenda just goes without items
+            print(f"[info] agenda {url}: {type(exc).__name__}", file=sys.stderr)
 
 
 def soon(event, start_day):
@@ -2266,7 +2381,9 @@ def main() -> int:
     all_events = [e for e in all_events if not (e.get("_scheduled") and any(
         e["start"][:10] in real_days.get(other, set()) for other in by_id.get(e["source"], {}).get("yield_to", [])))]
 
+    pdf_highlights(all_events, old_events, start_day)
     for e in all_events:
+        clean_event(e, by_id.get(e["source"], {}))
         for k in [k for k in e if k.startswith("_")]:
             del e[k]
     unique = {e["id"]: e for e in all_events}
