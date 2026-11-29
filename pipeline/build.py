@@ -227,6 +227,7 @@ PDF_MAX = 45           # agendas read per night, at most
 PDF_SECONDS = 300      # and no more than five minutes on it
 PDF_BYTES = 8_000_000  # skip anything bigger: a packet, not an agenda
 PDF_PAGES = 4
+PDF_READER = 2         # bump when the item rules change, so agendas are read again
 ITEM_MARK = re.compile(r"^\s*(?:(?P<mark>[IVX]{1,5}|[A-Za-z]|\d{1,2}(?:\.\d{1,2})?)[.)]|\((?:[A-Za-z]|\d{1,2})\)|[–•*-])\s+(?P<text>\S.*)$")
 TIME_ITEM = re.compile(r"^\s*\d{1,2}:\d{2}\s*(?:[ap]\.?m\.?)?\s*[–-]\s*(?P<text>\S.*)$", re.I)
 ITEM_TAIL = re.compile(r"\s*[\(\[](?:action(?: item)?|discussion(?:/action)?|information(?:al)?|possible action|decision|motion)[\)\]]\s*$", re.I)
@@ -240,7 +241,10 @@ PDF_SKIP = re.compile(r"^(moment of silence|invocation|prayer|changes to (the )?
                       r"payables|consent (calendar|agenda)|(enter|go) into executive session|executive session|"
                       r"commissioner reports?|approve time records|business and/or administrative matters|"
                       r"read and approve minutes|old business|new business|legal counsel|indigent matters|"
-                      r"facts and conclusions|(meeting )?(open|opening)\b.*|open: call to order)", re.I)
+                      r"facts and conclusions|(meeting )?(open|opening)\b.*|open: call to order|"
+                      r"(notice|agenda) (pursuant|of)\b.*|.*\b74-20[46]\b.*|.*\bminutes\b.*|"
+                      r"changes (or|and) additions to (the )?agenda|guest welcome|introductions?|action items?\b.*|"
+                      r"deliberate regarding\b.*|consider (records|preliminary negotiations)\b.*)", re.I)
 
 
 def pdf_agenda_items(text):
@@ -279,7 +283,7 @@ def pdf_agenda_items(text):
             continue
         while ITEM_HEAD.match(item):
             item = ITEM_HEAD.sub("", item, count=1)
-        item = ITEM_TAIL.sub("", item).strip()
+        item = ITEM_TAIL.sub("", re.sub(r"^\d{1,2}[.)]\s+", "", item)).strip()
         # "Red Ridge Village: DF Development LLC is requesting..." -> the name.
         head, sep, rest = item.partition(": ")
         if sep and len(head.split()) >= 3 and len(rest) > 60:
@@ -296,7 +300,7 @@ def pdf_highlights(events, old_events, start_day):
     import io
     import time
     import pypdf
-    before = {(e["id"], e.get("agenda_url")): e for e in old_events if e.get("highlights")}
+    before = {(e["id"], e.get("agenda_url")): e for e in old_events if e.get("agenda_read") == PDF_READER}
     deadline, read = time.monotonic() + PDF_SECONDS, 0
     for e in events:
         url = e.get("agenda_url") or ""
@@ -306,7 +310,7 @@ def pdf_highlights(events, old_events, start_day):
             continue
         old = before.get((e["id"], url))
         if old:
-            for k in ("highlights", "highlights_more", "agenda_text"):
+            for k in ("highlights", "highlights_more", "agenda_text", "agenda_read"):
                 if k in old:
                     e[k] = old[k]
             continue
@@ -320,6 +324,7 @@ def pdf_highlights(events, old_events, start_day):
                 continue
             pages = pypdf.PdfReader(io.BytesIO(body)).pages[:PDF_PAGES]
             add_highlights(e, pdf_agenda_items("\n".join(pg.extract_text() or "" for pg in pages)))
+            e["agenda_read"] = PDF_READER
         except Exception as exc:  # an unreadable agenda just goes without items
             print(f"[info] agenda {url}: {type(exc).__name__}", file=sys.stderr)
 

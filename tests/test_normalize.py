@@ -1008,3 +1008,13 @@ def test_agenda_text_keeps_every_item_for_search():
     e = {}
     build.add_highlights(e, ["One item here", "Two item here", "Three item here", "Four item here"])
     assert e["agenda_text"].endswith("Four item here")
+
+
+def test_pdf_agenda_skips_notices_and_minutes():
+    text = """1. NOTICE PURSUANT TO IDAHO CODE § 74-204 (2)
+2. Bonner County Commissioners’ Minutes November 24, 2026
+3. Changes or Additions to the Agenda
+4. Deliberate regarding labor negotiations
+5. Planning Job Descriptions Update: Planner I, Permit Technician
+"""
+    assert build.pick_highlights(build.pdf_agenda_items(text)) == ["Planning Job Descriptions Update: Planner I, Permit Technician"]
