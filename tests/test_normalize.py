@@ -968,3 +968,43 @@ def test_alerts_list_quiet_sources_after_a_week():
     assert [s["id"] for s in alerts.stuck_sources(status, today)] == ["c"]
     text = alerts.body([], [{"id": "a", "name": "A", "county": "Ada", "quiet_since": "2026-11-18", "homepage": "https://example.org"}])
     assert "no meetings since 2026-11-18" in text and "Failing" not in text
+
+
+def test_pdf_agenda_items():
+    # Shaped like a CivicPlus AgendaCenter county agenda: routine sections
+    # (minutes, consent, payables) are left out, business items come first,
+    # and a wrapped line is joined back onto its item.
+    county = """BOARD OF COMMISSIONERS
+A. Call to Order
+B. Moment of Silence
+D. Changes to the Agenda (Action)
+F. Approve Meeting Minutes (Action)
+1. 10/20/2026 Business Meeting Minutes
+G. Approve Consent Calendar (Action)
+2. Human Resources Report for Week 2
+I. Business
+5. Request for Qualifications / Juvenile Justice Center Chiller Upgrade / Building and
+Grounds (Action)
+6. Financial/Budget: Purchase Approval of HDPE Pipe / Solid Waste (Action)
+"""
+    assert build.pick_highlights(build.pdf_agenda_items(county)) == [
+        "Request for Qualifications / Juvenile Justice Center Chiller Upgrade / Building and Grounds",
+        "Financial/Budget: Purchase Approval of HDPE Pipe / Solid Waste"]
+    # Time slots with dashes, and an executive-session agenda.
+    timed = """9:00 – *Airport Weekly Meeting, Hangar Lease Contract
+9:30 – Commissioner Reports
+– *Read and Approve Minutes
+– *Sign and Approve Claims
+10:15 – *Temporary Use Agreement for Emergency Shelter Location
+At conclusion of Scheduled Business: *Legal Counsel
+"""
+    assert build.pick_highlights(build.pdf_agenda_items(timed)) == ["Airport Weekly Meeting, Hangar Lease Contract",
+                                             "Temporary Use Agreement for Emergency Shelter Location"]
+    closed = "1) Call to Order\n2) Enter into Executive Session pursuant to Idaho Code § 74-206(1)(b)\n4) Adjourn\n"
+    assert build.pick_highlights(build.pdf_agenda_items(closed)) == []
+
+
+def test_agenda_text_keeps_every_item_for_search():
+    e = {}
+    build.add_highlights(e, ["One item here", "Two item here", "Three item here", "Four item here"])
+    assert e["agenda_text"].endswith("Four item here")

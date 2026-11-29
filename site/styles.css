@@ -84,7 +84,9 @@ h2 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.75re
 .chip { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid var(--chip-line); background: var(--card); color: var(--ink); font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; }
 .chip[aria-pressed="true"] { border-color: var(--petrol); background: var(--petrol); color: var(--card); font-weight: 600; }
 
-.day { margin: 12px 0 0; font-family: var(--condensed); font-size: 17px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.day { margin: 4px 0 -4px; padding: 8px 0; font-family: var(--condensed); font-size: 17px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+/* The day stays at the top of the screen while its meetings scroll by. */
+.day { position: sticky; top: 0; z-index: 2; background: var(--ground); }
 .list { display: flex; flex-direction: column; gap: 12px; }
 .event { display: flex; flex-wrap: wrap; gap: 16px 20px; padding: 20px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
 .when { width: 92px; flex-shrink: 0; align-self: flex-start; padding: 10px 6px; border-radius: 10px; background: var(--tint); text-align: center; font-weight: 600; font-size: 15px; }
@@ -97,6 +99,12 @@ h2 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.75re
 .event p { margin: 0; font-size: 15px; } .event .meta { color: var(--muted); }
 .actions { display: flex; flex-direction: column; gap: 4px; justify-content: center; flex-shrink: 0; }
 .actions a, .link { padding: 10px 4px; font-weight: 600; font-size: 15px; }
+/* A meeting's links: one row under its text, "Report a problem" small at the end */
+.what > .actions { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0; margin-top: 4px; }
+.what > .actions a { padding: 6px 0; }
+.what > .actions a + a::before { content: "·"; display: inline-block; padding: 0 9px; color: var(--muted); font-weight: 400; text-decoration: none; }
+.what > .actions a.report { margin-left: auto; padding-left: 12px; font-weight: 500; font-size: 13px; color: var(--muted); }
+.what > .actions a.report::before { content: none; }
 .empty { margin: 0; padding: 28px 20px; background: var(--card); border: 1px dashed var(--chip-line); border-radius: 14px; color: var(--muted); }
 .more { align-self: flex-start; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--petrol); background: transparent; color: var(--petrol); font: inherit; font-weight: 600; cursor: pointer; }
 
@@ -190,7 +198,16 @@ h3 { font-family: var(--sans); }
 .tag.regular { background: transparent; border: 1px dashed var(--chip-line); color: var(--muted); }
 .event.is-regular { background: transparent; border-style: dashed; }
 .event.is-regular .when { background: transparent; border: 1px dashed var(--line); }
-.event .regular-note { color: var(--muted); font-size: 14px; }
+.event .quiet-note { color: var(--muted); font-size: 14px; }
+/* Executive sessions: closed to the public, and labeled so */
+.tag.closed { background: var(--ink); color: var(--card); }
+.event.is-closed { background: transparent; border-style: dashed; }
+.event.is-closed .when { background: transparent; border: 1px dashed var(--line); }
+/* This week's highlights, shown before a county is picked */
+.view-note { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 16px; background: var(--tint); border-radius: 12px; }
+.view-note[hidden] { display: none; }
+.view-note p { margin: 0; flex: 1 1 260px; font-size: 15px; }
+.view-note .more { background: var(--card); }
 
 /* Phones: get to the meetings sooner */
 @media (max-width: 640px) {
@@ -211,6 +228,13 @@ h3 { font-family: var(--sans); }
   .hero .search select { min-width: 0; width: 100%; }
   .chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
   .chips .chip { flex: none; }
+  /* Shorter meeting cards: the time sits on one line above the name */
+  .event { padding: 14px 16px; gap: 8px; }
+  .when { width: auto; padding: 3px 10px; display: flex; gap: 6px; align-items: baseline; }
+  .when small { display: inline; margin: 0; }
+  .event h3 { font-size: 1.0625rem; }
+  .what > .actions a.report { margin-left: 0; padding-left: 0; }
+  .what > .actions a.report::before { content: "·"; display: inline-block; padding: 0 9px; color: var(--muted); }
 }
 .card ol.tight { margin: 0 0 12px; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
 

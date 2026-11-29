@@ -36,7 +36,16 @@
       anywhere: function (c) { return 'Anywhere in ' + c + ' County'; }, pickCounty: 'Pick a county first',
       report: 'Report a problem', reportSubject: 'CivicsID: problem with a meeting listing',
       reportBody: 'What looks wrong (time moved, cancelled, wrong place, something else)?\n\n\n',
-      refreshed: 'Last refreshed ', loadFail: 'The calendar could not be loaded. Please try again later.'
+      refreshed: 'Last refreshed ', loadFail: 'The calendar could not be loaded. Please try again later.',
+      closed: 'Closed to the public', partClosed: 'Includes a closed session',
+      closedNote: 'An executive session: the board meets in private on matters the law allows, such as personnel or legal advice. Any final decision has to be made in an open meeting.',
+      partClosedNote: 'Part of this meeting is a closed executive session. The rest is open as usual, and any final decision has to be made in open session.',
+      noAgenda: 'Agenda not posted here yet. Check back closer to the date.',
+      weekHeading: function (city, county) { return 'This week ' + (city ? 'in and around ' + city : 'in ' + county + ' County'); },
+      picksHeading: 'This week across Idaho',
+      picksRange: function (a, b) { return 'A few highlights, ' + a + ' to ' + b; },
+      picksNote: 'A few meetings worth knowing about across Idaho this week. Pick your county above to see everything near you.',
+      seeAll: 'See every meeting across Idaho'
     },
     es: {
       all: 'Todo', council: 'Concejos y comisiones', hearing: 'Audiencias públicas', legislature: 'Legislatura de Idaho',
@@ -66,7 +75,16 @@
       anywhere: function (c) { return 'Cualquier lugar del condado de ' + c; }, pickCounty: 'Primero elija un condado',
       report: 'Reportar un problema', reportSubject: 'CivicsID: problema con una reunión',
       reportBody: '¿Qué está mal (cambió la hora, se canceló, lugar equivocado, otra cosa)?\n\n\n',
-      refreshed: 'Última actualización: ', loadFail: 'No se pudo cargar el calendario. Inténtelo de nuevo más tarde.'
+      refreshed: 'Última actualización: ', loadFail: 'No se pudo cargar el calendario. Inténtelo de nuevo más tarde.',
+      closed: 'Cerrada al público', partClosed: 'Incluye una sesión cerrada',
+      closedNote: 'Sesión ejecutiva: la junta se reúne en privado sobre asuntos que la ley permite, como personal o asesoría legal. Toda decisión final debe tomarse en una reunión abierta.',
+      partClosedNote: 'Parte de esta reunión es una sesión ejecutiva cerrada. El resto está abierto como siempre, y toda decisión final debe tomarse en sesión abierta.',
+      noAgenda: 'La agenda todavía no está publicada aquí. Vuelva a revisar cerca de la fecha.',
+      weekHeading: function (city, county) { return 'Esta semana ' + (city ? 'en ' + city + ' y sus alrededores' : 'en el condado de ' + county); },
+      picksHeading: 'Esta semana en todo Idaho',
+      picksRange: function (a, b) { return 'Algunas reuniones destacadas, del ' + a + ' al ' + b; },
+      picksNote: 'Algunas reuniones que vale la pena conocer en Idaho esta semana. Elija su condado arriba para ver todo lo que hay cerca de usted.',
+      seeAll: 'Ver todas las reuniones de Idaho'
     }
   }[LANG];
 
@@ -88,7 +106,7 @@
   function savePlace(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) { /* private mode */ } }
   function slug(c) { return c.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, ''); }
 
-  var state = { events: [], sources: [], local: {}, connected: null, cat: 'all', county: '', city: '', days: 14, q: '' };
+  var state = { events: [], sources: [], local: {}, connected: null, cat: 'all', county: '', city: '', extra: 0, q: '', full: false };
   var $ = function (id) { return document.getElementById(id); };
 
   function el(tag, cls, text) {
@@ -127,12 +145,24 @@
   // Search looks at everything we have (about two months), not just the
   // weeks shown, and matches every word typed.
   function matches(e, words) {
-    var hay = [e.title, e.host, e.location, (e.highlights || []).join(' '), LABELS[e.category]].join(' ').toLowerCase();
+    var hay = [e.title, e.host, e.location, (e.highlights || []).join(' '), e.agenda_text || '', LABELS[e.category]].join(' ').toLowerCase();
     return words.every(function (w) { return hay.indexOf(w) !== -1; });
   }
 
+  // A county view opens on one week ("this week near you"); the statewide
+  // list on two. "Show two more weeks" adds to either.
+  function span() { return (state.county ? 7 : 14) + state.extra; }
+
+  // Executive sessions are closed to the public. Some listings are only the
+  // closed session; others are a meeting that includes one.
+  var EXEC = /\bexecutive sessions?\b/i;
+  function closedKind(e) {
+    if (!EXEC.test(e.title || '')) return '';
+    return /^\s*executive sessions?\b/i.test(e.title) || !/\b(meeting|with|followed by|regular|work session|public hearing)\b/i.test(e.title) ? 'closed' : 'part';
+  }
+
   function visible() {
-    var from = todayKey(), to = state.q ? '9999-12-31' : addDays(from, state.days);
+    var from = todayKey(), to = state.q ? '9999-12-31' : addDays(from, span());
     var words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     return state.events.filter(function (e) {
       var key = e.start.slice(0, 10);
@@ -201,8 +231,8 @@
   var REGULAR_NOTE = /^From the regular meeting schedule the host publishes\. Meetings can be cancelled or moved, so check the host's page before you go\.\s*/;
 
   function card(e) {
-    var p = parts(e.start);
-    var art = el('article', 'event' + (e.cancelled ? ' is-cancelled' : '') + (e.regular ? ' is-regular' : ''));
+    var p = parts(e.start), closed = closedKind(e);
+    var art = el('article', 'event' + (e.cancelled ? ' is-cancelled' : '') + (e.regular ? ' is-regular' : '') + (closed === 'closed' ? ' is-closed' : ''));
     var when = el('div', 'when', e.all_day ? (e.regular ? S.noTimeRegular : S.noTime) : clock(p));
     if (!e.all_day) when.appendChild(el('small', null, e.tz === 'PT' ? S.pacific : S.mountain));
     art.appendChild(when);
@@ -210,11 +240,13 @@
     var what = el('div', 'what');
     var tags = el('div', 'tags');
     tags.appendChild(el('span', 'tag' + (e.cancelled ? ' cancelled' : ''), e.cancelled ? S.cancelled : (LABELS[e.category] || S.other)));
+    if (closed && !e.cancelled) tags.appendChild(el('span', 'tag closed', closed === 'closed' ? S.closed : S.partClosed));
     if (e.regular && !e.cancelled) tags.appendChild(el('span', 'tag regular', S.usually));
     what.appendChild(tags);
     what.appendChild(el('h3', null, e.title));
     what.appendChild(el('p', 'meta', e.host + (e.location ? ' · ' + e.location : '')));
-    if (e.highlights && e.highlights.length) {
+    var hasItems = e.highlights && e.highlights.length;
+    if (hasItems) {
       var box = el('div', 'agenda');
       box.appendChild(el('p', 'agenda-label', S.onAgenda));
       var ul = el('ul');
@@ -223,35 +255,68 @@
       box.appendChild(ul);
       what.appendChild(box);
     }
+    if (closed && !e.cancelled) what.appendChild(el('p', 'note quiet-note', closed === 'closed' ? S.closedNote : S.partClosedNote));
     if (e.regular) {
-      what.appendChild(el('p', 'note regular-note', safeUrl(e.agenda_url)
+      what.appendChild(el('p', 'note quiet-note', safeUrl(e.agenda_url)
         ? S.regularPosted : S.regularNote));
       var extra = (e.note || '').replace(REGULAR_NOTE, '');
       if (extra) what.appendChild(noteNode(extra));
-    } else if (e.note) what.appendChild(noteNode(e.note));
-    art.appendChild(what);
+    } else {
+      if (e.note) what.appendChild(noteNode(e.note));
+      // Meetings that take decisions post an agenda first. Say so when we don't
+      // have one yet, so a missing link reads as "not yet", not as broken.
+      if (!e.cancelled && !closed && !hasItems && !safeUrl(e.agenda_url) && e.category !== 'library' && e.category !== 'other') {
+        what.appendChild(el('p', 'note quiet-note', S.noAgenda));
+      }
+    }
 
-    var actions = el('div', 'actions');
-    var link = function (href, text, download) {
-      var a = el('a', null, text);
+    // The links sit on one row under the text; "Report a problem" is the small
+    // one at the end.
+    var actions = el('p', 'actions');
+    var link = function (href, text, download, cls) {
+      var a = el('a', cls || null, text);
       a.href = href;
       a.setAttribute('aria-label', text + ': ' + e.title + ', ' + dayLabel(p));
       if (download) a.download = download; else a.rel = 'noopener';
       actions.appendChild(a);
+      return a;
     };
-    if (safeUrl(e.url)) link(safeUrl(e.url), S.details);
     if (safeUrl(e.agenda_url)) link(safeUrl(e.agenda_url), S.agenda);
-    if (!e.cancelled) link(icsLink(e), S.addCal, 'civicsid-event.ics');
+    if (safeUrl(e.url) && e.url !== e.agenda_url) link(safeUrl(e.url), S.details);
+    if (!e.cancelled && closed !== 'closed') link(icsLink(e), S.addCal, 'civicsid-event.ics');
     // A prefilled email to BarNone, so clerks and residents can flag a change.
     var body = S.reportBody + '----\n' + e.title + '\n' + dayLabel(p) + (e.all_day ? '' : ', ' + clock(p)) + '\n' + (e.host || '') +
       '\nSource: ' + (e.source || '') + (safeUrl(e.url) ? '\n' + e.url : '');
-    var rep = el('a', 'report', S.report);
-    rep.href = 'mailto:admin@barnoneinc.org?subject=' + encodeURIComponent(S.reportSubject) + '&body=' + encodeURIComponent(body);
-    rep.setAttribute('aria-label', S.report + ': ' + e.title + ', ' + dayLabel(p));
-    actions.appendChild(rep);
-    art.appendChild(actions);
+    link('mailto:admin@barnoneinc.org?subject=' + encodeURIComponent(S.reportSubject) + '&body=' + encodeURIComponent(body), S.report, null, 'report');
+    what.appendChild(actions);
+    art.appendChild(what);
     return art;
   }
+
+  // With no county picked and nothing searched, the list opens on a handful of
+  // this week's meetings from across the state instead of all of them: ones
+  // with agenda items or public hearings first, no more than one per host.
+  function picks() {
+    var from = todayKey(), to = addDays(from, 7);
+    var score = function (e) {
+      return (e.highlights && e.highlights.length ? 4 : 0) + (e.category === 'hearing' ? 3 : 0) +
+        (safeUrl(e.agenda_url) ? 1 : 0) + (e.category === 'council' || e.category === 'school' || e.category === 'legislature' ? 1 : 0) -
+        (e.regular ? 2 : 0) - (e.all_day ? 1 : 0);
+    };
+    var pool = state.events.filter(function (e) {
+      var key = e.start.slice(0, 10);
+      return key >= from && key <= to && !e.cancelled && !closedKind(e) && e.category !== 'library' && e.category !== 'other' &&
+        (!e.regular || safeUrl(e.agenda_url));
+    }).sort(function (a, b) { return score(b) - score(a) || (a.start < b.start ? -1 : 1); });
+    var hosts = {}, counties = {}, out = [];
+    pool.forEach(function (e) {
+      if (out.length >= 6 || hosts[e.host] || (counties[e.county] || 0) >= 2) return;
+      hosts[e.host] = true; counties[e.county] = (counties[e.county] || 0) + 1;
+      out.push(e);
+    });
+    return out;
+  }
+  function showingPicks() { return !state.county && !state.q && state.cat === 'all' && !state.full; }
 
   function render() {
     var list = $('list');
@@ -259,18 +324,23 @@
     // Within each day: meetings with a posted time first, in time order; then
     // posted meetings with no time; then ones from a regular schedule.
     var rank = function (e) { return e.regular ? 2 : e.all_day ? 1 : 0; };
-    var rows = visible().sort(function (a, b) {
+    var highlightsOnly = showingPicks(), chosen = highlightsOnly ? picks() : null;
+    // Too few to be worth a highlights view: show the full list instead.
+    if (chosen && chosen.length < 3) { highlightsOnly = false; chosen = null; }
+    var rows = (chosen || visible()).sort(function (a, b) {
       var da = a.start.slice(0, 10), db = b.start.slice(0, 10);
       if (da !== db) return da < db ? -1 : 1;
       if (rank(a) !== rank(b)) return rank(a) - rank(b);
       return a.start < b.start ? -1 : a.start > b.start ? 1 : 0;
     });
-    var from = todayKey(), to = addDays(from, state.days);
+    var from = todayKey(), to = addDays(from, highlightsOnly ? 7 : span());
     var fmt = function (k) { return new Date(k + 'T12:00:00').toLocaleDateString(S.locale, { month: 'short', day: 'numeric' }); };
     $('range').textContent = state.q
       ? S.matches(rows.length, state.q)
-      : S.range(fmt(from), fmt(to), rows.length);
-    $('heading').textContent = S.heading(state.city, state.county);
+      : highlightsOnly ? S.picksRange(fmt(from), fmt(to)) : S.range(fmt(from), fmt(to), rows.length);
+    $('heading').textContent = highlightsOnly ? S.picksHeading
+      : state.county && !state.q && !state.extra ? S.weekHeading(state.city, state.county) : S.heading(state.city, state.county);
+    viewNote(highlightsOnly);
     // One county is the useful subscription. With no county picked, offer the
     // Legislature, which matters to everyone.
     var sub = $('subscribe'), connected = state.county && (!state.connected || state.connected[state.county]);
@@ -297,10 +367,31 @@
     });
 
     var lastKey = state.events.length ? state.events[state.events.length - 1].start.slice(0, 10) : from;
-    $('more').hidden = !!state.q || to >= lastKey;
+    $('more').hidden = !!state.q || highlightsOnly || to >= lastKey;
     Array.prototype.forEach.call($('chips').children, function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.cat === state.cat));
     });
+  }
+
+  // The line above the highlights, with the way to the full statewide list.
+  function viewNote(on) {
+    var box = $('view-note');
+    if (!box) {
+      box = el('div', 'view-note');
+      box.id = 'view-note';
+      $('list').parentNode.insertBefore(box, $('list'));
+    }
+    box.hidden = !on;
+    if (!on || box.childNodes.length) return;
+    box.appendChild(el('p', null, S.picksNote));
+    var b = el('button', 'more', S.seeAll);
+    b.type = 'button';
+    b.addEventListener('click', function () {
+      state.full = true; render();
+      // The button goes away; keep keyboard users at the top of the new list.
+      $('heading').setAttribute('tabindex', '-1'); $('heading').focus();
+    });
+    box.appendChild(b);
   }
 
   function setup() {
@@ -313,7 +404,7 @@
     });
     // Pressing Enter in the search box shouldn't reload the page.
     if ($('search')) $('search').addEventListener('submit', function (ev) { ev.preventDefault(); });
-    $('more').addEventListener('click', function () { state.days += 14; render(); });
+    $('more').addEventListener('click', function () { state.extra += 14; render(); });
     var timer;
     $('q').value = state.q;
     $('q').addEventListener('input', function () {
@@ -325,7 +416,7 @@
       }, 200);
     });
     $('county').addEventListener('change', function () {
-      state.county = $('county').value; state.city = '';
+      state.county = $('county').value; state.city = ''; state.extra = 0;
       savePlace({ county: state.county }); fillCities(); syncUrl(); render();
     });
     $('city').addEventListener('change', function () {
