@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-11-29T00:15:01-07:00</updated>
+  <updated>2026-11-29T00:27:39-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:c90cb7c31d9b:agenda</id>
+    <title>Agenda posted: Public Art Commission (2026-12-01 12:00)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6080/files"/>
+    <summary>City of Twin Falls · 2026-12-01 12:00 (MT) · 203 Main Ave East, Twin Falls</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:888429694a68:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-11-30 17:00)</title>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6991/files"/>
+    <summary>City of Twin Falls · 2026-11-30 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:56e48bc12af0:new</id>
     <title>New meeting: City Council Meeting (2027-01-25 17:00)</title>
