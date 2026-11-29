@@ -227,7 +227,7 @@ PDF_MAX = 45           # agendas read per night, at most
 PDF_SECONDS = 300      # and no more than five minutes on it
 PDF_BYTES = 8_000_000  # skip anything bigger: a packet, not an agenda
 PDF_PAGES = 4
-PDF_READER = 2         # bump when the item rules change, so agendas are read again
+PDF_READER = 3         # bump when the item rules change, so agendas are read again
 ITEM_MARK = re.compile(r"^\s*(?:(?P<mark>[IVX]{1,5}|[A-Za-z]|\d{1,2}(?:\.\d{1,2})?)[.)]|\((?:[A-Za-z]|\d{1,2})\)|[–•*-])\s+(?P<text>\S.*)$")
 TIME_ITEM = re.compile(r"^\s*\d{1,2}:\d{2}\s*(?:[ap]\.?m\.?)?\s*[–-]\s*(?P<text>\S.*)$", re.I)
 ITEM_TAIL = re.compile(r"\s*[\(\[](?:action(?: item)?|discussion(?:/action)?|information(?:al)?|possible action|decision|motion)[\)\]]\s*$", re.I)
@@ -271,7 +271,7 @@ def pdf_agenda_items(text):
             section = ""  # a time slot is its own item, not under the heading above
         heading = not timed and (item.endswith(":") and len(words) <= 5) or (len(words) <= 4 and not re.search(r"\d", item)
                    and (item.isupper() or HEADING.match(item.rstrip(":")) or SECTION_SKIP.search(item)
-                        or re.match(r"^(\w+ )?business$", item, re.I)))
+                        or re.match(r"^(\w+ )?(business|items|concerns|matters)$", item, re.I)))
         if heading:
             section = item.rstrip(":")
             rows.append([section, "", False])
@@ -295,22 +295,25 @@ def pdf_agenda_items(text):
 
 
 def pdf_highlights(events, old_events, start_day):
-    """Agenda items from PDF agendas, for soon meetings that have none yet.
-    An agenda read on an earlier night is reused while its link is unchanged."""
+    """Agenda items from PDF agendas, for soon meetings that have none yet:
+    the agenda link itself when it is a PDF, or the agenda file a portal
+    posted (`_agenda_pdf`, CivicClerk). An agenda read on an earlier night is
+    reused while its file is unchanged."""
     import io
     import time
     import pypdf
-    before = {(e["id"], e.get("agenda_url")): e for e in old_events if e.get("agenda_read") == PDF_READER}
+    before = {(e["id"], e.get("agenda_src") or e.get("agenda_url")): e
+              for e in old_events if e.get("agenda_read") == PDF_READER}
     deadline, read = time.monotonic() + PDF_SECONDS, 0
     for e in events:
-        url = e.get("agenda_url") or ""
-        if e.get("highlights") or e.get("cancelled") or not PDF_AGENDA.search(url):
+        url = e.get("_agenda_pdf") or e.get("agenda_url") or ""
+        if e.get("highlights") or e.get("cancelled") or not (e.get("_agenda_pdf") or PDF_AGENDA.search(url)):
             continue
         if datetime.fromisoformat(e["start"]).date() > start_day + timedelta(days=PDF_DAYS):
             continue
         old = before.get((e["id"], url))
         if old:
-            for k in ("highlights", "highlights_more", "agenda_text", "agenda_read"):
+            for k in ("highlights", "highlights_more", "agenda_text", "agenda_read", "agenda_src"):
                 if k in old:
                     e[k] = old[k]
             continue
@@ -325,8 +328,11 @@ def pdf_highlights(events, old_events, start_day):
             pages = pypdf.PdfReader(io.BytesIO(body)).pages[:PDF_PAGES]
             add_highlights(e, pdf_agenda_items("\n".join(pg.extract_text() or "" for pg in pages)))
             e["agenda_read"] = PDF_READER
+            if e.get("_agenda_pdf"):
+                e["agenda_src"] = url
         except Exception as exc:  # an unreadable agenda just goes without items
             print(f"[info] agenda {url}: {type(exc).__name__}", file=sys.stderr)
+    return read
 
 
 def soon(event, start_day):
@@ -449,6 +455,14 @@ def normalize_civicclerk(src, rows, tz):
             uid=str(r["id"]),
         ))
         events[-1]["_agenda"] = r.get("agendaId")
+        agenda = next((f for f in r.get("publishedFiles") or []
+                       if (f.get("type") or "").lower() == "agenda" and f.get("fileId")), None)
+        if agenda:
+            # The posted agenda file itself, read when the portal's items are
+            # only section headings; the card links the portal's files page.
+            events[-1]["agenda_url"] = f"https://{tenant}.portal.civicclerk.com/event/{r['id']}/files"
+            events[-1]["_agenda_pdf"] = (f"https://{tenant}.api.civicclerk.com/v1/Meetings/"
+                                         f"GetMeetingFileStream(fileId={agenda['fileId']},plainText=false)")
     return events
 
 
