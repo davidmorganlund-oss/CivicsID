@@ -27,7 +27,7 @@
       noneType: 'Nothing of this type is listed for these dates. Try another filter or show more weeks.',
       noneLoaded: 'No events are loaded yet. The calendar fills in after its first nightly run.',
       noneSearch: function (q) { return 'No upcoming meetings mention “' + q + '” here. Agendas post a few days ahead, so check back, or try a broader word or all of Idaho.'; },
-      allIdaho: 'All of Idaho', county: function (c) { return c + ' County'; }, linksOnly: ' (links only)',
+      allIdaho: 'All of Idaho', pickYourCounty: 'Pick your county', county: function (c) { return c + ' County'; }, linksOnly: ' (links only)',
       coverage: function (n) { return n >= 44 ? 'Meetings from all 44 Idaho counties.' : 'Meetings from ' + n + ' of Idaho’s 44 counties so far, and links to the county’s own calendar for the rest.'; },
       legDown: 'We can’t reach the Legislature’s calendar right now, so its committee meetings may be missing here. Check legislature.idaho.gov/calendar.',
       cantRead: function (c) { return 'We can’t read ' + c + ' County’s meeting calendar yet'; },
@@ -66,7 +66,7 @@
       noneType: 'No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre más semanas.',
       noneLoaded: 'Todavía no hay reuniones cargadas. El calendario se llena después de su primera actualización nocturna.',
       noneSearch: function (q) { return 'Ninguna reunión próxima menciona “' + q + '” aquí. Las agendas se publican unos días antes, así que vuelva a revisar, o pruebe una palabra más general o todo Idaho. Las agendas están en inglés.'; },
-      allIdaho: 'Todo Idaho', county: function (c) { return 'Condado de ' + c; }, linksOnly: ' (solo enlaces)',
+      allIdaho: 'Todo Idaho', pickYourCounty: 'Elija su condado', county: function (c) { return 'Condado de ' + c; }, linksOnly: ' (solo enlaces)',
       coverage: function (n) { return n >= 44 ? 'Reuniones de los 44 condados de Idaho.' : 'Reuniones de ' + n + ' de los 44 condados de Idaho, y enlaces al calendario del propio condado para los demás.'; },
       legDown: 'En este momento no podemos leer el calendario de la Legislatura, así que pueden faltar reuniones de sus comités. Consulte legislature.idaho.gov/calendar.',
       cantRead: function (c) { return 'Todavía no podemos leer el calendario del condado de ' + c; },
@@ -318,7 +318,15 @@
   }
   function showingPicks() { return !state.county && !state.q && state.cat === 'all' && !state.full; }
 
+  // Before a county is picked, the county menu asks for one. Once a county
+  // is picked, the same first choice reads as the way back to the whole state.
+  function labelAll() {
+    var o = $('county') && $('county').options[0];
+    if (o && o.value === '') o.text = state.county ? S.allIdaho : S.pickYourCounty;
+  }
+
   function render() {
+    labelAll();
     var list = $('list');
     list.textContent = '';
     // Within each day: meetings with a posted time first, in time order; then
@@ -441,6 +449,7 @@
     var sel = $('county');
     sel.textContent = '';
     sel.appendChild(new Option(S.allIdaho, ''));
+    labelAll();
     all.sort().forEach(function (c) {
       sel.appendChild(new Option(S.county(c) + (counties[c] ? '' : S.linksOnly), c, false, c === state.county));
     });
