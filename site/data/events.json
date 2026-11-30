@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T19:54:50-07:00",
+ "generated": "2026-11-30T05:21:23-07:00",
  "events": [
   {
    "id": "0be2b5ab4be5",
@@ -17840,6 +17840,25 @@
    "all_day": false,
    "location": "St. Anthony city building, 420 N. Bridge Street",
    "url": "https://www.cityofstanthony.org/page/city-council",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
+   "id": "516dfd1936a7",
+   "title": "Bingham County Commission",
+   "host": "Bingham County",
+   "source": "bingham-county",
+   "area": "countywide",
+   "county": "Bingham",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-29T08:15:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "501 N. Maple, Blackfoot",
+   "url": "https://www.binghamid.gov/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
