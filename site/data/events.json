@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T04:59:48-07:00",
+ "generated": "2026-11-29T19:54:50-07:00",
  "events": [
   {
    "id": "0be2b5ab4be5",
@@ -1989,6 +1989,24 @@
    "regular": true
   },
   {
+   "id": "c7ebf8cbcb26",
+   "title": "Strategic Plan Training",
+   "host": "Butte County Joint School District 111",
+   "source": "butte-schools",
+   "area": "Arco",
+   "county": "Butte",
+   "tz": "MT",
+   "category": "school",
+   "start": "2026-12-03T08:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36032234",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "69c750d06ea7",
    "title": "Bannock County Commissioners\u2019 Work Session and Claims Meeting",
    "host": "Bannock County",
@@ -3755,8 +3773,8 @@
    "cancelled": false
   },
   {
-   "id": "ba48cefd03d7",
-   "title": "Board of Trustees Regular Meeting",
+   "id": "4503b0a357ff",
+   "title": "Regular Board Meeting",
    "host": "Blaine County School District 61",
    "source": "blaine-schools",
    "area": "Hailey",
@@ -3766,12 +3784,11 @@
    "start": "2026-12-08T18:00:00-07:00",
    "end": null,
    "all_day": false,
-   "location": "Community Campus, 1050 Fox Acres Road, Hailey",
-   "url": "https://www.blaineschools.org/school-board/trustees/home",
+   "location": "Community Campus / Bullion Room 1050 Fox Acres Road, Hailey, Idaho",
+   "url": "https://blaineschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=387",
    "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false,
-   "regular": true
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "aedaaadef9dc",
@@ -13491,25 +13508,6 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
-  },
-  {
-   "id": "b577f9fb462b",
-   "title": "Board of Trustees Regular Meeting",
-   "host": "Blaine County School District 61",
-   "source": "blaine-schools",
-   "area": "Hailey",
-   "county": "Blaine",
-   "tz": "MT",
-   "category": "school",
-   "start": "2027-01-12T18:00:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "Community Campus, 1050 Fox Acres Road, Hailey",
-   "url": "https://www.blaineschools.org/school-board/trustees/home",
-   "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false,
-   "regular": true
   },
   {
    "id": "d8a2727501fe",
