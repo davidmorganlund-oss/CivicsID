@@ -91,11 +91,18 @@ def make_event(src, *, title, start, end=None, all_day=False, location="", url="
 # CivicsID only reads what a site allows automated readers to read. Every
 # request checks the host's robots.txt first (cached per run); a source whose
 # address is disallowed fails with a clear message instead of being fetched.
+# Exception, decided by David Lund (BarNone) on 2026-11-30: CivicWeb and
+# Diligent Community meeting portals, which disallow every automated reader,
+# are read anyway. They hold public meeting notices and agendas, and the
+# reader names itself and asks for one page per portal a night. Remove a host
+# from ROBOTS_EXEMPT to go back to honoring its robots.txt.
 # Paths are compared without regard to case, because these government sites
 # run on servers that ignore case (a rule for /common/modules/icalendar/ is
 # meant to cover /common/modules/iCalendar/ too).
 
 ROBOTS_AGENT = "CivicsID"
+ROBOTS_EXEMPT = re.compile(
+    r"(^|\.)(civicweb\.net|diligent\.community|community\.highbond\.com|community\.diligentoneplatform\.com)$", re.I)
 _robots_cache = {}
 
 
@@ -134,6 +141,8 @@ def robots_rules(host_url):
 
 def check_robots(url):
     from urllib.parse import urlsplit
+    if ROBOTS_EXEMPT.search(urlsplit(url).hostname or ""):
+        return
     rules = robots_rules(url)
     if rules is None:
         return
@@ -973,8 +982,16 @@ def fetch_primegov(src, start_day, end_day, tz):
 
 # --- CivicWeb (iCompass) portals: the meeting schedule's JSON service ---
 
+def civicweb_site(src):
+    """CivicWeb portals live at <tenant>.civicweb.net. Diligent Community
+    portals (*.diligent.community, *.community.highbond.com,
+    *.community.diligentoneplatform.com) run the same software; give those as
+    `site`, e.g. https://blaineschools.community.highbond.com."""
+    return (src.get("site") or f"https://{src['tenant']}.civicweb.net").rstrip("/")
+
+
 def normalize_civicweb(src, rows, tz):
-    tenant = src["tenant"]
+    site = civicweb_site(src)
     events = []
     for r in rows:
         raw = r.get("MeetingDateTime") or ""
@@ -983,17 +1000,18 @@ def normalize_civicweb(src, rows, tz):
         start = datetime.strptime(raw[:16], "%Y-%m-%d %H:%M").replace(tzinfo=tz)
         # Names end with the date ("Planning Commission - Dec 17 2026"); the site shows its own.
         name = re.sub(r"\s*-\s*\d{1,2} [A-Z][a-z]{2} \d{4}$|\s*-\s*[A-Z][a-z]{2} \d{1,2} \d{4}$", "", r.get("Name") or "")
+        # The meeting's page on the portal, where its agenda and packet are posted.
         events.append(make_event(
             src, title=name or "Public meeting", start=start,
             location=r.get("MeetingLocation") or "",
-            url=f"https://{tenant}.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id={r.get('Id')}",
+            url=f"{site}/Portal/MeetingInformation.aspx?Org=Cal&Id={r.get('Id')}",
             uid=str(r.get("Id", "")),
         ))
     return events
 
 
 def fetch_civicweb(src, start_day, end_day, tz):
-    rows = get(f"https://{src['tenant']}.civicweb.net/Services/MeetingsService.svc/meetings",
+    rows = get(f"{civicweb_site(src)}/Services/MeetingsService.svc/meetings",
                {"from": start_day.isoformat(), "to": end_day.isoformat(), "loadmore": "false"}).json()
     return normalize_civicweb(src, rows, tz)
 
