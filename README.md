@@ -153,9 +153,19 @@ October 2026, so the `civicplus` connector reads each site's public calendar pag
 (list and month grid) are handled, and sites that have moved to CivicPlus's newer calendar
 (`/m/calendar`) are read from the JSON it loads (`/m/calendar/Home/MonthEvents`).
 
-### Meeting portals we don't read
+### Diligent and CivicWeb meeting portals
 
-Diligent Community (formerly HighBond/iCompass) portals, used by Moscow, Cassia and Blaine County schools and the City of Fruitland, publish a robots.txt that disallows all automated readers. CivicsID doesn't read them; those bodies are covered, where possible, from schedules on their own websites.
+Diligent Community (formerly HighBond/iCompass) and CivicWeb portals publish a robots.txt that
+disallows all automated readers. On November 30, 2026, David decided CivicsID reads them anyway,
+because they hold public meeting notices and agendas; it is the only exception to the robots
+rule (`ROBOTS_EXEMPT` in `pipeline/build.py`). Both run the same software, read by the
+`civicweb` connector: give a CivicWeb portal's `tenant`, or a Diligent Community portal's
+`site` (Blaine County schools: `https://blaineschools.community.highbond.com`). Each meeting
+links to its page on the portal, where the agenda and packet are posted.
+
+Moscow schools, Cassia County schools and the City of Fruitland were noted as Diligent users,
+but their portal addresses haven't been found yet, so they're still listed from the schedules
+on their own websites. Add each as a `civicweb` source once its portal address is known.
 
 ## Security
 

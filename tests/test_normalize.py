@@ -1018,3 +1018,20 @@ def test_pdf_agenda_skips_notices_and_minutes():
 5. Planning Job Descriptions Update: Planner I, Permit Technician
 """
     assert build.pick_highlights(build.pdf_agenda_items(text)) == ["Planning Job Descriptions Update: Planner I, Permit Technician"]
+
+
+def test_diligent_portals_are_read_despite_robots(monkeypatch):
+    monkeypatch.setattr(build, "robots_rules", lambda url: (_ for _ in ()).throw(AssertionError("robots checked")))
+    for url in ["https://blaineschools.community.highbond.com/Services/MeetingsService.svc/meetings",
+                "https://skps.diligent.community/Portal/", "https://x.community.diligentoneplatform.com/a",
+                "https://cityofx.civicweb.net/Portal/"]:
+        build.check_robots(url)
+
+
+def test_civicweb_site_for_diligent_community():
+    src = {"id": "blaine-schools", "name": "Blaine County School District 61", "area": "Hailey", "county": "Blaine",
+           "site": "https://blaineschools.community.highbond.com/"}
+    (e,) = build.normalize_civicweb(src, [{"Id": 9, "MeetingDateTime": "2026-12-08 18:00",
+                                          "Name": "Regular Board Meeting - Dec 08 2026"}], TZ)
+    assert e["title"] == "Regular Board Meeting"
+    assert e["url"] == "https://blaineschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=9"
