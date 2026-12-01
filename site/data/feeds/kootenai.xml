@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-11-30T05:21:23-07:00</updated>
+  <updated>2026-12-01T06:20:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:d6f5a0c6f260:new</id>
+    <title>New meeting: Dennis Grant from Streets Retirement Party (2026-12-15 11:30)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://cdalibrary.libcal.com/event/18118506"/>
+    <summary>City of Coeur d'Alene · 2026-12-15 11:30 (PT) · Community Room (Room 116)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:207ca2027435:new</id>
+    <title>New meeting: Planning and Zoning Commission Meeting (2026-12-07 17:30)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=776755"/>
+    <summary>City of Hayden · 2026-12-07 17:30 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Public hearing: PZE-26-0124 Title 11 &amp; 12 Code Amendments ACTION ITEM - this public hearing is for the changes made to Title 11: Zoning…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f96f81525a6a:new</id>
+    <title>New meeting: Special Historic Preservation Commission Meeting With Shpo (2026-12-04 11:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=779637"/>
+    <summary>City of Hayden · 2026-12-04 11:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Meeting with State Historic Preservation Office (SHPO)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:48c49954e5d8:agenda</id>
+    <title>Agenda posted: BOCC: Human Resources (2026-12-03 10:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12032026-6185"/>
+    <summary>Kootenai County · 2026-12-03 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:48c49954e5d8:cancelled</id>
+    <title>Cancelled: BOCC: Human Resources (2026-12-03 10:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=4959"/>
+    <summary>Kootenai County · 2026-12-03 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:52b9d2d0e9c0:new</id>
+    <title>New meeting: Workshop of the LJSD Board of Trustees (2026-12-02 18:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2129?meeting=780284"/>
+    <summary>Lakeland Joint School District 272 · 2026-12-02 18:00 (PT) · Administrative Offices, 15506 N. Washington St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:385171a419e3:new</id>
     <title>New meeting: Planning &amp; Zoning Commission (2027-01-28 13:30)</title>

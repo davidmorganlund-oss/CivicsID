@@ -3,9 +3,9 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Lewis County
 BEGIN:VEVENT
-UID:6e6888ca9682@civicsid
-DTSTAMP:20261130T122123Z
-DTSTART;VALUE=DATE:20261130
+UID:7bc1866a3bdb@civicsid
+DTSTAMP:20261201T132010Z
+DTSTART;VALUE=DATE:20261207
 SUMMARY:Board of Lewis County Commissioners (Regular Business Meeting) (Lew
  is County)
 LOCATION:Lewis County Courthouse\, 510 Oak St\, Nezperce

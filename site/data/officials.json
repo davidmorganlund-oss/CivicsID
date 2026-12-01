@@ -1,21 +1,21 @@
 {
- "generated": "2026-11-30T05:26:15-07:00",
+ "generated": "2026-12-01T06:25:35-07:00",
  "legislators": {
   "16": {
    "senate": [
     {
-     "name": "Ali Rabe",
+     "name": "So\u00f1ia Galaviz",
      "party": "Democrat",
      "phone": "",
-     "email": "arabe@senate.idaho.gov"
+     "email": ""
     }
    ],
    "house": [
     {
-     "name": "So\u00f1ia Galaviz",
+     "name": "Megan Woller",
      "party": "Democrat",
      "phone": "",
-     "email": "sgalaviz@house.idaho.gov",
+     "email": "",
      "seat": "A"
     },
     {
@@ -142,10 +142,10 @@
    ],
    "house": [
     {
-     "name": "Lori McCann",
+     "name": "Colton Bennett",
      "party": "Republican",
-     "phone": "208-743-5517",
-     "email": "lmccann@house.idaho.gov",
+     "phone": "",
+     "email": "",
      "seat": "A"
     },
     {
@@ -331,10 +331,10 @@
      "seat": "A"
     },
     {
-     "name": "Lucas Cayler",
+     "name": "Debbie Geyer",
      "party": "Republican",
-     "phone": "208-800-2579",
-     "email": "lcayler@house.idaho.gov",
+     "phone": "",
+     "email": "",
      "seat": "B"
     }
    ]
@@ -487,10 +487,10 @@
      "seat": "A"
     },
     {
-     "name": "Faye Thompson",
+     "name": "Brian Beckley",
      "party": "Republican",
-     "phone": "208-634-6569",
-     "email": "fthompson@house.idaho.gov",
+     "phone": "",
+     "email": "",
      "seat": "B"
     }
    ]
@@ -524,10 +524,10 @@
   "24": {
    "senate": [
     {
-     "name": "Glenneda Zuiderveld",
+     "name": "Brent D Reinke",
      "party": "Republican",
      "phone": "",
-     "email": "gzuiderveld@senate.idaho.gov"
+     "email": ""
     }
    ],
    "house": [
@@ -539,10 +539,10 @@
      "seat": "A"
     },
     {
-     "name": "Steve Miller",
+     "name": "Chance Requa",
      "party": "Republican",
-     "phone": "208-332-1061",
-     "email": "smiller@house.idaho.gov",
+     "phone": "",
+     "email": "",
      "seat": "B"
     }
    ]
@@ -550,10 +550,10 @@
   "15": {
    "senate": [
     {
-     "name": "Codi Galloway",
-     "party": "Republican",
-     "phone": "208-614-2634",
-     "email": "cgalloway@senate.idaho.gov"
+     "name": "Nancy Gregory",
+     "party": "Democrat",
+     "phone": "",
+     "email": ""
     }
    ],
    "house": [
@@ -565,10 +565,10 @@
      "seat": "A"
     },
     {
-     "name": "Dori Healey",
-     "party": "Republican",
-     "phone": "208-718-0464",
-     "email": "dhealey@house.idaho.gov",
+     "name": "Jae Etchart",
+     "party": "Democrat",
+     "phone": "",
+     "email": "",
      "seat": "B"
     }
    ]
@@ -576,18 +576,18 @@
   "1": {
    "senate": [
     {
-     "name": "Jim Woodward",
+     "name": "Scott Herndon",
      "party": "Republican",
      "phone": "",
-     "email": "jwoodward@senate.idaho.gov"
+     "email": ""
     }
    ],
    "house": [
     {
-     "name": "Mark Sauter",
+     "name": "Jane Sauter",
      "party": "Republican",
      "phone": "",
-     "email": "msauter@house.idaho.gov",
+     "email": "",
      "seat": "A"
     },
     {
@@ -654,25 +654,25 @@
   "25": {
    "senate": [
     {
-     "name": "Josh Kohl",
+     "name": "Casey Swensen",
      "party": "Republican",
      "phone": "",
-     "email": "jkohl@senate.idaho.gov"
+     "email": ""
     }
    ],
    "house": [
     {
-     "name": "Don Hall",
+     "name": "Grayson Stone",
      "party": "Republican",
      "phone": "",
-     "email": "dhall@house.idaho.gov",
+     "email": "",
      "seat": "A"
     },
     {
-     "name": "David Leavitt",
+     "name": "Cherie Vollmer",
      "party": "Republican",
-     "phone": "208-358-0203",
-     "email": "dleavitt@house.idaho.gov",
+     "phone": "",
+     "email": "",
      "seat": "B"
     }
    ]
@@ -714,17 +714,17 @@
    ],
    "house": [
     {
-     "name": "Dustin Manwaring",
-     "party": "Republican",
-     "phone": "208-252-5295",
-     "email": "dmanwaring@house.idaho.gov",
+     "name": "Mary Shea",
+     "party": "Democrat",
+     "phone": "",
+     "email": "",
      "seat": "A"
     },
     {
-     "name": "Tanya Burgoyne",
-     "party": "Republican",
-     "phone": "208-252-5502",
-     "email": "tburgoyne@house.idaho.gov",
+     "name": "Nate Roberts",
+     "party": "Democrat",
+     "phone": "",
+     "email": "",
      "seat": "B"
     }
    ]
@@ -766,17 +766,17 @@
    ],
    "house": [
     {
-     "name": "Mike Pohanka",
-     "party": "Republican",
-     "phone": "208-490-4709",
-     "email": "mpohanka@house.idaho.gov",
+     "name": "Anita Janis",
+     "party": "Democrat",
+     "phone": "",
+     "email": "",
      "seat": "A"
     },
     {
-     "name": "Jack Nelsen",
-     "party": "Republican",
-     "phone": "208-320-1921",
-     "email": "jnelsen@house.idaho.gov",
+     "name": "Kevin Marsh",
+     "party": "Democrat",
+     "phone": "",
+     "email": "",
      "seat": "B"
     }
    ]
@@ -844,10 +844,10 @@
    ],
    "house": [
     {
-     "name": "John Vander Woude",
+     "name": "Kelly Walton",
      "party": "Republican",
-     "phone": "208-888-4210",
-     "email": "jvanderwoude@house.idaho.gov",
+     "phone": "",
+     "email": "",
      "seat": "A"
     },
     {

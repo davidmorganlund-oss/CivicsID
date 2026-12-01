@@ -4,7 +4,20 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-11-30T05:21:23-07:00</updated>
+  <updated>2026-12-01T06:20:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicsid.org,2026:21777d852eb2:new</id>
+    <title>New meeting: Clark County BOCC Special Meeting (2026-12-01)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://www.clark-co.id.gov/AgendaCenter"/>
+    <summary>Clark County · 2026-12-01 (MT) · Commissioners' Chambers, 224 W. Main Street, Dubois · On the agenda: 1:30 Rick Donohoo; 2:10 Brandyn Knight; 2:50 Will Empey Decision for Appointing New Sheriff Action Items</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:21777d852eb2:agenda</id>
+    <title>Agenda posted: Clark County BOCC Special Meeting (2026-12-01)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://www.clark-co.id.gov/AgendaCenter/ViewFile/Agenda/_12012026-33"/>
+    <summary>Clark County · 2026-12-01 (MT) · Commissioners' Chambers, 224 W. Main Street, Dubois · On the agenda: 1:30 Rick Donohoo; 2:10 Brandyn Knight; 2:50 Will Empey Decision for Appointing New Sheriff Action Items</summary>
+  </entry>
 </feed>
