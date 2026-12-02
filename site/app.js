@@ -295,9 +295,10 @@
 
   // With no county picked and nothing searched, the list opens on a handful of
   // this week's meetings from across the state instead of all of them: ones
-  // with agenda items or public hearings first, no more than one per host.
+  // with agenda items or public hearings first, no more than one per host,
+  // and none that have already started.
   function picks() {
-    var from = todayKey(), to = addDays(from, 7);
+    var from = todayKey(), to = addDays(from, 7), now = Date.now();
     var score = function (e) {
       return (e.highlights && e.highlights.length ? 4 : 0) + (e.category === 'hearing' ? 3 : 0) +
         (safeUrl(e.agenda_url) ? 1 : 0) + (e.category === 'council' || e.category === 'school' || e.category === 'legislature' ? 1 : 0) -
@@ -305,14 +306,19 @@
     };
     var pool = state.events.filter(function (e) {
       var key = e.start.slice(0, 10);
-      return key >= from && key <= to && !e.cancelled && !closedKind(e) && e.category !== 'library' && e.category !== 'other' &&
+      return key >= from && key <= to && (e.all_day || !(Date.parse(e.start) < now)) && !e.cancelled && !closedKind(e) && e.category !== 'library' && e.category !== 'other' &&
         (!e.regular || safeUrl(e.agenda_url));
     }).sort(function (a, b) { return score(b) - score(a) || (a.start < b.start ? -1 : 1); });
-    var hosts = {}, counties = {}, out = [];
-    pool.forEach(function (e) {
-      if (out.length >= 6 || hosts[e.host] || (counties[e.county] || 0) >= 2) return;
-      hosts[e.host] = true; counties[e.county] = (counties[e.county] || 0) + 1;
-      out.push(e);
+    // Spread the picks across the week: no more than two from any one day,
+    // unless the week is too thin to fill six that way.
+    var hosts = {}, counties = {}, days = {}, out = [];
+    [2, 7].forEach(function (perDay) {
+      pool.forEach(function (e) {
+        var day = e.start.slice(0, 10);
+        if (out.length >= 6 || hosts[e.host] || (counties[e.county] || 0) >= 2 || (days[day] || 0) >= perDay) return;
+        hosts[e.host] = true; counties[e.county] = (counties[e.county] || 0) + 1; days[day] = (days[day] || 0) + 1;
+        out.push(e);
+      });
     });
     return out;
   }

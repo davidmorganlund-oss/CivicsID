@@ -263,3 +263,6 @@ h3 { font-family: var(--sans); }
 .footer-links a { color: inherit; }
 
 .actions a.report { color: var(--muted); font-weight: 500; font-size: 14px; }
+
+/* The hidden attribute always wins, even on elements whose class sets display. */
+[hidden] { display: none !important; }
