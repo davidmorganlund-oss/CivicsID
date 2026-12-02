@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-01T20:58:09-07:00</updated>
+  <updated>2026-12-02T06:21:42-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:c3cc9159fb9c:agenda</id>
@@ -33,20 +33,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12022026-486?html=true"/>
     <summary>City of McCall · 2026-12-02 09:00 (MT) · Hershberger Room, 218 Park Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a02d71a23fe9:new</id>
-    <title>New meeting: Waterways Committee Meeting (2026-12-01 09:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://www.valleycountyid.gov/events/18460/"/>
-    <summary>Valley County · 2026-12-01 09:00 (MT) · Valley County Emergency Operations Center · On the agenda: Number of Buoys on Payette Lake: Procedures &amp; Approvals; Certification of Marine Deputies for next year; BOR contract Next Waterways Meeting Jan. 5, 2027</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a02d71a23fe9:agenda</id>
-    <title>Agenda posted: Waterways Committee Meeting (2026-12-01 09:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://www.valleycountyid.gov/meetingfiles/18460/agendas/e531c6d8b23b46afa977e5e3f5b92f3f.pdf"/>
-    <summary>Valley County · 2026-12-01 09:00 (MT) · Valley County Emergency Operations Center · On the agenda: Number of Buoys on Payette Lake: Procedures &amp; Approvals; Certification of Marine Deputies for next year; BOR contract Next Waterways Meeting Jan. 5, 2027</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:2990f3277967:new</id>
@@ -96,26 +82,5 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://www.valleycountyid.gov/events/18432/"/>
     <summary>Valley County · 2027-01-04 09:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2212c0917d34:agenda</id>
-    <title>Agenda posted: Tree Advisory Committee (2026-12-01 12:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12012026-482?html=true"/>
-    <summary>City of McCall · 2026-12-01 12:00 (MT) · Transit Center, 210 Park St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:fd397bdcb1ff:new</id>
-    <title>New meeting: Notice of Council Quorum (2026-12-01 09:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2385"/>
-    <summary>City of McCall · 2026-12-01 09:00 (MT) · The Grove Hotel</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:fd397bdcb1ff:agenda</id>
-    <title>Agenda posted: Notice of Council Quorum (2026-12-01 09:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12012026-483?html=true"/>
-    <summary>City of McCall · 2026-12-01 09:00 (MT) · The Grove Hotel</summary>
   </entry>
 </feed>
