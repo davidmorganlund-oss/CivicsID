@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-01T06:20:10-07:00</updated>
+  <updated>2026-12-01T20:58:09-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:331ad9f0ba52:new</id>
+    <title>New meeting: Chubbuck Development Authority (2026-12-08 17:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://cityofchubbuck.us/event/chubbuck-development-authority-45/"/>
+    <summary>City of Chubbuck · 2026-12-08 17:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:79eabd9d7a1a:new</id>
+    <title>New meeting: Parks &amp; Rec. Advisory Committee (2026-12-07 15:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://cityofchubbuck.us/event/parks-rec-advisory-committee-3/"/>
+    <summary>City of Chubbuck · 2026-12-07 15:00 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:abf9367be1e4:new</id>
     <title>New meeting: Notice of Quorum (2026-12-04 11:30)</title>
@@ -19,6 +33,13 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://www.pocatello.gov/AgendaCenter/ViewFile/Agenda/_12032026-1973"/>
     <summary>City of Pocatello · 2026-12-03 17:30 (MT) · Council Chambers, 911 N 7th Ave · On the agenda: business days’ advance notice at sbeebe@pocatello.gov; 208.234.6248; or 5815 South 5th Avenue, Pocatello, Idaho. Advance notification…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:e4a2c8face95:new</id>
+    <title>New meeting: Capital Improvement Program (CIP) Committee Meeting (2026-12-03 14:30)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031884"/>
+    <summary>Pocatello/Chubbuck School District 25 · 2026-12-03 14:30 (MT)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:48548c0cbc42:agenda</id>
@@ -115,7 +136,7 @@
     <id>tag:civicsid.org,2026:69c750d06ea7:new</id>
     <title>New meeting: Bannock County Commissioners’ Work Session and Claims Meeting (2026-12-03 09:00)</title>
     <updated>2026-11-21T12:00:00Z</updated>
-    <link href="https://www.bannockcounty.gov/event/bannock-county-commissioners-work-session-and-claims-meeting-action-items-2/"/>
+    <link href="https://www.bannockcounty.gov/event/work-session-3dec-2026/"/>
     <summary>Bannock County · 2026-12-03 09:00 (MT) · Bannock County Courthouse, room 119</summary>
   </entry>
   <entry>

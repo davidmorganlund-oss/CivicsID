@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-01T06:20:10-07:00</updated>
+  <updated>2026-12-01T20:58:09-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:d6f5a0c6f260:new</id>
@@ -47,13 +47,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://meetings.boardbook.org/Public/Agenda/2129?meeting=780284"/>
     <summary>Lakeland Joint School District 272 · 2026-12-02 18:00 (PT) · Administrative Offices, 15506 N. Washington St.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:385171a419e3:new</id>
-    <title>New meeting: Planning &amp; Zoning Commission (2027-01-28 13:30)</title>
-    <updated>2026-11-29T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5511"/>
-    <summary>Kootenai County · 2027-01-28 13:30 (PT) · 451 N Government Way</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:deeae499811e:new</id>
@@ -126,20 +119,6 @@
     <summary>Kootenai County · 2026-12-10 18:00 (PT) · 451 Government Way</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:464399df914f:agenda</id>
-    <title>Agenda posted: Planning &amp; Zoning Commission 1:30 Workshop (2026-12-10 13:30)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12102026-6180"/>
-    <summary>Kootenai County · 2026-12-10 13:30 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:4aa59e2ae8d4:agenda</id>
-    <title>Agenda posted: Planning &amp; Zoning Commission (2026-12-03 13:30)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12032026-6179"/>
-    <summary>Kootenai County · 2026-12-03 13:30 (PT) · 451 N Government Way · On the agenda: Workshop; Comprehensive Plan – Future Land Use Map Review with SCJ Alliance; ORA26--0008 Data Center Ordinance</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:35fd4c38ed6d:agenda</id>
     <title>Agenda posted: Aquifer Protection District Advisory Board (2026-12-02 16:00)</title>
     <updated>2026-11-26T12:00:00Z</updated>
@@ -150,7 +129,7 @@
     <id>tag:civicsid.org,2026:67512813fe9f:agenda</id>
     <title>Agenda posted: BOCC: Business Meeting (2026-12-01 14:00)</title>
     <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12012026-6181"/>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12012026-6186"/>
     <summary>Kootenai County · 2026-12-01 14:00 (PT) · 451 Government Way · On the agenda: Bid-Opening Bid#RFQ / Request for Qualifications / CM/GC Services / Juvenile Justice Center Chiller Upgrade / Building and Grounds; Financial/Budget: Purchase Approval for Plastic Sheeting / Solid Waste; Financial/Budget: Purchase Approval of HDPE Pipe / Solid Waste</summary>
   </entry>
   <entry>
@@ -285,13 +264,6 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://communitylibrary.libcal.com/event/17409310"/>
     <summary>Community Library Network · 2027-01-21 14:00 (PT) · Post Falls Library, Meeting Room 1, Meeting Room 2</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:f5097a152ebb:new</id>
-    <title>New meeting: Planning &amp; Zoning Commission (2027-01-21 13:30)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5510"/>
-    <summary>Kootenai County · 2027-01-21 13:30 (PT) · 451 N Government Way</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:0d7197c288db:new</id>

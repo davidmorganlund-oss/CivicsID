@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:20:10-07:00",
+ "generated": "2026-12-01T20:58:09-07:00",
  "events": [
   {
    "id": "4b4c48d18795",
@@ -137,8 +137,7 @@
    "url": "https://www.bonnersferry.id.gov/AgendaCenter",
    "agenda_url": "https://www.bonnersferry.id.gov/AgendaCenter/ViewFile/Agenda/_12012026-170",
    "note": "",
-   "cancelled": false,
-   "agenda_read": 3
+   "cancelled": true
   },
   {
    "id": "167e5952da56",
@@ -409,6 +408,24 @@
    "agenda_read": 3
   },
   {
+   "id": "f96d38ea85c5",
+   "title": "Board of County Commissioners: Legal Staff/Executive Session (Idaho Code \u00a7 74-206 (1))CANCELLED",
+   "host": "Ada County",
+   "source": "ada-county",
+   "area": "countywide",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-01T09:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise",
+   "url": "https://adacounty.id.gov/commissioners/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "a9269b09b06e",
    "title": "Board of County Commissioners",
    "host": "Canyon County",
@@ -634,7 +651,7 @@
    "all_day": false,
    "location": "451 Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=4939",
-   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12012026-6181",
+   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12012026-6186",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -642,8 +659,8 @@
     "Financial/Budget: Purchase Approval for Plastic Sheeting / Solid Waste",
     "Financial/Budget: Purchase Approval of HDPE Pipe / Solid Waste"
    ],
-   "highlights_more": 7,
-   "agenda_text": "Bid-Opening Bid#RFQ / Request for Qualifications / CM/GC Services / Juvenile Justice Center Chiller Upgrade / Building and Grounds \u00b7 Financial/Budget: Purchase Approval for Plastic Sheeting / Solid Waste \u00b7 Financial/Budget: Purchase Approval of HDPE Pipe / Solid Waste \u00b7 Subscription Renewal Agreement / DataBank / Information Technology \u00b7 Board Approval Request \u00b7 Joint Powers Agreement / Kootenai County / Law Enforcement Services / City of Hayden / Sheriff \u00b7 Grant Agreement # EMPG26TB2800 / FY26 Emergency Management Performance Grant (EMPG) Award / Idaho Office of Emergency Management (IOEM)\u2026 \u00b7 Lease Termination AAL-2022-100 Hangar Sale / GCM Hangar, LLC / Airport \u00b7 Ground Lease AAL-2026-1800 Hangar Purchase / TFT, LLC / Airport \u00b7 Speaker Replacement Contract / VIP Production Northwest, Inc / BOCC",
+   "highlights_more": 8,
+   "agenda_text": "Bid-Opening Bid#RFQ / Request for Qualifications / CM/GC Services / Juvenile Justice Center Chiller Upgrade / Building and Grounds \u00b7 Financial/Budget: Purchase Approval for Plastic Sheeting / Solid Waste \u00b7 Financial/Budget: Purchase Approval of HDPE Pipe / Solid Waste \u00b7 Subscription Renewal Agreement / DataBank / Information Technology \u00b7 Board Approval Request \u00b7 Grant Agreement # EMPG26TB2800 / FY26 Emergency Management Performance Grant (EMPG) Award / Idaho Office of Emergency Management (IOEM)\u2026 \u00b7 Lease Termination AAL-2022-100 Hangar Sale / GCM Hangar, LLC / Airport \u00b7 Ground Lease AAL-2026-1800 Hangar Purchase / TFT, LLC / Airport \u00b7 Speaker Replacement Contract / VIP Production Northwest, Inc / BOCC \u00b7 Renewal of Stop Loss Agreement / Effective January 1, 2027 / BCS Insurance Company / Contains Revised Proposal for 2027 / Human Resources \u00b7 Joint Powers Agreement / Kootenai County / Law Enforcement Services / City of Hayden Lake / Sheriff",
    "agenda_read": 3
   },
   {
@@ -1000,7 +1017,7 @@
    "start": "2026-12-01T19:00:00-07:00",
    "end": null,
    "all_day": false,
-   "location": "",
+   "location": "Liberty Hall at Freedom Park",
    "url": "https://www.staridaho.org/Calendar.aspx?EID=343",
    "agenda_url": "",
    "note": "",
@@ -1266,6 +1283,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "fd7664f380d0",
+   "title": "Planning and Zoning Work Session",
+   "host": "City of Twin Falls",
+   "source": "twin-falls",
+   "area": "Twin Falls",
+   "county": "Twin Falls",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-02T12:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://twinfallsid.portal.civicclerk.com/event/7109/overview",
+   "agenda_url": "https://twinfallsid.portal.civicclerk.com/event/7109/files",
+   "note": "",
+   "cancelled": true
   },
   {
    "id": "4ebad09eeb42",
@@ -1646,6 +1681,25 @@
    ]
   },
   {
+   "id": "23181b8c7830",
+   "title": "Special City Council Meeting (PDF)",
+   "host": "City of Bonners Ferry",
+   "source": "bonners-ferry-pz",
+   "area": "Bonners Ferry",
+   "county": "Boundary",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-03T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://www.bonnersferry.id.gov/AgendaCenter",
+   "agenda_url": "https://www.bonnersferry.id.gov/AgendaCenter/ViewFile/Agenda/_12032026-171",
+   "note": "",
+   "cancelled": false,
+   "agenda_read": 3
+  },
+  {
    "id": "c7ebf8cbcb26",
    "title": "Strategic Plan Training",
    "host": "Butte County Joint School District 111",
@@ -1676,7 +1730,7 @@
    "end": "2026-12-03T10:00:00-07:00",
    "all_day": false,
    "location": "Bannock County Courthouse, room 119",
-   "url": "https://www.bannockcounty.gov/event/bannock-county-commissioners-work-session-and-claims-meeting-action-items-2/",
+   "url": "https://www.bannockcounty.gov/event/work-session-3dec-2026/",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -1847,29 +1901,22 @@
    "agenda_read": 3
   },
   {
-   "id": "4aa59e2ae8d4",
-   "title": "Planning & Zoning Commission",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-03T13:30:00-08:00",
-   "end": "2026-12-03T15:30:00-08:00",
+   "id": "e4a2c8face95",
+   "title": "Capital Improvement Program (CIP) Committee Meeting",
+   "host": "Pocatello/Chubbuck School District 25",
+   "source": "pocatello-schools",
+   "area": "Pocatello",
+   "county": "Bannock",
+   "tz": "MT",
+   "category": "school",
+   "start": "2026-12-03T14:30:00-07:00",
+   "end": null,
    "all_day": false,
-   "location": "451 N Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=5150",
-   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12032026-6179",
+   "location": "",
+   "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031884",
+   "agenda_url": "",
    "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Workshop",
-    "Comprehensive Plan \u2013 Future Land Use Map Review with SCJ Alliance",
-    "ORA26--0008 Data Center Ordinance"
-   ],
-   "highlights_more": 0,
-   "agenda_read": 3
+   "cancelled": false
   },
   {
    "id": "fa3e1ca67ced",
@@ -1885,9 +1932,17 @@
    "all_day": false,
    "location": "Jerome Council Chambers, 100 E Avenue A",
    "url": "https://www.ci.jerome.id.us/Calendar.aspx?EID=842",
-   "agenda_url": "",
+   "agenda_url": "https://www.ci.jerome.id.us/AgendaCenter/ViewFile/Agenda/_12032026-801",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Consider Property Conveyance to the Jerome Recreation District, including deed restriction, and Related Conveyances for Right-of-Way \u2013\u2026",
+    "Approve agreement with the Jerome Recreation District for Agency funding of lights",
+    "Legislative update"
+   ],
+   "highlights_more": 2,
+   "agenda_text": "Consider Property Conveyance to the Jerome Recreation District, including deed restriction, and Related Conveyances for Right-of-Way \u2013\u2026 \u00b7 Approve agreement with the Jerome Recreation District for Agency funding of lights \u00b7 Legislative update \u00b7 Review and approve claims for December 2026 \u00b7 Review and approve staff financial reports for November 2026",
+   "agenda_read": 3
   },
   {
    "id": "bdc3f13c2749",
@@ -2653,6 +2708,24 @@
    "cancelled": false
   },
   {
+   "id": "79eabd9d7a1a",
+   "title": "Parks & Rec. Advisory Committee",
+   "host": "City of Chubbuck",
+   "source": "chubbuck",
+   "area": "Chubbuck",
+   "county": "Bannock",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-07T15:00:00-07:00",
+   "end": "2026-12-07T19:00:00-07:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://cityofchubbuck.us/event/parks-rec-advisory-committee-3/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "2418505b87b5",
    "title": "City Council Work Session",
    "host": "City of Idaho Falls",
@@ -3329,6 +3402,24 @@
    "all_day": false,
    "location": "Meridian City Hall",
    "url": "https://meridianid.portal.civicclerk.com/event/96/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "331ad9f0ba52",
+   "title": "Chubbuck Development Authority",
+   "host": "City of Chubbuck",
+   "source": "chubbuck",
+   "area": "Chubbuck",
+   "county": "Bannock",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-08T17:00:00-07:00",
+   "end": "2026-12-08T18:00:00-07:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://cityofchubbuck.us/event/chubbuck-development-authority-45/",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -4063,7 +4154,7 @@
    "all_day": false,
    "location": "McCall Golf Club / Banyans on the Green, 925 Fairway Dr",
    "url": "https://www.mccall.id.us/Calendar.aspx?EID=1514",
-   "agenda_url": "",
+   "agenda_url": "https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12092026-489?html=true",
    "note": "",
    "cancelled": false
   },
@@ -4654,9 +4745,16 @@
    "all_day": false,
    "location": "Lewiston City Hall, 1134 F Street, Lewiston",
    "url": "https://lewistonid.portal.civicclerk.com/event/910/overview",
-   "agenda_url": "",
+   "agenda_url": "https://lewistonid.portal.civicclerk.com/event/910/files",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "TOUR OF UNION GOSPEL MISSION \u2013 Chase Klappenback, Volunteer and Outreach Coordinator with UGM, will provide a tour of the UGM LC Valley\u2026",
+    "COMMISSIONER COMMENTS \u2013 Comments should not be related to an item currently before the Commission or an item that may come before the\u2026"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 3,
+   "agenda_src": "https://lewistonid.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4101,plainText=false)"
   },
   {
    "id": "05f71f495c58",
@@ -4675,24 +4773,6 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
-  },
-  {
-   "id": "464399df914f",
-   "title": "Planning & Zoning Commission 1:30 Workshop",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-10T13:30:00-08:00",
-   "end": "2026-12-10T15:30:00-08:00",
-   "all_day": false,
-   "location": "451 N Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=5151",
-   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12102026-6180",
-   "note": "",
-   "cancelled": true
   },
   {
    "id": "54ebb136085a",
@@ -7656,24 +7736,6 @@
    "cancelled": false
   },
   {
-   "id": "9113782ac721",
-   "title": "Planning & Zoning Commission",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-17T13:30:00-08:00",
-   "end": "2026-12-17T15:30:00-08:00",
-   "all_day": false,
-   "location": "451 N Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=5152",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "a24267861246",
    "title": "Board of Trustees Regular Meeting",
    "host": "Community Library Network",
@@ -9145,24 +9207,6 @@
    "regular": true
   },
   {
-   "id": "44c11575851a",
-   "title": "Planning & Zoning Commission",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-24T13:30:00-08:00",
-   "end": "2026-12-24T15:30:00-08:00",
-   "all_day": false,
-   "location": "451 N Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=5153",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": true
-  },
-  {
    "id": "71ac01a28bf0",
    "title": "Historic Preservation Commission Regular Meeting",
    "host": "City of Moscow",
@@ -10166,24 +10210,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "5d5334cc7c89",
-   "title": "Planning & Zoning Commission",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-31T13:30:00-08:00",
-   "end": "2026-12-31T15:30:00-08:00",
-   "all_day": false,
-   "location": "451 N Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=5154",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "c32a90903729",
@@ -11628,24 +11654,6 @@
    "url": "https://www.bonnercountyid.gov/events/102309/",
    "agenda_url": "",
    "note": "For Those Electronically Participating: Use of Zoom/Teams/YouTube is not intended as a substitute for in person, or written participation in the proceedings of County business. It is possible to have technology issues with the Zoom/Teams/YouTube to include, but not limited to, difficulty hearing and being heard. If you have information to communicate to the County, please come in person or send your information in writing. The County cannot assure that the information will be received via Zoom/Teams/YouTube. Use of Zoom/Teams/YouTube is at the risk of the user. Technology failure will not result in Bonner County re-agendizing and/or accepting post-deadline information on any given item or issue. In person attendance is recommended.",
-   "cancelled": false
-  },
-  {
-   "id": "8a3b662ff24f",
-   "title": "Planning & Zoning Commission",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-01-07T13:30:00-08:00",
-   "end": "2027-01-07T15:30:00-08:00",
-   "all_day": false,
-   "location": "451 N Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=5508",
-   "agenda_url": "",
-   "note": "",
    "cancelled": false
   },
   {
@@ -13265,6 +13273,24 @@
    "cancelled": false
   },
   {
+   "id": "ef6d36369c28",
+   "title": "Regular Board Meeting",
+   "host": "Blaine County School District 61",
+   "source": "blaine-schools",
+   "area": "Hailey",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "school",
+   "start": "2027-01-12T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Community Campus / Bullion Room 1050 Fox Acres Road, Hailey, Idaho",
+   "url": "https://blaineschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=399",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "d8a2727501fe",
    "title": "City Council Regular Evening Meeting",
    "host": "City of Boise",
@@ -13730,6 +13756,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "7271b1197296",
+   "title": "Development Impact Fee Advisory Committee",
+   "host": "City of Boise",
+   "source": "boise",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-13T12:00:00-07:00",
+   "end": "2027-01-13T13:00:00-07:00",
+   "all_day": false,
+   "location": "Boise Depot Meeting Station, 2603 W. Eastover Terrace",
+   "url": "https://pub-cityofboise.escribemeetings.com/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "a7589b3890fd",
@@ -14210,24 +14254,6 @@
    "all_day": false,
    "location": "451 N Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=5576",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "95e4ea554187",
-   "title": "Planning & Zoning Commission",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-01-14T13:30:00-08:00",
-   "end": "2027-01-14T15:30:00-08:00",
-   "all_day": false,
-   "location": "451 N Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=5509",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -15870,24 +15896,6 @@
    "regular": true
   },
   {
-   "id": "f5097a152ebb",
-   "title": "Planning & Zoning Commission",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-01-21T13:30:00-08:00",
-   "end": "2027-01-21T15:30:00-08:00",
-   "all_day": false,
-   "location": "451 N Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=5510",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "9f202d7fa46f",
    "title": "Board of Trustees Regular Meeting",
    "host": "Community Library Network",
@@ -17488,24 +17496,6 @@
    "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_01282027-6173",
    "note": "",
    "cancelled": true
-  },
-  {
-   "id": "385171a419e3",
-   "title": "Planning & Zoning Commission",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-01-28T13:30:00-08:00",
-   "end": "2027-01-28T15:30:00-08:00",
-   "all_day": false,
-   "location": "451 N Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=5511",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "caf9726cc1c0",

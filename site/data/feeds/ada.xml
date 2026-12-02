@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-01T06:20:10-07:00</updated>
+  <updated>2026-12-01T20:58:09-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:7271b1197296:new</id>
+    <title>New meeting: Development Impact Fee Advisory Committee (2027-01-13 12:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-01-13 12:00 (MT) · Boise Depot Meeting Station, 2603 W. Eastover Terrace</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:039d265e5529:agenda</id>
     <title>Agenda posted: Planning and Zoning Commission (2026-12-07 18:00)</title>
@@ -33,6 +40,20 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=0446e682-aa22-4b20-83d2-feb2d3e22eca&amp;Agenda=Agenda&amp;lang=English"/>
     <summary>City of Boise · 2026-12-02 17:00 (MT) · City Hall - 3rd Floor Greenbelt Room, 150 N. Capitol Blvd · On the agenda: Arts &amp; History Commission Meeting Minutes, August 5th, 2026; Informational Item: Results of the America 250 Campaign – Jennifer Yribar &amp; Lindsay Moser; Informational Item: Cultural Plan Update - Jason Taylor</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f96d38ea85c5:new</id>
+    <title>New meeting: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-01 09:30)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-01 09:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f96d38ea85c5:cancelled</id>
+    <title>Cancelled: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-01 09:30)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-01 09:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:f14df3ae40b3:new</id>

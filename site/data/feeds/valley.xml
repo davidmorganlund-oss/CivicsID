@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-01T06:20:10-07:00</updated>
+  <updated>2026-12-01T20:58:09-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:c3cc9159fb9c:agenda</id>
+    <title>Agenda posted: Golf Course Advisory Committee (2026-12-09 16:00)</title>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12092026-489?html=true"/>
+    <summary>City of McCall · 2026-12-09 16:00 (MT) · McCall Golf Club / Banyans on the Green, 925 Fairway Dr</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:01b3cdd0cc75:agenda</id>
     <title>Agenda posted: Special City Council Meeting (2026-12-04 09:00)</title>
