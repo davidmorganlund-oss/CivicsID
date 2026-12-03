@@ -1070,6 +1070,15 @@ sources:
         time: "17:00"
         category: school
         url: https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031905
+      # Board of Trustees page (checked Dec. 3, 2026; no 2027 calendar posted yet):
+      # "the Regular Board Meeting held on the third Monday of each month." A
+      # holiday Monday moves to the second Tuesday or as the agenda says, so
+      # holidays are left off here; no time is stated, so none is shown.
+      - title: Regular Board of Trustees Meeting
+        when: 3rd Monday
+        from: 2027-02-01
+        category: school
+        url: https://www.nsd131.org/board-of-trustees
 
   # The district's meetings portal asks automated readers to stay away, so this
   # is the schedule the board publishes: generally the second Monday, 5 p.m.
