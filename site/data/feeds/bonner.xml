@@ -4,28 +4,42 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-02T06:21:42-07:00</updated>
+  <updated>2026-12-03T15:42:28-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:43becd669d60:agenda</id>
+    <title>Agenda posted: Hearing Examiner (2026-12-10 10:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/102220/agendas/74f289f13ab4443cbd0c09f487ea75ff.pdf"/>
+    <summary>Bonner County · 2026-12-10 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:9fdcc04c054a:new</id>
+    <title>New meeting: LPOSD #84, Regular Board Meeting #819 (2026-12-08 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2582?meeting=779120"/>
+    <summary>Lake Pend Oreille School District 84 · 2026-12-08 17:00 (PT) · Lake Pend Oreille School District, District Office, 365 N Triangle Drive · On the agenda: IV.A. Clark Fork Jr./Sr. High School Student Presentation - Principal Phil Kemink; IV.B. Financial Update - Chief Finance Officer Brian Wallace; IV.C. Superintendent Report - Dr. Becky Meyer</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d300b2b9e39f:new</id>
+    <title>New meeting: BOCC/ Planning Department Special Meeting (2026-12-08 13:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/103130/"/>
+    <summary>Bonner County · 2026-12-08 13:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d300b2b9e39f:agenda</id>
+    <title>Agenda posted: BOCC/ Planning Department Special Meeting (2026-12-08 13:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/103130/agendas/703a185cadde497884aa6cda107e9832.pdf"/>
+    <summary>Bonner County · 2026-12-08 13:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:b6e6689b16ce:agenda</id>
     <title>Agenda posted: BOCC - Land Use Hearing (2026-12-03 10:00)</title>
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://www.bonnercountyid.gov/meetingfiles/102115/agendas/7707c2229a464189a47ea146f52e5765.pdf"/>
     <summary>Bonner County · 2026-12-03 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:774e6546c782:agenda</id>
-    <title>Agenda posted: BCASD Meeting (2026-12-02 11:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.bonnercountyid.gov/meetingfiles/102243/agendas/eb1a6813f94b499884a54b1fca713f39.pdf"/>
-    <summary>Bonner County · 2026-12-02 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Invoices Over $5k: GIG, $6,397 BCASD; BCASD Acquisition of (4) 2027 Dodge 4500 Chassis; FY27 Claims Batch #04; Totaling $327,237.62 PUBLIC COMMENT</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:4f40d0e4f0b6:agenda</id>
-    <title>Agenda posted: Tax Cancellations (2026-12-02 09:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.bonnercountyid.gov/meetingfiles/98425/agendas/b1d044e522664b11b8b5d70a892538ea.pdf"/>
-    <summary>Bonner County · 2026-12-02 09:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:ce1ab49dc0af:new</id>

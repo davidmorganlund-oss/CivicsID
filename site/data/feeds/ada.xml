@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-02T06:21:42-07:00</updated>
+  <updated>2026-12-03T15:42:28-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:88ddbb36e971:agenda</id>
+    <title>Agenda posted: Design Review Commission (2026-12-09 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=f07cbb52-39b9-4bd8-b93d-b89802bf8983&amp;Agenda=Agenda&amp;lang=English"/>
+    <summary>City of Boise · 2026-12-09 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:0cdbd7db89eb:new</id>
+    <title>New meeting: Board of County Commissioners: Public Hearing (2026-12-09 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-09 18:00 (MT) · 1st Floor Public Hearing Room, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:48bef26b9e88:agenda</id>
+    <title>Agenda posted: Design Review Commission Work Session (2026-12-09 17:45)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=9722f064-35f4-4195-ab17-59dd4d7d874c&amp;Agenda=Agenda&amp;lang=English"/>
+    <summary>City of Boise · 2026-12-09 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:8c0d37295876:new</id>
+    <title>New meeting: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2026-12-08 09:15)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-08 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:8392a960c5a5:new</id>
+    <title>New meeting: Board of County Commissioners: Open Business Meeting (2026-12-08 09:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-08 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:53b26fc7ebcf:new</id>
+    <title>New meeting: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-03 10:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-03 10:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:53b26fc7ebcf:cancelled</id>
+    <title>Cancelled: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-03 10:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-03 10:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:7271b1197296:new</id>
     <title>New meeting: Development Impact Fee Advisory Committee (2027-01-13 12:00)</title>
@@ -33,13 +82,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=675285c7-1782-4f72-a001-338c4cf63c3e&amp;Agenda=Agenda&amp;lang=English"/>
     <summary>City of Boise · 2026-12-07 15:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a2412d8a39b9:agenda</id>
-    <title>Agenda posted: Arts and History Commission (2026-12-02 17:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=0446e682-aa22-4b20-83d2-feb2d3e22eca&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-02 17:00 (MT) · City Hall - 3rd Floor Greenbelt Room, 150 N. Capitol Blvd · On the agenda: Arts &amp; History Commission Meeting Minutes, August 5th, 2026; Informational Item: Results of the America 250 Campaign – Jennifer Yribar &amp; Lindsay Moser; Informational Item: Cultural Plan Update - Jason Taylor</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:f14df3ae40b3:new</id>
@@ -84,13 +126,6 @@
     <summary>City of Boise · 2027-01-25 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:91fbd9714286:agenda</id>
-    <title>Agenda posted: Airport Commission (2026-12-02 09:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=7f3c0057-c7e4-4b8e-af10-e5a03c18c8a5&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-02 09:00 (MT) · Airport - 3rd Floor Boise River Room, 3201 W. Airport Way</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:95ae0d9a4c7e:new</id>
     <title>New meeting: Parks and Recreation Commission (2027-01-21 16:00)</title>
     <updated>2026-11-24T12:00:00Z</updated>
@@ -110,13 +145,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/"/>
     <summary>City of Boise · 2027-01-13 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:91fbd9714286:new</id>
-    <title>New meeting: Airport Commission (2026-12-02 09:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=7f3c0057-c7e4-4b8e-af10-e5a03c18c8a5"/>
-    <summary>City of Boise · 2026-12-02 09:00 (MT) · Airport - 3rd Floor Boise River Room, 3201 W. Airport Way</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:8dcd7f0e4963:new</id>

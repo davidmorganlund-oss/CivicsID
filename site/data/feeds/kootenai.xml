@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-02T06:21:42-07:00</updated>
+  <updated>2026-12-03T15:42:28-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:4ae104a48012:agenda</id>
+    <title>Agenda posted: Parks &amp; Waterways Advisory Board (2026-12-10 09:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12102026-6188"/>
+    <summary>Kootenai County · 2026-12-10 09:00 (PT) · Search &amp; Rescue Building, 10865 N Ramsey Rd · On the agenda: IDAHO STATE PARKS WATERWAYS IMPROVEMENT FUND GRANT APPLICATION PRESENTATIONS; BUREAU OF LAND MANAGEMENT-BLACKWELL ISLAND CHANNEL MARKER REPLACEMENT-JONATHAN STEIN; KOOTENAI COUNTY PARKS &amp; WATERWAYS-UPPER TWIN BOAT LAUNCH RENOVATION-NICK SNYDER</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:91ce7249a186:agenda</id>
+    <title>Agenda posted: Airport Advisory Board Meeting (2026-12-09 17:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12092026-6187"/>
+    <summary>Kootenai County · 2026-12-09 17:00 (PT) · CDA Airport - 10375 Sensor Ave · On the agenda: Request by Fighter Town LLC to modify the Minimum Standards to include a new section permitting Limited FBO facilities; Call for Conflicts of Interest; Staff Reports/Updates</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ab524945dfa5:new</id>
+    <title>New meeting: LJSD Policy Committee (2026-12-07 18:00)</title>
+    <updated>2026-12-03T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2129?meeting=781250"/>
+    <summary>Lakeland Joint School District 272 · 2026-12-07 18:00 (PT) · Administrative Offices, 15506 N. Washington St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:d6f5a0c6f260:new</id>
     <title>New meeting: Dennis Grant from Streets Retirement Party (2026-12-15 11:30)</title>
@@ -40,13 +61,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://www.kcgov.us/Calendar.aspx?EID=4959"/>
     <summary>Kootenai County · 2026-12-03 10:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:52b9d2d0e9c0:new</id>
-    <title>New meeting: Workshop of the LJSD Board of Trustees (2026-12-02 18:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/2129?meeting=780284"/>
-    <summary>Lakeland Joint School District 272 · 2026-12-02 18:00 (PT) · Administrative Offices, 15506 N. Washington St.</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:deeae499811e:new</id>
@@ -117,13 +131,6 @@
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12102026-6180"/>
     <summary>Kootenai County · 2026-12-10 18:00 (PT) · 451 Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:35fd4c38ed6d:agenda</id>
-    <title>Agenda posted: Aquifer Protection District Advisory Board (2026-12-02 16:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12022026-6177"/>
-    <summary>Kootenai County · 2026-12-02 16:00 (PT) · 451 N Government Way · On the agenda: ModFlow USG Model Presentation (Discussion) Suzanne Scheidt; Draft ITD Rathdrum PEL Letter of Support (Action) Suzanne Scheidt; Cooperating Agency Comments</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:9858faee498b:new</id>
@@ -208,13 +215,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12032026-6171"/>
     <summary>Kootenai County · 2026-12-03 13:30 (PT) · 451 N Government Way · On the agenda: Discussion with SHPO Staff; Updates on Ongoing Projects; Lodging of Time Capsule Contents</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:b6ab56d3d536:agenda</id>
-    <title>Agenda posted: Snowmobile Advisory Board (2026-12-02 08:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12022026-6172"/>
-    <summary>Kootenai County · 2026-12-02 08:30 (PT) · Search &amp; Rescue Building, 10865 N Ramsey Rd</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:ef7361bdbb60:new</id>
