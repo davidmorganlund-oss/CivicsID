@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-04T00:19:42-07:00</updated>
+  <updated>2026-12-04T12:43:53-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:72fa400eaeea:new</id>
@@ -49,11 +49,25 @@
     <summary>City of Boise · 2027-02-01 15:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
   </entry>
   <entry>
+    <id>tag:civicsid.org,2026:0cdbd7db89eb:agenda</id>
+    <title>Agenda posted: Board of County Commissioners: Public Hearing (2026-12-09 18:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-09-26_Public_Hearing_with_Staff_Links.pdf&amp;puid=null"/>
+    <summary>Ada County · 2026-12-09 18:00 (MT) · 1st Floor Public Hearing Room, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: An Accessory Use application to convert the existing single -family dwelling into a secondary dwelling/accessory structure in order to…; The Vacation of the southern 5-foot half of a 10-foot-wide public utilities, property drainage, and pressurized irrigation easement for Lot…; A Variance application to exceed the maximum 20 percent lot coverage allowed for a Rural Residence in the Rural Urban Transition (RUT)…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:02948dd49dcb:agenda</id>
+    <title>Agenda posted: Library Board of Trustees (2026-12-09 11:30)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=0e72c3b1-86d0-4eb7-b491-d97cab4151e4&amp;Agenda=Agenda&amp;lang=English"/>
+    <summary>City of Boise · 2026-12-09 11:30 (MT) · Library! at Hillcrest - Butte Room, 5246 W. Overland Rd · On the agenda: Payment of Bills and Payroll; Financial Reports; Friends of the Boise Public Library</summary>
+  </entry>
+  <entry>
     <id>tag:civicsid.org,2026:0cdbd7db89eb:new</id>
     <title>New meeting: Board of County Commissioners: Public Hearing (2026-12-09 18:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-09 18:00 (MT) · 1st Floor Public Hearing Room, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-09-26_Public_Hearing_with_Staff_Links.pdf&amp;puid=null"/>
+    <summary>Ada County · 2026-12-09 18:00 (MT) · 1st Floor Public Hearing Room, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: An Accessory Use application to convert the existing single -family dwelling into a secondary dwelling/accessory structure in order to…; The Vacation of the southern 5-foot half of a 10-foot-wide public utilities, property drainage, and pressurized irrigation easement for Lot…; A Variance application to exceed the maximum 20 percent lot coverage allowed for a Rural Residence in the Rural Urban Transition (RUT)…</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:88ddbb36e971:agenda</id>

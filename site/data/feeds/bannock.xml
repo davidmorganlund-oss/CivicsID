@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-04T00:19:42-07:00</updated>
+  <updated>2026-12-04T12:43:53-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:d578634c2d05:new</id>
@@ -12,6 +12,13 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.pocatello.gov/Calendar.aspx?EID=10864"/>
     <summary>City of Pocatello · 2027-02-02 18:30 (MT) · Council Chambers, 911 N 7th Ave</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f344bb1cdc07:agenda</id>
+    <title>Agenda posted: City Council Work Session (2026-12-10 09:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.pocatello.gov/AgendaCenter/ViewFile/Agenda/_12102026-1977?html=true"/>
+    <summary>City of Pocatello · 2026-12-10 09:00 (MT) · Council Chambers, 911 N 7th Ave</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:c9e2a2711b8e:new</id>

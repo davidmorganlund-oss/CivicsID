@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-04T00:19:42-07:00</updated>
+  <updated>2026-12-04T12:43:53-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:b73d977a5fac:new</id>
@@ -12,6 +12,27 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://careyid.portal.civicclerk.com/event/1025/overview"/>
     <summary>City of Carey · 2027-02-02 19:00 (MT) · 20482 N Main Street, Carey</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ec51873b4dd3:new</id>
+    <title>New meeting: City Council (2027-01-21 17:30)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=878"/>
+    <summary>City of Ketchum · 2027-01-21 17:30 (MT) · 191 5th Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:300ccc6c59f8:new</id>
+    <title>New meeting: City Council (2027-01-07 17:30)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=870"/>
+    <summary>City of Ketchum · 2027-01-07 17:30 (MT) · 191 5th Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:1d8e146ea444:new</id>
+    <title>New meeting: City Council (2026-12-24 17:30)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=862"/>
+    <summary>City of Ketchum · 2026-12-24 17:30 (MT) · 191 5th Street</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:b148fdcbe486:agenda</id>

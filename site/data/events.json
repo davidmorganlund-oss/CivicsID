@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T00:19:42-07:00",
+ "generated": "2026-12-04T12:43:53-07:00",
  "events": [
   {
    "id": "561227262680",
@@ -611,6 +611,24 @@
    "highlights_more": 0
   },
   {
+   "id": "6cb0b298ec6b",
+   "title": "School-wide Christmas Party",
+   "host": "Butte County Joint School District 111",
+   "source": "butte-schools",
+   "area": "Arco",
+   "county": "Butte",
+   "tz": "MT",
+   "category": "school",
+   "start": "2026-12-07T15:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36032234",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "457ada21018c",
    "title": "December 7, 2026, Regular Board Meeting of Board of Trustees",
    "host": "Butte County Joint School District 111",
@@ -756,6 +774,24 @@
    "highlights_more": 0,
    "agenda_read": 3,
    "agenda_src": "https://moscowid.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10126,plainText=false)"
+  },
+  {
+   "id": "4e60e37e97a5",
+   "title": "Special Board Meeting",
+   "host": "Lewiston Independent School District 1",
+   "source": "lewiston-schools",
+   "area": "Lewiston",
+   "county": "Nez Perce",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-07T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031908",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "339fb04c475a",
@@ -1241,9 +1277,10 @@
    "all_day": false,
    "location": "Bonner County Administrative Building, 1500 US-2, Sandpoint",
    "url": "https://www.bonnercountyid.gov/events/99433/",
-   "agenda_url": "",
+   "agenda_url": "https://www.bonnercountyid.gov/meetingfiles/99433/agendas/e376b9b17df947d79aac37a8c215208b.pdf",
    "note": "Join by telephone: Dial(for higher quality, dial a number based on your current location): US: +1 253 205 0468 or +1 253 215 8782 or +1 346 248 7799 or +1 669 444 9171 or +1 669 900 6833 or +1 719 359 4580 or +1 689 278 1000 or +1 301 715 8592 or +1 305 224 1968 or +1 309 205 3325 or +1 312 626 6799 or +1 360 209 5623 or +1 386 347 5053 or +1 507 473 4847 or +1 564 217 2000 or +1 646 876 9923 or +1 646 931 3860 For Those Electronically Participating: Use of Zoom/YouTube is not intended as a substitute for in person, or written participation in the proceedings of County business. It is possible to have technology issues with the Zoom/YouTube to include, but not limited to, difficulty hearing and being heard. If you have information to communicate to the County, please come in person or send your information in writing. The County cannot assure that the information will be received via Zoom/YouTube. Use of Zoom/YouTube is at the risk of the user. Technology failure will not result in Bonner County re-agendizing and/or accepting post-deadline information on any given item or issue. In person attendance is recommended.",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 3
   },
   {
    "id": "0fd4d4dbfdc6",
@@ -1372,6 +1409,7 @@
    "highlights": [
     "South Bench PUD Final Plat, Road Maintenance Agreement, & Development Agreement (ACTION ITEM)",
     "Snow Removal Agreement with Caribou County (ACTION ITEM)",
+    "Adjustments to Parcels in the Greys Lake, State Line & McCoy Creek Area for Landfill Unit Fees(ACTION ITEM)",
     "Draft Resolution for Uniform Winter Road Closures"
    ]
   },
@@ -1823,9 +1861,17 @@
    "all_day": false,
    "location": "Jerome Council Chambers, 100 East Ave A",
    "url": "https://www.ci.jerome.id.us/Calendar.aspx?EID=718",
-   "agenda_url": "",
+   "agenda_url": "https://www.ci.jerome.id.us/AgendaCenter/ViewFile/Agenda/_12082026-802",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Public Hearing for a request from Marky\u2019s Super Tow LLC for a renewal of a Special Use Permit allowing Vehicle Impound Storage, on the\u2026",
+    "Consider a request for Marky\u2019s Super Tow LLC for a renewal of a Special Use Permit allowing Vehicle Impound Storage, on the property\u2026",
+    "Public Hearing for a request from Laughlin Ricks Architecture for a Special Use Permit allowing a Virtual Event Center, on the property\u2026"
+   ],
+   "highlights_more": 2,
+   "agenda_text": "Public Hearing for a request from Marky\u2019s Super Tow LLC for a renewal of a Special Use Permit allowing Vehicle Impound Storage, on the\u2026 \u00b7 Consider a request for Marky\u2019s Super Tow LLC for a renewal of a Special Use Permit allowing Vehicle Impound Storage, on the property\u2026 \u00b7 Public Hearing for a request from Laughlin Ricks Architecture for a Special Use Permit allowing a Virtual Event Center, on the property\u2026 \u00b7 Consider a request for Laughlin Ricks Architecture for a Special Use Permit allowing a Virtual Event Center, on the property located at Lot\u2026 \u00b7 Discussion on draft code specifically addressing Data Centers",
+   "agenda_read": 3
   },
   {
    "id": "411e8a86cfc6",
@@ -2205,6 +2251,27 @@
    "regular": true
   },
   {
+   "id": "00704a0b71d4",
+   "title": "Board of Equalization (Rescheduled from 12/2/26)",
+   "host": "Bonneville County",
+   "source": "bonneville-county",
+   "area": "countywide",
+   "county": "Bonneville",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-09T10:00:00-07:00",
+   "end": "2026-12-09T10:30:00-07:00",
+   "all_day": false,
+   "location": "Commissioners Hearing Room, Bonneville County Courthouse",
+   "url": "https://www.bonnevillecountyidaho.gov/calendar",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Hearing & Decision regarding Mountain View/Grand Teton Gastroenterology - PP1GRA-TEG01 (ACTION ITEM)"
+   ]
+  },
+  {
    "id": "9c72977ae2df",
    "title": "Executive Session - Litigation & Records Exempt",
    "host": "Bonner County",
@@ -2218,9 +2285,14 @@
    "all_day": false,
    "location": "Bonner County Administrative Building, 1500 US-2, Sandpoint",
    "url": "https://www.bonnercountyid.gov/events/102213/",
-   "agenda_url": "",
+   "agenda_url": "https://www.bonnercountyid.gov/meetingfiles/102213/agendas/35cd39da5c2c421a88824068156f3ed1.pdf",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Litigation & Records Exempt"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 3
   },
   {
    "id": "89c21b32a1bc",
@@ -2254,9 +2326,14 @@
    "all_day": false,
    "location": "451 N Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=5198",
-   "agenda_url": "",
+   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12092026-6190",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Swearing in of Participants in Attendance"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 3
   },
   {
    "id": "02948dd49dcb",
@@ -2271,10 +2348,17 @@
    "end": "2026-12-09T13:30:00-07:00",
    "all_day": false,
    "location": "Library! at Hillcrest - Butte Room, 5246 W. Overland Rd",
-   "url": "https://pub-cityofboise.escribemeetings.com/",
-   "agenda_url": "",
+   "url": "https://pub-cityofboise.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=0e72c3b1-86d0-4eb7-b491-d97cab4151e4",
+   "agenda_url": "https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=0e72c3b1-86d0-4eb7-b491-d97cab4151e4&Agenda=Agenda&lang=English",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Payment of Bills and Payroll",
+    "Financial Reports",
+    "Friends of the Boise Public Library"
+   ],
+   "highlights_more": 6,
+   "agenda_text": "Payment of Bills and Payroll \u00b7 Financial Reports \u00b7 Friends of the Boise Public Library \u00b7 Boise Public Library Foundation \u00b7 Library Director including administration and management \u00b7 Section 3.00, Services ACTION ITEM \u00b7 Library Fiscal Year 2026 Rebudget Requests ACTION ITEM \u00b7 Library Director Performance Evaluation ACTION ITEM \u00b7 Downtown Library First Floor Reopening Preview"
   },
   {
    "id": "427dd16d62c1",
@@ -2321,6 +2405,31 @@
    "agenda_text": "Finalize recommendations \u00b7 # of juries designated for Food and Craft \u00b7 Jury format and timeline \u00b7 Scorecards and rubric \u00b7 Appendix 6 updates \u00b7 Next meeting: TBD ADJOURN people. If you need assistance in participating in this meeting or event due to a disability under the ADA\u2026",
    "agenda_read": 3,
    "agenda_src": "https://moscowid.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10117,plainText=false)"
+  },
+  {
+   "id": "e3631b8e103b",
+   "title": "Arts Commission Meeting",
+   "host": "City of Hayden",
+   "source": "hayden",
+   "area": "Hayden",
+   "county": "Kootenai",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-09T15:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Hayden City Hall Council Chambers, 8930 N. Government Way",
+   "url": "https://meetings.boardbook.org/Public/Agenda/2366?meeting=775546",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Arts Commission Banner",
+    "Schedule",
+    "Northern Journey's Article"
+   ],
+   "highlights_more": 4,
+   "agenda_text": "Arts Commission Banner \u00b7 Schedule \u00b7 Northern Journey's Article \u00b7 2027 Hayden Arts Gallery \u00b7 2027 Youth Event \u00b7 Liaison \u00b7 Featured Artists"
   },
   {
    "id": "c3cc9159fb9c",
@@ -2550,10 +2659,17 @@
    "end": null,
    "all_day": false,
    "location": "1st Floor Public Hearing Room, Ada County Courthouse, 200 W. Front St, Boise",
-   "url": "https://adacounty.id.gov/commissioners/",
-   "agenda_url": "",
+   "url": "https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&doc=%5C2026%5C12+December%5C12-09-26_Public_Hearing_with_Staff_Links.pdf&puid=null",
+   "agenda_url": "https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&doc=%5C2026%5C12+December%5C12-09-26_Public_Hearing_with_Staff_Links.pdf&puid=null",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "An Accessory Use application to convert the existing single -family dwelling into a secondary dwelling/accessory structure in order to\u2026",
+    "The Vacation of the southern 5-foot half of a 10-foot-wide public utilities, property drainage, and pressurized irrigation easement for Lot\u2026",
+    "A Variance application to exceed the maximum 20 percent lot coverage allowed for a Rural Residence in the Rural Urban Transition (RUT)\u2026"
+   ],
+   "highlights_more": 1,
+   "agenda_text": "An Accessory Use application to convert the existing single -family dwelling into a secondary dwelling/accessory structure in order to\u2026 \u00b7 The Vacation of the southern 5-foot half of a 10-foot-wide public utilities, property drainage, and pressurized irrigation easement for Lot\u2026 \u00b7 A Variance application to exceed the maximum 20 percent lot coverage allowed for a Rural Residence in the Rural Urban Transition (RUT)\u2026 \u00b7 Application seeking approval of an Appeal of a conditional use and master site plan application"
   },
   {
    "id": "55bab2069a16",
@@ -2869,7 +2985,7 @@
    "all_day": false,
    "location": "Council Chambers, 911 N 7th Ave",
    "url": "https://www.pocatello.gov/Calendar.aspx?EID=10436",
-   "agenda_url": "",
+   "agenda_url": "https://www.pocatello.gov/AgendaCenter/ViewFile/Agenda/_12102026-1977?html=true",
    "note": "",
    "cancelled": false
   },
@@ -3082,6 +3198,31 @@
    "highlights_more": 14,
    "agenda_text": "P.U.D 26-001 Red Ridge Village \u00b7 PUD 98-1 Tamarack Resort Planned Unit Development Amendment \u00b7 A PUD amendment in order to develop the 174-acre area identified in the original PUD 98-01 as Eagle Nest Open Space, and to allow\u2026 \u00b7 SUB 26-013 Tamarack Resort Planned Unit Development Phase 4.1 - A conditional use permit and preliminary plat approval for a residential\u2026 \u00b7 CUP 21-02 Hamblin Multiple Residences \u2013 Extension Request \u00b7 SUB 26-014 Alpine Storage Condominiums \u2013 Preliminary Plat and Final Plat \u00b7 CUP 22-23 Keller Multiple Residences \u2013 Extension Request \u00b7 CUP 25-030 Olsen Solar Panels \u2013 Extension Request \u00b7 VAR 26-009 Peterson Lot Coverage Variance \u00b7 CUP 26-029 The Retreat McCall CUP 19-09 Amendment \u00b7 CUP 15-06 Shoreline Chalets \u2013 Extension Request \u00b7 CUP 21-27 Timber Creek Reserve Subdivision Phase 2 & 3 \u2013 Extension Request \u00b7 CUP 26-030 Cascade Nordic Ski Club Amendment CUP 17-01 \u00b7 CUP 24-20 Fee Multiple Residences with Pond and Gravel Sales Extension Request \u00b7 CUP 26-031 Trailhead Stor",
    "agenda_read": 3
+  },
+  {
+   "id": "dde191f10727",
+   "title": "Veterans Commission Meeting",
+   "host": "City of Hayden",
+   "source": "hayden",
+   "area": "Hayden",
+   "county": "Kootenai",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-10T16:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Hayden City Hall Council Chambers, 8930 N. Government Way",
+   "url": "https://meetings.boardbook.org/Public/Agenda/2366?meeting=781175",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Veterans Day Ceremony After Action Review",
+    "Friday Night Frights Report",
+    "Memorial Day Ceremony Planning"
+   ],
+   "highlights_more": 1,
+   "agenda_text": "Veterans Day Ceremony After Action Review \u00b7 Friday Night Frights Report \u00b7 Memorial Day Ceremony Planning \u00b7 Veterans Commission Written Report to City Council"
   },
   {
    "id": "76dbb3bfd662",
@@ -3415,24 +3556,6 @@
    "url": "https://www.bonnevillecountyidaho.gov/calendar",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "37f344f4a604",
-   "title": "WAC Special Meeting",
-   "host": "Bonner County",
-   "source": "bonner-county",
-   "area": "countywide",
-   "county": "Bonner",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-11T10:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Bonner County Administrative Building, 1500 US-2, Sandpoint",
-   "url": "https://www.bonnercountyid.gov/events/102242/",
-   "agenda_url": "",
-   "note": "Microsoft Teams meeting Join: https://teams.microsoft.com/meet/2545767871292303?p=mg4JTGkzAhxOr2UaJa Meeting ID: 254 576 787 129 230 3 Passcode: dz9qx3ZU",
    "cancelled": false
   },
   {
@@ -7490,6 +7613,24 @@
    "cancelled": true
   },
   {
+   "id": "1d8e146ea444",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-24T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=862",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "9a093b38c57c",
    "title": "Design Review Board",
    "host": "City of Eagle",
@@ -9996,6 +10137,24 @@
    "cancelled": false
   },
   {
+   "id": "300ccc6c59f8",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-07T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=870",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "77f83d0e27d9",
    "title": "City Council Clarification Meeting",
    "host": "City of Pocatello",
@@ -10142,6 +10301,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "9f71de39955d",
+   "title": "WAC Special Meeting",
+   "host": "Bonner County",
+   "source": "bonner-county",
+   "area": "countywide",
+   "county": "Bonner",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-08T10:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Bonner County Administrative Building, 1500 US-2, Sandpoint",
+   "url": "https://www.bonnercountyid.gov/events/102242/",
+   "agenda_url": "",
+   "note": "Microsoft Teams meeting Join: https://teams.microsoft.com/meet/2545767871292303?p=mg4JTGkzAhxOr2UaJa Meeting ID: 254 576 787 129 230 3 Passcode: dz9qx3ZU",
+   "cancelled": false
   },
   {
    "id": "8c1aee2c4b92",
@@ -14268,6 +14445,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "ec51873b4dd3",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-21T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=878",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "4a7d354d74fd",
