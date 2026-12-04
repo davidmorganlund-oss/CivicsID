@@ -4,14 +4,42 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-03T15:42:28-07:00</updated>
+  <updated>2026-12-04T00:19:42-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
-    <id>tag:civicsid.org,2026:fa3e1ca67ced:agenda</id>
-    <title>Agenda posted: Urban Renewal Agency Meeting (2026-12-03 15:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://www.ci.jerome.id.us/AgendaCenter/ViewFile/Agenda/_12032026-801"/>
-    <summary>City of Jerome · 2026-12-03 15:00 (MT) · Jerome Council Chambers, 100 E Avenue A · On the agenda: Consider Property Conveyance to the Jerome Recreation District, including deed restriction, and Related Conveyances for Right-of-Way –…; Approve agreement with the Jerome Recreation District for Agency funding of lights; Legislative update</summary>
+    <id>tag:civicsid.org,2026:46b60b26d861:new</id>
+    <title>New meeting: City Council Meeting (2027-02-02 17:30)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.ci.jerome.id.us/Calendar.aspx?EID=748"/>
+    <summary>City of Jerome · 2027-02-02 17:30 (MT) · Jerome Council Chambers, 100 E Avenue A</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:75be23a7c65d:new</id>
+    <title>New meeting: Commissioners Meeting (2026-12-08)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter"/>
+    <summary>Jerome County · 2026-12-08 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:75be23a7c65d:agenda</id>
+    <title>Agenda posted: Commissioners Meeting (2026-12-08)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter/ViewFile/Agenda/_12082026-1736"/>
+    <summary>Jerome County · 2026-12-08 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:7ecc32ae462e:new</id>
+    <title>New meeting: Commissioners Meeting (2026-12-07)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter"/>
+    <summary>Jerome County · 2026-12-07 (MT) · On the agenda: Marty Luhr, Brandon Buckway – Airport Weekly Meeting, Hangar Lease Contract; Steve Hines – Extension Office Monthly Report; Mark Reyes – GIS Monthly Report</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:7ecc32ae462e:agenda</id>
+    <title>Agenda posted: Commissioners Meeting (2026-12-07)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter/ViewFile/Agenda/_12072026-1735"/>
+    <summary>Jerome County · 2026-12-07 (MT) · On the agenda: Marty Luhr, Brandon Buckway – Airport Weekly Meeting, Hangar Lease Contract; Steve Hines – Extension Office Monthly Report; Mark Reyes – GIS Monthly Report</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:e7c77e9d6e77:new</id>
@@ -47,12 +75,5 @@
     <updated>2026-11-17T12:00:00Z</updated>
     <link href="https://www.ci.jerome.id.us/Calendar.aspx?EID=718"/>
     <summary>City of Jerome · 2026-12-08 18:00 (MT) · Jerome Council Chambers, 100 East Ave A</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:fa3e1ca67ced:new</id>
-    <title>New meeting: Urban Renewal Agency Meeting (2026-12-03 15:00)</title>
-    <updated>2026-11-17T12:00:00Z</updated>
-    <link href="https://www.ci.jerome.id.us/Calendar.aspx?EID=842"/>
-    <summary>City of Jerome · 2026-12-03 15:00 (MT) · Jerome Council Chambers, 100 E Avenue A · On the agenda: Consider Property Conveyance to the Jerome Recreation District, including deed restriction, and Related Conveyances for Right-of-Way –…; Approve agreement with the Jerome Recreation District for Agency funding of lights; Legislative update</summary>
   </entry>
 </feed>

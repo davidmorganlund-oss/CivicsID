@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-03T15:42:28-07:00</updated>
+  <updated>2026-12-04T00:19:42-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:b0f92effe51e:new</id>
+    <title>New meeting: Moscow Tree Commission (2027-02-02 17:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3813/overview"/>
+    <summary>City of Moscow · 2027-02-02 17:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:13079673673d:new</id>
+    <title>New meeting: Farmers Market Commission Regular Meeting (2027-02-02 16:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3745/overview"/>
+    <summary>City of Moscow · 2027-02-02 16:00 (PT) · 206 E. Third Street, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:6087a09a7a96:agenda</id>
+    <title>Agenda posted: City Council Regular Meeting (2026-12-07 19:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3760/files"/>
+    <summary>City of Moscow · 2026-12-07 19:00 (PT) · 206 E 3rd St, Council Chambers, Second Floor, Moscow · On the agenda: Mayors Appointments (ACTION ITEM); Citizen Commission Report - Historic Preservation Commission - Mike Ray / Shelley Walker-Harmon; Public Hearing: Ordinance Amending Moscow City Code Title 4, Chapters 1, 3, and 6, Regarding Manufactured Homes and Accessory Dwelling…</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:c5eac2f0fef7:new</id>
     <title>New meeting: City Council Regular Meeting (2027-02-01 19:00)</title>
@@ -84,13 +105,6 @@
     <summary>City of Moscow · 2026-12-07 17:30 (PT) · Council Chambers, 206 E Third Street, Moscow · On the agenda: Approval of Reasoned Statement of Relevant Criteria and Standards; Election of Officers for 2027</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:9827ba52be4d:cancelled</id>
-    <title>Cancelled: LACK OF QUORUM Fair &amp; Affordable Housing Commission Regular Meeting (2026-12-03 17:15)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://moscowid.portal.civicclerk.com/event/3788/overview"/>
-    <summary>City of Moscow · 2026-12-03 17:15 (PT) · Council Chambers, 206 E Third Street, Moscow</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:53513122e9a1:new</id>
     <title>New meeting: Parks &amp; Recreation Commission (2027-01-28 17:15)</title>
     <updated>2026-11-29T12:00:00Z</updated>
@@ -110,13 +124,6 @@
     <updated>2026-11-28T12:00:00Z</updated>
     <link href="https://moscowid.portal.civicclerk.com/event/3909/overview"/>
     <summary>City of Moscow · 2027-01-27 19:00 (PT) · Council Chambers, 206 E Third Street, Moscow</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:9827ba52be4d:agenda</id>
-    <title>Agenda posted: LACK OF QUORUM Fair &amp; Affordable Housing Commission Regular Meeting (2026-12-03 17:15)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://moscowid.portal.civicclerk.com/event/3788/files"/>
-    <summary>City of Moscow · 2026-12-03 17:15 (PT) · Council Chambers, 206 E Third Street, Moscow</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:e02469b6b0ea:new</id>

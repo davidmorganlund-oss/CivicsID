@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-03T15:42:28-07:00</updated>
+  <updated>2026-12-04T00:19:42-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:1b0c3e47d637:new</id>
+    <title>New meeting: Board of County Commissioners (2026-12-10 09:30)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-10"/>
+    <summary>Canyon County · 2026-12-10 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update; Meeting with Canyon County Ambulance District; Meeting the Canyon County Clerk, Assessor, and Treasurer to Discuss 2026 Property Tax Reduction (PTR)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:daf87dc47ab9:new</id>
+    <title>New meeting: Board of County Commissioners (2026-12-08 09:30)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-08"/>
+    <summary>Canyon County · 2026-12-08 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items; Meeting with DSD for General Business and to Consider an Action Item; Meeting to Consider Matters Related to County Assistance</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d281e4380639:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-07 18:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://caldwellid.portal.civicclerk.com/event/1016/files"/>
+    <summary>City of Caldwell · 2026-12-07 18:00 (MT) · Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell · On the agenda: Caldwell Police and Fire Department Pinning and Promotions; ACTION ITEM: Public Hearing (Quasi-Judicial): Case Number SPP26-000006: The applicant, Tim Mokwa, on behalf of Schmidt Investments LP, is…; Discussion Item: Pedestrian Bridge Replacement</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:2ed8f44e44ac:new</id>
     <title>New meeting: City Council Meeting (2027-02-01 18:00)</title>

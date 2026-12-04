@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-03T15:42:28-07:00</updated>
+  <updated>2026-12-04T00:19:42-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:b73d977a5fac:new</id>
+    <title>New meeting: Planning and Zoning Meeting (2027-02-02 19:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://careyid.portal.civicclerk.com/event/1025/overview"/>
+    <summary>City of Carey · 2027-02-02 19:00 (MT) · 20482 N Main Street, Carey</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:b148fdcbe486:agenda</id>
     <title>Agenda posted: One Time Event (2026-12-07 19:00)</title>

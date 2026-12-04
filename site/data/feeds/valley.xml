@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-03T15:42:28-07:00</updated>
+  <updated>2026-12-04T00:19:42-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:e2985c709e48:new</id>
@@ -42,13 +42,6 @@
     <summary>City of McCall · 2026-12-04 09:00 (MT) · Hershberger Room, 218 Park Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:b07794d635bf:agenda</id>
-    <title>Agenda posted: Airport Advisory Committee (2026-12-03 12:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12032026-488?html=true"/>
-    <summary>City of McCall · 2026-12-03 12:00 (MT) · Legion Hall, 216 E PARK ST</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:2990f3277967:new</id>
     <title>New meeting: Recreation Advisory Council meeting (2027-01-25 17:30)</title>
     <updated>2026-11-26T12:00:00Z</updated>
@@ -61,13 +54,6 @@
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://www.mccall.id.us/Calendar.aspx?EID=2394"/>
     <summary>City of McCall · 2026-12-04 09:00 (MT) · Hershberger Room, 218 Park Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:cf16184b5410:agenda</id>
-    <title>Agenda posted: Regular City Council Meeting (2026-12-03 17:30)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12032026-485?html=true"/>
-    <summary>City of McCall · 2026-12-03 17:30 (MT) · Community Room, 218 Park Street</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:3bae29746936:new</id>

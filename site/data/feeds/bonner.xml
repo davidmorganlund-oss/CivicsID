@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-03T15:42:28-07:00</updated>
+  <updated>2026-12-04T00:19:42-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:cb1f97c21cba:new</id>
+    <title>New meeting: Bonner County Business Meeting (2027-02-02 09:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/102253/"/>
+    <summary>Bonner County · 2027-02-02 09:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:43becd669d60:agenda</id>
     <title>Agenda posted: Hearing Examiner (2026-12-10 10:00)</title>
@@ -33,13 +40,6 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://www.bonnercountyid.gov/meetingfiles/103130/agendas/703a185cadde497884aa6cda107e9832.pdf"/>
     <summary>Bonner County · 2026-12-08 13:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:b6e6689b16ce:agenda</id>
-    <title>Agenda posted: BOCC - Land Use Hearing (2026-12-03 10:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.bonnercountyid.gov/meetingfiles/102115/agendas/7707c2229a464189a47ea146f52e5765.pdf"/>
-    <summary>Bonner County · 2026-12-03 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:ce1ab49dc0af:new</id>

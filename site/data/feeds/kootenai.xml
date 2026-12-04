@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-03T15:42:28-07:00</updated>
+  <updated>2026-12-04T00:19:42-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:0a32094c64ce:new</id>
+    <title>New meeting: City Council Meeting (2027-02-02 17:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.postfalls.gov/Calendar.aspx?EID=1435"/>
+    <summary>City of Post Falls · 2027-02-02 17:00 (PT) · City Council Chambers, 408 N. Spokane Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:8ba5354aa5f6:new</id>
+    <title>New meeting: BOCC: Business Meeting (2027-02-02 14:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5287"/>
+    <summary>Kootenai County · 2027-02-02 14:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:68865f30ce9d:new</id>
+    <title>New meeting: BOCC: Status Update (2027-02-02 10:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5339"/>
+    <summary>Kootenai County · 2027-02-02 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:4ae104a48012:agenda</id>
     <title>Agenda posted: Parks &amp; Waterways Advisory Board (2026-12-10 09:00)</title>
@@ -47,20 +68,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=779637"/>
     <summary>City of Hayden · 2026-12-04 11:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Meeting with State Historic Preservation Office (SHPO)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:48c49954e5d8:agenda</id>
-    <title>Agenda posted: BOCC: Human Resources (2026-12-03 10:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12032026-6185"/>
-    <summary>Kootenai County · 2026-12-03 10:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:48c49954e5d8:cancelled</id>
-    <title>Cancelled: BOCC: Human Resources (2026-12-03 10:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=4959"/>
-    <summary>Kootenai County · 2026-12-03 10:00 (PT) · 451 N Government Way</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:deeae499811e:new</id>
@@ -194,27 +201,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12152026-6144"/>
     <summary>Kootenai County · 2026-12-15 10:00 (PT) · 451 Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:1d37e12825b0:agenda</id>
-    <title>Agenda posted: Hearing Examiner: Community Development - Public Hearing (2026-12-03 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12032026-6175"/>
-    <summary>Kootenai County · 2026-12-03 18:00 (PT) · 451 N Government Way · On the agenda: ZON26-0004 Bunco Commercial Zone Change Justus Mac George; VAR26-0006 Chatfield Driveway Justus Mac George</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:87f70b70fcec:new</id>
-    <title>New meeting: Historic Preservation Commission (2026-12-03 13:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5036"/>
-    <summary>Kootenai County · 2026-12-03 13:30 (PT) · 451 N Government Way · On the agenda: Discussion with SHPO Staff; Updates on Ongoing Projects; Lodging of Time Capsule Contents</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:87f70b70fcec:agenda</id>
-    <title>Agenda posted: Historic Preservation Commission (2026-12-03 13:30)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12032026-6171"/>
-    <summary>Kootenai County · 2026-12-03 13:30 (PT) · 451 N Government Way · On the agenda: Discussion with SHPO Staff; Updates on Ongoing Projects; Lodging of Time Capsule Contents</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:ef7361bdbb60:new</id>

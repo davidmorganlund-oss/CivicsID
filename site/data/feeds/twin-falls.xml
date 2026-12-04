@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-03T15:42:28-07:00</updated>
+  <updated>2026-12-04T00:19:42-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:344fc7168afc:new</id>
+    <title>New meeting: Public Art Commission (2027-02-02 12:00)</title>
+    <updated>2026-12-04T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6960/overview"/>
+    <summary>City of Twin Falls · 2027-02-02 12:00 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:3206ac92807b:new</id>
     <title>New meeting: City Council Meeting (2027-02-01 17:00)</title>
@@ -56,20 +63,6 @@
     <summary>Twin Falls County · 2026-12-07 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; 2. Consideration of a CWMA Cost Share application; denial for a conditional use permit for Wade Dunlap; property roll</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:7a098d849665:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-03)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
-    <summary>Twin Falls County · 2026-12-03 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; Gaurdians; 4. Consideration of the BJA SCAAP FY2026 application</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:7a098d849665:agenda</id>
-    <title>Agenda posted: Board of County Commissioners (2026-12-03)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/wp-content/uploads/Thursday-12.3.26.pdf"/>
-    <summary>Twin Falls County · 2026-12-03 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; Gaurdians; 4. Consideration of the BJA SCAAP FY2026 application</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:56e48bc12af0:new</id>
     <title>New meeting: City Council Meeting (2027-01-25 17:00)</title>
     <updated>2026-11-26T12:00:00Z</updated>
@@ -82,13 +75,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://twinfallsid.portal.civicclerk.com/event/7055/overview"/>
     <summary>City of Twin Falls · 2026-12-14 14:00 (MT) · 203 Main Ave East, Twin Falls</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:0fcf9e38489c:agenda</id>
-    <title>Agenda posted: Airport Advisory Board (2026-12-03 16:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/6106/files"/>
-    <summary>City of Twin Falls · 2026-12-03 16:00 (MT) · On the agenda: Air Service Update; Airport Updates; TWF Performance Measures and Marketing Plan</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:969df521484b:new</id>
