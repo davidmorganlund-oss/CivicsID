@@ -51,6 +51,7 @@
       hospital: 'Distrito hospitalario: reuniones y agendas de la junta (en inglés).',
       highway: 'Distrito de carreteras: comisionados electos que mantienen los caminos locales. Reuniones y agendas (en inglés).',
       fire: 'Distrito de bomberos: comisionados electos. Reuniones y agendas (en inglés).',
+      conservation: 'Distrito de conservación de suelos y agua: supervisores electos que ayudan a los propietarios a cuidar el suelo y el agua. Reuniones de la junta y programas (en inglés).',
       other: 'Las reuniones y agendas de la junta están en su sitio web (en inglés).'
     }
   } : {
@@ -93,6 +94,7 @@
       hospital: 'Hospital district: board meetings and agendas.',
       highway: 'Highway district: elected commissioners who maintain local roads. Meetings and agendas.',
       fire: 'Fire district: elected commissioners. Meetings and agendas.',
+      conservation: 'Soil and water conservation district: elected supervisors who help landowners protect soil and water. Board meetings and programs.',
       other: 'Board meetings and agendas are on its website.'
     }
   };

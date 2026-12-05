@@ -1,5 +1,5 @@
 {
- "_note": "Official websites and commissioners, meetings and boards pages for Idaho's 44 counties and some of its larger cities, gathered in November 2026. County website addresses started from the Secretary of State's Idaho Blue Book and were opened and checked where the site allowed it. A county with only 'site' has no deeper page we could confirm; 'meetings' is the county's or city's own meetings or agendas page. Added November 2026: more cities; each county's 'schools' (school districts, from the State Department of Education list) and 'districts' (libraries, from the Idaho Commission for Libraries directory, and the Port of Lewiston). Cities with no website of their own have 'clerk' instead of 'site': a link to the Idaho Department of Commerce directory of city clerk offices. Added December 2026: highway districts that have their own website (13 of Idaho's 63; the rest have none), from a link and coverage audit.",
+ "_note": "Official websites and commissioners, meetings and boards pages for Idaho's 44 counties and some of its larger cities, gathered in November 2026. County website addresses started from the Secretary of State's Idaho Blue Book and were opened and checked where the site allowed it. A county with only 'site' has no deeper page we could confirm; 'meetings' is the county's or city's own meetings or agendas page. Added November 2026: more cities; each county's 'schools' (school districts, from the State Department of Education list) and 'districts' (libraries, from the Idaho Commission for Libraries directory, and the Port of Lewiston). Cities with no website of their own have 'clerk' instead of 'site': a link to the Idaho Department of Commerce directory of city clerk offices. Added December 2026: highway districts that have their own website (13 of Idaho's 63; the rest have none), from a link and coverage audit. Also December 2026: fire districts and soil and water conservation districts that have their own website (23 fire district listings and 23 conservation district listings; most of Idaho's roughly 150 fire districts and 50 conservation districts have none).",
  "counties": {
   "Ada": {
    "site": "https://adacounty.id.gov/",
@@ -21,6 +21,21 @@
      "name": "Ada County Highway District",
      "kind": "highway",
      "site": "https://www.achdidaho.org/"
+    },
+    {
+     "name": "Eagle Fire Protection District",
+     "kind": "fire",
+     "site": "https://www.eaglefireid.gov/"
+    },
+    {
+     "name": "Kuna Rural Fire District",
+     "kind": "fire",
+     "site": "https://www.kunafire.com/"
+    },
+    {
+     "name": "Ada Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://adaswcd.org/"
     }
    ],
    "emergency": {
@@ -47,6 +62,11 @@
      "name": "Council Valley District Library",
      "kind": "library",
      "site": "https://council.lili.org"
+    },
+    {
+     "name": "Adams Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.adamsconservationdistrict.org/"
     }
    ],
    "schools": [
@@ -79,6 +99,16 @@
      "name": "South Bannock Library District",
      "kind": "library",
      "site": "https://www.southbannocklibrary.org/"
+    },
+    {
+     "name": "North Bannock Fire District",
+     "kind": "fire",
+     "site": "https://www.northbannockfire.gov/"
+    },
+    {
+     "name": "Portneuf Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://portneufswcd.weebly.com/"
     }
    ],
    "schools": [
@@ -103,6 +133,11 @@
      "name": "Bear Lake County District Library",
      "kind": "library",
      "site": "https://bearlake.lili.org/"
+    },
+    {
+     "name": "Bear Lake Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://bearlakeswcd.wordpress.com/"
     }
    ],
    "schools": [
@@ -189,6 +224,16 @@
      "name": "Hailey Public Library",
      "kind": "library",
      "site": "https://haileypubliclibrary.org/"
+    },
+    {
+     "name": "Blaine County Fire & Rescue",
+     "kind": "fire",
+     "site": "https://blainecountyfirerescue.org/"
+    },
+    {
+     "name": "Blaine Soil Conservation District",
+     "kind": "conservation",
+     "site": "https://www.blainescdorg.com/"
     }
    ],
    "emergency": {
@@ -243,6 +288,21 @@
      "name": "West Bonner District Library",
      "kind": "library",
      "site": "https://www.westbonnerlibrary.org/"
+    },
+    {
+     "name": "Selkirk Fire District",
+     "kind": "fire",
+     "site": "https://www.selkirkfire.us/"
+    },
+    {
+     "name": "Timberlake Fire Protection District",
+     "kind": "fire",
+     "site": "https://www.timberlakefire.com/"
+    },
+    {
+     "name": "Bonner Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.bonnerswcd.org/"
     }
    ],
    "emergency": {
@@ -321,7 +381,14 @@
     "url": "https://camascounty.id.gov/departments-2/emergency-management-services-ems/",
     "alerts": "Camas County Public Alerts",
     "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1024"
-   }
+   },
+   "districts": [
+    {
+     "name": "Camas Soil Conservation District",
+     "kind": "conservation",
+     "site": "https://camasscd.com/"
+    }
+   ]
   },
   "Canyon": {
    "site": "https://www.canyoncounty.id.gov/",
@@ -362,6 +429,26 @@
      "name": "Canyon Highway District No. 4",
      "kind": "highway",
      "site": "https://www.canyonhd4.org/"
+    },
+    {
+     "name": "Caldwell Rural Fire Protection District",
+     "kind": "fire",
+     "site": "https://crfpd.specialdistrict.org/"
+    },
+    {
+     "name": "Melba Rural Fire Protection District",
+     "kind": "fire",
+     "site": "https://melbafire.id.gov/"
+    },
+    {
+     "name": "Upper Deer Flat Fire Protection District",
+     "kind": "fire",
+     "site": "https://www.udffire.org/"
+    },
+    {
+     "name": "Canyon Soil Conservation District",
+     "kind": "conservation",
+     "site": "https://www.canyonsoilconservation.org/"
     }
    ],
    "schools": [
@@ -409,6 +496,16 @@
      "name": "Oakley District Library",
      "kind": "library",
      "site": "https://oakley.lili.org/"
+    },
+    {
+     "name": "East Cassia Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.minicassiaswcd.com/"
+    },
+    {
+     "name": "West Cassia Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.minicassiaswcd.com/"
     }
    ],
    "schools": [
@@ -481,6 +578,11 @@
      "name": "Stanley District Library",
      "kind": "library",
      "site": "https://stanley.lili.org/"
+    },
+    {
+     "name": "Custer Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.custerdistrict.org/"
     }
    ],
    "schools": [
@@ -519,6 +621,11 @@
      "name": "Glenns Ferry Public Library",
      "kind": "library",
      "site": "https://glennsferrylibrary.lili.org/"
+    },
+    {
+     "name": "Atlanta Rural Fire District",
+     "kind": "fire",
+     "site": "https://atlantafire.specialdistrict.org/"
     }
    ],
    "emergency": {
@@ -617,6 +724,11 @@
      "name": "Hagerman Public Library",
      "kind": "library",
      "site": "https://www.hagermanpubliclibrary.org"
+    },
+    {
+     "name": "Gooding Soil Conservation District",
+     "kind": "conservation",
+     "site": "https://goodingscd.weebly.com/"
     }
    ],
    "emergency": {
@@ -695,6 +807,16 @@
      "name": "Ririe City Library",
      "kind": "library",
      "site": "https://ririelibrary.lili.org/"
+    },
+    {
+     "name": "Central Fire District",
+     "kind": "fire",
+     "site": "https://www.centralfiredistrict.com/"
+    },
+    {
+     "name": "Jefferson Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://jeffersonswcdorg.weebly.com/"
     }
    ],
    "schools": [
@@ -780,6 +902,31 @@
      "name": "Worley Highway District",
      "kind": "highway",
      "site": "https://worleyhwy.com/"
+    },
+    {
+     "name": "Hauser Lake Fire Protection District",
+     "kind": "fire",
+     "site": "https://hauserfire.org/"
+    },
+    {
+     "name": "Northern Lakes Fire District",
+     "kind": "fire",
+     "site": "https://northernlakesfire.com/"
+    },
+    {
+     "name": "Spirit Lake Fire Protection District",
+     "kind": "fire",
+     "site": "https://www.spiritlakefire.com/"
+    },
+    {
+     "name": "Timberlake Fire Protection District",
+     "kind": "fire",
+     "site": "https://www.timberlakefire.com/"
+    },
+    {
+     "name": "Kootenai-Shoshone Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.ksswcd.org/"
     }
    ]
   },
@@ -798,7 +945,19 @@
     "url": "https://latahcountyid.gov/disaster_services/",
     "alerts": "Genasys",
     "alerts_url": "https://latahcountyalerts.genasys.com/portal/en"
-   }
+   },
+   "districts": [
+    {
+     "name": "Moscow Rural Fire District",
+     "kind": "fire",
+     "site": "https://moscowidahoruralfire.gov/"
+    },
+    {
+     "name": "Latah Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.latahswcd.org/"
+    }
+   ]
   },
   "Lemhi": {
    "site": "https://www.lemhicountyidaho.org/",
@@ -818,6 +977,11 @@
      "name": "Lemhi County District Library (Salmon Public Library)",
      "kind": "library",
      "site": "https://salmonlibrary.org/"
+    },
+    {
+     "name": "Elk Bend Fire Protection District",
+     "kind": "fire",
+     "site": "https://ebfpd.com/"
     }
    ],
    "emergency": {
@@ -842,6 +1006,13 @@
      "name": "Nezperce School District 302",
      "site": "https://sites.google.com/nezpercesd.us/school"
     }
+   ],
+   "districts": [
+    {
+     "name": "Lewis Soil Conservation District",
+     "kind": "conservation",
+     "site": "https://lewissoilconservationdistrict.weebly.com/"
+    }
    ]
   },
   "Lincoln": {
@@ -857,6 +1028,11 @@
      "name": "Shoshone Public Library",
      "kind": "library",
      "site": "https://shoshone.lili.org"
+    },
+    {
+     "name": "Wood River Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://wrswcd.weebly.com/"
     }
    ],
    "schools": [
@@ -915,6 +1091,11 @@
      "name": "DeMary Memorial Library",
      "kind": "library",
      "site": "https://demarylibrary.org/"
+    },
+    {
+     "name": "Minidoka Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.minicassiaswcd.com/"
     }
    ],
    "emergency": {
@@ -939,6 +1120,11 @@
      "name": "Prairie River District Library",
      "kind": "library",
      "site": "https://www.prld.org/"
+    },
+    {
+     "name": "Nez Perce Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.nezperceswcd.org/"
     }
    ],
    "schools": [
@@ -1000,6 +1186,11 @@
      "name": "Lizard Butte District Library",
      "kind": "library",
      "site": "https://lizardbutte.lili.org/"
+    },
+    {
+     "name": "Marsing Rural Fire District",
+     "kind": "fire",
+     "site": "https://marsingruralfire.specialdistrict.org/"
     }
    ],
    "schools": [
@@ -1034,6 +1225,11 @@
      "name": "Highway District No. 1",
      "kind": "highway",
      "site": "https://www.hwd1.org/"
+    },
+    {
+     "name": "Payette Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.payetteswcd.org/"
     }
    ],
    "schools": [
@@ -1108,6 +1304,11 @@
      "name": "Wallace Public Library",
      "kind": "library",
      "site": "https://wallace.lili.org/"
+    },
+    {
+     "name": "Kootenai-Shoshone Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.ksswcd.org/"
     }
    ],
    "schools": [
@@ -1149,6 +1350,11 @@
      "name": "Valley of the Tetons District Library",
      "kind": "library",
      "site": "https://valleyofthetetonslibrary.org/"
+    },
+    {
+     "name": "Teton County Fire Protection District",
+     "kind": "fire",
+     "site": "https://www.tetoncountyfire.org/"
     }
    ],
    "emergency": {
@@ -1193,6 +1399,11 @@
      "name": "Filer Highway District",
      "kind": "highway",
      "site": "https://www.filerhighwaydistrict.com/"
+    },
+    {
+     "name": "Rock Creek Fire District",
+     "kind": "fire",
+     "site": "https://www.rockcreekfiredistrict.com/"
     }
    ],
    "schools": [
@@ -1246,6 +1457,21 @@
      "name": "McCall Public Library",
      "kind": "library",
      "site": "https://mccall.id.us/162/McCall-Public-Library"
+    },
+    {
+     "name": "Cascade Rural Fire Protection District",
+     "kind": "fire",
+     "site": "https://www.cascadefireid.gov/"
+    },
+    {
+     "name": "McCall Fire Protection District",
+     "kind": "fire",
+     "site": "https://mcfpd.specialdistrict.org/"
+    },
+    {
+     "name": "Valley Soil & Water Conservation District",
+     "kind": "conservation",
+     "site": "https://www.valleyswcd.org/"
     }
    ],
    "schools": [
@@ -1283,6 +1509,16 @@
      "name": "Weiser Public Library",
      "kind": "library",
      "site": "https://weiserlibrary.org/"
+    },
+    {
+     "name": "Weiser Fire District",
+     "kind": "fire",
+     "site": "https://www.weiserfiredistrict.com/"
+    },
+    {
+     "name": "Weiser River Soil Conservation District",
+     "kind": "conservation",
+     "site": "https://weiserriverscd.weebly.com/"
     }
    ],
    "schools": [
