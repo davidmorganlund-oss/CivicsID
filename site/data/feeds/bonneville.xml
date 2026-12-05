@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-04T12:43:53-07:00</updated>
+  <updated>2026-12-05T01:33:22-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:2babe0dd431c:new</id>
+    <title>New meeting: Board Business Meeting (2026-12-09 17:30)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36032118"/>
+    <summary>Idaho Falls School District 91 · 2026-12-09 17:30 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ba7de7ecaeef:new</id>
+    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-09 09:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
+    <summary>Bonneville County · 2026-12-09 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Personal Property Tax Extension; Review/Approve November 2026 Condensed Minutes; Review/Approval of Claims, as needed</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:2418505b87b5:agenda</id>
+    <title>Agenda posted: City Council Work Session (2026-12-07 15:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/AgendaCenter/ViewFile/Agenda/_12072026-2211"/>
+    <summary>City of Idaho Falls · 2026-12-07 15:00 (MT) · Council Chambers</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:c02e4a9c3afc:new</id>
     <title>New meeting: Board of Commissioner Regular Meeting with Public Works (2027-02-02 10:00)</title>

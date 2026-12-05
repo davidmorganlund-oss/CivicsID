@@ -4,21 +4,35 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-04T12:43:53-07:00</updated>
+  <updated>2026-12-05T01:33:22-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:09341f203465:new</id>
+    <title>New meeting: Parma City Council Meeting (2026-12-08)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://www.parma.id.gov/AgendaCenter"/>
+    <summary>Parma Public Library · 2026-12-08 (MT) · On the agenda: Amendment for Authorization of Engineering Services through 2027 with HECO Engineers; Approval of New Agreement with T-Young Inspections and Steve Pierson Building Inspectors; Dodge Charger Surplus</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:09341f203465:agenda</id>
+    <title>Agenda posted: Parma City Council Meeting (2026-12-08)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://www.parma.id.gov/AgendaCenter/ViewFile/Agenda/_12082026-163"/>
+    <summary>Parma Public Library · 2026-12-08 (MT) · On the agenda: Amendment for Authorization of Engineering Services through 2027 with HECO Engineers; Approval of New Agreement with T-Young Inspections and Steve Pierson Building Inspectors; Dodge Charger Surplus</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:1b0c3e47d637:new</id>
     <title>New meeting: Board of County Commissioners (2026-12-10 09:30)</title>
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-10"/>
-    <summary>Canyon County · 2026-12-10 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update; Meeting with Canyon County Ambulance District; Meeting the Canyon County Clerk, Assessor, and Treasurer to Discuss 2026 Property Tax Reduction (PTR)</summary>
+    <summary>Canyon County · 2026-12-10 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update; Meeting with Canyon County Ambulance District; Meeting with the Canyon County Clerk, Assessor, and Treasurer to Discuss 2026 Property Tax Reduction (PTR)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:daf87dc47ab9:new</id>
     <title>New meeting: Board of County Commissioners (2026-12-08 09:30)</title>
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-08"/>
-    <summary>Canyon County · 2026-12-08 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items; Meeting with DSD for General Business and to Consider an Action Item; Meeting to Consider Matters Related to County Assistance</summary>
+    <summary>Canyon County · 2026-12-08 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items; Public Hearing to Receive Comments Regarding the Increase of Fees for Misdemeanor Probation; Meeting with DSD for General Business and to Consider an Action Item</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:d281e4380639:agenda</id>

@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-04T12:43:53-07:00</updated>
+  <updated>2026-12-05T01:33:22-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:ad441acf3d59:agenda</id>
+    <title>Agenda posted: Parks and Recreation Commission (2026-12-08 11:30)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6092/files"/>
+    <summary>City of Twin Falls · 2026-12-08 11:30 (MT) · 203 Main Ave East, Twin Falls · On the agenda: Welcome and Introduction of new Commissioners, Andrew Sortor and Noah Heck; Consider a request from Deenie Dane for the donation of a picnic table to be placed at Shoshone Falls Park in memory of Willie Dane; Consider a request from Pat Sterling and family to donate two more benches in memory of Richard Sterling to be placed at the Scott Sterling…</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:344fc7168afc:new</id>
     <title>New meeting: Public Art Commission (2027-02-02 12:00)</title>

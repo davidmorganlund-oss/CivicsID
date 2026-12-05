@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-04T12:43:53-07:00</updated>
+  <updated>2026-12-05T01:33:22-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:b73d977a5fac:new</id>
@@ -21,10 +21,10 @@
     <summary>City of Ketchum · 2027-01-21 17:30 (MT) · 191 5th Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:300ccc6c59f8:new</id>
+    <id>tag:civicsid.org,2026:66433ea71dff:new</id>
     <title>New meeting: City Council (2027-01-07 17:30)</title>
     <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=870"/>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=847"/>
     <summary>City of Ketchum · 2027-01-07 17:30 (MT) · 191 5th Street</summary>
   </entry>
   <entry>
@@ -61,13 +61,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://thecommunitylibrary.libcal.com/event/15784945"/>
     <summary>The Community Library (Ketchum) · 2026-12-29 10:00 (MT) · The Community Library, Children's Library</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:441f2cc79666:agenda</id>
-    <title>Agenda posted: Planning &amp; Zoning Commission Special Workshop with Legal (2026-12-04 10:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://ketchumidaho.gov/AgendaCenter/ViewFile/Agenda/_12042026-61?html=true"/>
-    <summary>City of Ketchum · 2026-12-04 10:00 (MT) · City Hall</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:517f28453891:new</id>

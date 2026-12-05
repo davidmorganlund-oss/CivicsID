@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-04T12:43:53-07:00</updated>
+  <updated>2026-12-05T01:33:22-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:a85fb21adbe1:new</id>
+    <title>New meeting: One Time Event (2026-12-10 17:15)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4074/overview"/>
+    <summary>City of Moscow · 2026-12-10 17:15 (PT) · On the agenda: Welcome Erik Luvaas to the Parks and Recreation Commission ANNOUNCEMENTS; David Schott Transition REGULAR AGENDA; Woodbury Subdivision Parkland Dedication (ACTION ITEM) – David Schott Staff is requesting the Parks and Recreation Commission to recommend…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a85fb21adbe1:agenda</id>
+    <title>Agenda posted: One Time Event (2026-12-10 17:15)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4074/files"/>
+    <summary>City of Moscow · 2026-12-10 17:15 (PT) · On the agenda: Welcome Erik Luvaas to the Parks and Recreation Commission ANNOUNCEMENTS; David Schott Transition REGULAR AGENDA; Woodbury Subdivision Parkland Dedication (ACTION ITEM) – David Schott Staff is requesting the Parks and Recreation Commission to recommend…</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:b0f92effe51e:new</id>
     <title>New meeting: Moscow Tree Commission (2027-02-02 17:00)</title>
@@ -105,10 +119,10 @@
     <summary>City of Moscow · 2026-12-07 17:30 (PT) · Council Chambers, 206 E Third Street, Moscow · On the agenda: Approval of Reasoned Statement of Relevant Criteria and Standards; Election of Officers for 2027</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:53513122e9a1:new</id>
+    <id>tag:civicsid.org,2026:94542d4511c2:new</id>
     <title>New meeting: Parks &amp; Recreation Commission (2027-01-28 17:15)</title>
     <updated>2026-11-29T12:00:00Z</updated>
-    <link href="https://moscowid.portal.civicclerk.com/event/3976/overview"/>
+    <link href="https://moscowid.portal.civicclerk.com/event/4063/overview"/>
     <summary>City of Moscow · 2027-01-28 17:15 (PT)</summary>
   </entry>
   <entry>
