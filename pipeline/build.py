@@ -94,7 +94,8 @@ def make_event(src, *, title, start, end=None, all_day=False, location="", url="
 # Exception, decided by David Lund (BarNone) on 2026-11-30: CivicWeb and
 # Diligent Community meeting portals, which disallow every automated reader,
 # are read anyway. They hold public meeting notices and agendas, and the
-# reader names itself and asks for one page per portal a night. Remove a host
+# reader names itself and asks for one page per portal a night (reconfirmed by
+# David on 2026-12-05). Remove a host
 # from ROBOTS_EXEMPT to go back to honoring its robots.txt.
 # Paths are compared without regard to case, because these government sites
 # run on servers that ignore case (a rule for /common/modules/icalendar/ is
