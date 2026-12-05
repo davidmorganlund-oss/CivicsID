@@ -343,7 +343,7 @@ assert listed == set(ALL), (listed ^ set(ALL))
   <p class="muted" style="margin-top: 24px">Not sure what to say once you have a name? Read <a href="guides/contact-your-representatives.html">how to contact the people who represent you</a>.</p>
 </main>
 
-{footer("", "State legislators come from Open States, a public roster built from the Idaho Legislature's member pages, and members of Congress from a public roster. Both are refreshed nightly. County links cover 43 of Idaho's 44 counties (we could not confirm a website for Benewah County). City links cover 198 cities, using the state's directory of city clerks where a city has no website of its own.")}
+{footer("", "State legislators come from Open States, a public roster built from the Idaho Legislature's member pages, and members of Congress from a public roster. Both are refreshed nightly. County links cover all 44 of Idaho's counties. City links cover 199 cities, using the state's directory of city clerks where a city has no website of its own.")}
 
 <script src="local.js"></script>
 <script src="districts.js"></script>
@@ -675,7 +675,7 @@ print("privacy pages written")
   <p class="muted" style="margin-top: 24px">¿No sabe qué decir cuando ya tiene un nombre? Lea <a href="guides/contact-your-representatives.html">cómo comunicarse con quienes le representan</a>.</p>
 </main>
 
-{footer_es("../", "Los legisladores estatales vienen de Open States, una lista pública basada en las páginas de miembros de la Legislatura de Idaho, y los miembros del Congreso de una lista pública. Ambas se actualizan cada noche. Los enlaces de condados cubren 43 de los 44 condados de Idaho (no pudimos confirmar un sitio web para el condado de Benewah). Los de ciudades cubren 198 ciudades, con el directorio estatal de secretarios municipales cuando una ciudad no tiene sitio web propio. Los sitios enlazados están en inglés.")}
+{footer_es("../", "Los legisladores estatales vienen de Open States, una lista pública basada en las páginas de miembros de la Legislatura de Idaho, y los miembros del Congreso de una lista pública. Ambas se actualizan cada noche. Los enlaces de condados cubren los 44 condados de Idaho. Los de ciudades cubren 199 ciudades, con el directorio estatal de secretarios municipales cuando una ciudad no tiene sitio web propio. Los sitios enlazados están en inglés.")}
 
 <script src="../local.js"></script>
 <script src="../districts.js"></script>

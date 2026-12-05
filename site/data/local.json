@@ -1,5 +1,5 @@
 {
- "_note": "Official websites and commissioners, meetings and boards pages for Idaho's 44 counties and some of its larger cities, gathered in November 2026. County website addresses started from the Secretary of State's Idaho Blue Book and were opened and checked where the site allowed it. A county with only 'site' has no deeper page we could confirm; Benewah County has no website we could confirm. 'meetings' is the county's or city's own meetings or agendas page. Added November 2026: more cities; each county's 'schools' (school districts, from the State Department of Education list) and 'districts' (libraries, from the Idaho Commission for Libraries directory, and the Port of Lewiston). Cities with no website of their own have 'clerk' instead of 'site': a link to the Idaho Department of Commerce directory of city clerk offices.",
+ "_note": "Official websites and commissioners, meetings and boards pages for Idaho's 44 counties and some of its larger cities, gathered in November 2026. County website addresses started from the Secretary of State's Idaho Blue Book and were opened and checked where the site allowed it. A county with only 'site' has no deeper page we could confirm. 'meetings' is the county's or city's own meetings or agendas page. Added November 2026: more cities; each county's 'schools' (school districts, from the State Department of Education list) and 'districts' (libraries, from the Idaho Commission for Libraries directory, and the Port of Lewiston). Cities with no website of their own have 'clerk' instead of 'site': a link to the Idaho Department of Commerce directory of city clerk offices.",
  "counties": {
   "Ada": {
    "site": "https://adacounty.id.gov/",
@@ -108,7 +108,7 @@
    ]
   },
   "Benewah": {
-   "site": "",
+   "site": "https://benewahcountyid.gov/",
    "districts": [
     {
      "name": "St Maries Public Library",
@@ -116,9 +116,9 @@
      "site": "https://stmarieslibrary.lili.org/"
     },
     {
-     "name": "Benewah County District Library (Tri-Community branch)",
+     "name": "Benewah County District Library (Myrtle Mellen UpRiver Community Library)",
      "kind": "library",
-     "site": "http://tricommunity.lili.org/"
+     "site": "https://tricommunity.lili.org/"
     }
    ],
    "schools": [
@@ -212,7 +212,7 @@
      "site": "https://www.gvsd.net/"
     },
     {
-     "name": "Horseshoe Bend School School District 73",
+     "name": "Horseshoe Bend School District 73",
      "site": "https://www.hsbschools.org/"
     }
    ],
@@ -220,7 +220,8 @@
     "office": "Boise County Emergency Management",
     "url": "https://www.boisecounty.us/services/emergency-management/",
     "alerts": "AlertSense",
-    "alerts_url": "https://www.boisecounty.us/?p=626"
+    "alerts_url": "https://public.alertsense.com/signup/?regionid=1163",
+    "zones_url": "https://boisecounty.maps.arcgis.com/apps/instant/lookup/index.html?appid=fb26e037e233400f948a7c3364a61993"
    }
   },
   "Bonner": {
@@ -501,9 +502,9 @@
    "meetings": "https://www.franklincountyidaho.org/government/agendas_minutes.php",
    "districts": [
     {
-     "name": "Larsen-Sant/Franklin District Library",
+     "name": "Larsen-Sant Public Library (Franklin County Library District)",
      "kind": "library",
-     "site": "https://larsen-sant.lili.org/"
+     "site": "https://www.larsensantlibrary.org/"
     }
    ],
    "emergency": {
@@ -599,7 +600,9 @@
    "schools": [
     {
      "name": "Cottonwood Joint School District 242",
-     "site": "https://sd242.org/"
+     "site": "https://www.idahoreportcard.org/about-us/district?districtId=242",
+     "note": "State report card page with the district's address and phone. The district's own website (sd242.org) was showing spam in December 2026, so we don't link to it.",
+     "note_es": "Página del informe escolar del estado con la dirección y el teléfono del distrito (en inglés). El sitio web propio del distrito (sd242.org) mostraba spam en diciembre de 2026, así que no lo enlazamos."
     },
     {
      "name": "Grangeville School District 246 (formerly Mountain View School District 244)",
@@ -648,7 +651,7 @@
     {
      "name": "Jefferson County District Library (Menan Annis Grant branch)",
      "kind": "library",
-     "site": "http://menanlibrary.weebly.com/"
+     "site": "https://maglibrary.org/"
     },
     {
      "name": "Ririe Public Library",
@@ -660,6 +663,10 @@
     {
      "name": "Ririe Joint School District 252",
      "site": "https://sites.google.com/ririe252.org/ririeschooldistrict252/home"
+    },
+    {
+     "name": "West Jefferson School District 253",
+     "site": "https://www.wjsd.org/"
     }
    ],
    "emergency": {
@@ -829,10 +836,6 @@
     {
      "name": "Sugar-Salem School District 322",
      "site": "https://www.sugarsalem.org/"
-    },
-    {
-     "name": "West Jefferson School District 253",
-     "site": "https://www.wjsd.org/"
     }
    ],
    "emergency": {
@@ -962,7 +965,7 @@
    ],
    "schools": [
     {
-     "name": "New Plymouth School School District 372",
+     "name": "New Plymouth School District 372",
      "site": "https://www.npschools.us/"
     }
    ],
@@ -1857,6 +1860,11 @@
   "Mackay": {
    "county": "Custer",
    "site": "https://mackayidaho-city.com/"
+  },
+  "Malad City": {
+   "county": "Oneida",
+   "site": "https://www.maladidaho.org/",
+   "meetings": "https://maladidaho.org/minutes-agendas/"
   },
   "Malta": {
    "county": "Cassia",
