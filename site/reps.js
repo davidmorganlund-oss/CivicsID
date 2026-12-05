@@ -7,7 +7,7 @@
   'use strict';
 
   var GEOCODER = 'https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress';
-  var LEG_FINDER = 'https://legislature.idaho.gov/legislators/whosmylegislator/';
+  var LEG_FINDER = 'https://legislature.idaho.gov/whosmylegislator/';
 
   // Local governments with a council or commission page we have checked.
   var LOCAL = {

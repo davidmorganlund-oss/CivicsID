@@ -98,10 +98,10 @@ G["weigh-in-on-a-state-bill"] = dict(
   <h2>Watch from anywhere</h2>
   <p>Idaho Public Television streams floor sessions and committee hearings live through Idaho in Session, and the Legislature's website archives the video. Each bill's page shows its text, its statement of purpose, where it stands and how members voted.</p>
 """,
-    sources=[("https://legislature.idaho.gov/resources/committeetestimony/", "Testifying before legislative committees (Idaho Legislature)"),
+    sources=[("https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/", "Testifying before legislative committees (Idaho Legislature)"),
              ("https://legislature.idaho.gov/remote-testimony/", "Remote testimony (Idaho Legislature)"),
-             ("https://legislature.idaho.gov/committees/senatecommittees/", "Senate committees, with secretaries' contacts (Idaho Legislature)"),
-             ("https://legislature.idaho.gov/committees/housecommittees/", "House committees, with secretaries' contacts (Idaho Legislature)"),
+             ("https://legislature.idaho.gov/committees/senate-standing/", "Senate committees, with secretaries' contacts (Idaho Legislature)"),
+             ("https://legislature.idaho.gov/committees/house-standing/", "House committees, with secretaries' contacts (Idaho Legislature)"),
              ("https://www.idahoptv.org/shows/idahoinsession/Legislature/", "Idaho in Session (Idaho Public Television)")])
 
 G["state-budgets"] = dict(
@@ -439,7 +439,7 @@ G["federal-offices"] = dict(
   </ul>
 """,
     sources=[("https://constitution.congress.gov/constitution/", "The Constitution of the United States (Congress.gov)"),
-             ("https://legislature.idaho.gov/legislators/congressional-delegation/", "Idaho's congressional delegation (Idaho Legislature)"),
+             ("https://legislature.idaho.gov/resources/congressional-delegation/", "Idaho's congressional delegation (Idaho Legislature)"),
              ("https://voteidaho.gov/?p=2486", "How to run for office (Idaho Secretary of State)"),
              ("https://www.congress.gov/", "Congress.gov"),
              ("https://www.fec.gov/", "Federal Election Commission")])
@@ -568,7 +568,7 @@ G["federal-agencies"] = dict(
     sources=[("https://www.regulations.gov/", "Regulations.gov"),
              ("https://www.federalregister.gov/", "Federal Register"),
              ("https://www.foia.gov/", "FOIA.gov"),
-             ("https://legislature.idaho.gov/legislators/congressional-delegation/", "Idaho's congressional delegation (Idaho Legislature)")])
+             ("https://legislature.idaho.gov/resources/congressional-delegation/", "Idaho's congressional delegation (Idaho Legislature)")])
 
 G["federal-budget"] = dict(
     cat="Federal", title="The federal budget and where you can weigh in",

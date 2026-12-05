@@ -381,14 +381,14 @@ print(len(ALL), "guides written")
         <li>Open the committee's page and use its <strong>Testimony Registration</strong> link to sign up to speak in person or remotely, or to submit written testimony.</li>
         <li>Keep it short: who you are, where you live, and how the bill would affect you. Committees often limit each person to a few minutes.</li>
       </ol>
-      <a class="link" href="https://legislature.idaho.gov/resources/committeetestimony/" rel="noopener">The Legislature's testimony guide</a>
+      <a class="link" href="https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/" rel="noopener">The Legislature's testimony guide</a>
     </div>
     <div class="card">
       <h2>Other ways to weigh in</h2>
       <p>Email or call your own legislators, especially before a committee vote or a floor vote.</p>
       <a class="link" href="reps.html">Find your legislators</a>
       <p style="margin-top: 12px">Committee meetings and floor sessions stream live, and recordings are kept.</p>
-      <a class="link" href="https://legislature.idaho.gov/calendar/#collapse6" rel="noopener">Watch live</a>
+      <a class="link" href="https://legislature.idaho.gov/video/" rel="noopener">Watch live</a>
     </div>
     <div class="card warm">
       <span class="eyebrow">Engage</span>
@@ -399,7 +399,7 @@ print(len(ALL), "guides written")
   </aside>
 </div>
 
-{footer("", "Committee meetings, agendas and bill lists come from the Idaho Legislature's own calendar and agendas, refreshed nightly. Agendas can change; check the committee's page before you go.")}
+{footer("", "Committee meetings, agendas and bill lists come from the Idaho Legislature's own committee agendas, refreshed nightly. Agendas can change; check the committee's page before you go.")}
 
 <script src="legislature.js"></script>
 </body>

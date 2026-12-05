@@ -37,9 +37,9 @@ G["contact-your-representatives"] = dict(
   <h2>When you need help, not a vote</h2>
   <p>If you're stuck with a government agency, elected officials' offices can often help. Members of Congress have staff who handle problems with federal agencies. State legislators can ask a state agency about your case, and the Governor's office takes constituent requests too. Call the office and ask for help with a constituent issue.</p>
 """,
-    sources=[("https://legislature.idaho.gov/legislators/whosmylegislator/", "Who's My Legislator (Idaho Legislature)"),
-             ("https://legislature.idaho.gov/resources/committeetestimony/", "Testifying before legislative committees, with Legislative Information Center contacts (Idaho Legislature)"),
-             ("https://legislature.idaho.gov/legislators/congressional-delegation/", "Idaho's congressional delegation (Idaho Legislature)")])
+    sources=[("https://legislature.idaho.gov/whosmylegislator/", "Who's My Legislator (Idaho Legislature)"),
+             ("https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/", "Testifying before legislative committees, with Legislative Information Center contacts (Idaho Legislature)"),
+             ("https://legislature.idaho.gov/resources/congressional-delegation/", "Idaho's congressional delegation (Idaho Legislature)")])
 
 G["local-government"] = dict(
     cat="Local", title="How local government works",
@@ -254,7 +254,7 @@ G["two-minute-pitch"] = dict(
   <h2>Telling your own story</h2>
   <p>If you're speaking from personal experience, share only what you're comfortable having on the public record. Meetings are often recorded and posted online, and the Legislature's committee hearings are streamed live.</p>
 """,
-    sources=[("https://legislature.idaho.gov/resources/committeetestimony/", "Testifying before legislative committees (Idaho Legislature)")])
+    sources=[("https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/", "Testifying before legislative committees (Idaho Legislature)")])
 
 G["read-a-bill-or-agenda"] = dict(
     cat="Skills", title="How to read a bill or an agenda",
@@ -401,4 +401,4 @@ G["problem-to-policy"] = dict(
   <p>When you're ready to make your case in person, use <a href="two-minute-pitch.html">build a two-minute pitch</a>.</p>
 """,
     sources=[("https://legislature.idaho.gov/resources/howabillbecomesalaw/", "How a bill becomes a law (Idaho Legislature)"),
-             ("https://legislature.idaho.gov/resources/committeetestimony/", "Testifying before legislative committees (Idaho Legislature)")])
+             ("https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/", "Testifying before legislative committees (Idaho Legislature)")])

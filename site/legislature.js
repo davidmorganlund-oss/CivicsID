@@ -49,12 +49,12 @@
   // would read as a fact when it's really an outage on their end.
   function outage(src) {
     var box = el('div', 'card notice-card');
-    box.appendChild(el('h3', null, 'We can’t reach the Legislature’s calendar right now'));
+    box.appendChild(el('h3', null, 'We can’t reach the Legislature’s committee agendas right now'));
     var since = new Date((src.failing_since || '') + 'T12:00:00');
     var when = isNaN(since) ? '' : ' since ' + since.toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
-    box.appendChild(el('p', null, 'The Legislature’s calendar feed has not answered' + when + ', so committee meetings may be missing from this page. We check again every night. Until it’s back, the Legislature’s own site is the place to look.'));
-    var a = el('a', 'link', 'The Legislature’s calendar');
-    a.href = 'https://legislature.idaho.gov/calendar/'; a.rel = 'noopener';
+    box.appendChild(el('p', null, 'The Legislature’s committee agendas have not loaded' + when + ', so committee meetings may be missing from this page. We check again every night. Until they’re back, the Legislature’s own site is the place to look.'));
+    var a = el('a', 'link', 'The Legislature’s committee agendas');
+    a.href = 'https://legislature.idaho.gov/sessioninfo/agenda/'; a.rel = 'noopener';
     box.appendChild(a);
     return box;
   }

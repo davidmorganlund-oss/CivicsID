@@ -198,9 +198,9 @@ G["contact-your-representatives"] = dict(
   <h2>Cuando necesita ayuda, no un voto</h2>
   <p>Si tiene un problema con una agencia de gobierno, las oficinas de los funcionarios electos a menudo pueden ayudar. Los miembros del Congreso tienen personal que atiende problemas con agencias federales. Los legisladores estatales pueden preguntarle a una agencia estatal por su caso, y la oficina del Gobernador también recibe solicitudes de constituyentes. Llame a la oficina y pida ayuda con un caso de constituyente ("constituent services").</p>
 """,
-    sources=[("https://legislature.idaho.gov/legislators/whosmylegislator/", "Who's My Legislator, Legislatura de Idaho (en inglés)"),
-             ("https://legislature.idaho.gov/resources/committeetestimony/", "Cómo testificar ante comités legislativos (en inglés)"),
-             ("https://legislature.idaho.gov/legislators/congressional-delegation/", "La delegación de Idaho en el Congreso, Legislatura de Idaho (en inglés)")])
+    sources=[("https://legislature.idaho.gov/whosmylegislator/", "Who's My Legislator, Legislatura de Idaho (en inglés)"),
+             ("https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/", "Cómo testificar ante comités legislativos (en inglés)"),
+             ("https://legislature.idaho.gov/resources/congressional-delegation/", "La delegación de Idaho en el Congreso, Legislatura de Idaho (en inglés)")])
 
 G["local-government"] = dict(
     cat="Local", title="Cómo funciona el gobierno local",
@@ -363,7 +363,7 @@ G["two-minute-pitch"] = dict(
   <h2>Cómo contar su propia historia</h2>
   <p>Si habla de su experiencia personal, comparta solo lo que se sienta cómodo dejando en el registro público. Las reuniones muchas veces se graban y se publican en internet, y las audiencias de los comités de la Legislatura se transmiten en vivo.</p>
 """,
-    sources=[("https://legislature.idaho.gov/resources/committeetestimony/", "Cómo testificar ante comités legislativos, Legislatura de Idaho (en inglés)")])
+    sources=[("https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/", "Cómo testificar ante comités legislativos, Legislatura de Idaho (en inglés)")])
 
 G["read-a-bill-or-agenda"] = dict(
     cat="Habilidades", title="Cómo leer un proyecto de ley o una agenda",
@@ -510,7 +510,7 @@ G["problem-to-policy"] = dict(
   <p>Cuando esté listo para defender su causa en persona, use <a href="two-minute-pitch.html">cómo preparar una presentación de dos minutos</a>.</p>
 """,
     sources=[("https://legislature.idaho.gov/resources/howabillbecomesalaw/", "Cómo un proyecto de ley se convierte en ley, Legislatura de Idaho (en inglés)"),
-             ("https://legislature.idaho.gov/resources/committeetestimony/", "Cómo testificar ante comités legislativos, Legislatura de Idaho (en inglés)")])
+             ("https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/", "Cómo testificar ante comités legislativos, Legislatura de Idaho (en inglés)")])
 
 G["legislature"] = dict(
     cat="Estado", title="Cómo funciona la Legislatura de Idaho",
@@ -608,10 +608,10 @@ G["weigh-in-on-a-state-bill"] = dict(
   <h2>Véalo desde cualquier lugar</h2>
   <p>Idaho Public Television transmite en vivo las sesiones del pleno y las audiencias de los comités por medio de Idaho in Session, y el sitio web de la Legislatura guarda los videos. La página de cada proyecto muestra su texto, su declaración de propósito ("statement of purpose"), en qué etapa está y cómo votaron los miembros. Todo está en inglés.</p>
 """,
-    sources=[("https://legislature.idaho.gov/resources/committeetestimony/", "Cómo testificar ante comités legislativos, Legislatura de Idaho (en inglés)"),
+    sources=[("https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/", "Cómo testificar ante comités legislativos, Legislatura de Idaho (en inglés)"),
              ("https://legislature.idaho.gov/remote-testimony/", "Testimonio a distancia, Legislatura de Idaho (en inglés)"),
-             ("https://legislature.idaho.gov/committees/senatecommittees/", "Comités del Senado, con los contactos de sus secretarios, Legislatura de Idaho (en inglés)"),
-             ("https://legislature.idaho.gov/committees/housecommittees/", "Comités de la Cámara de Representantes, con los contactos de sus secretarios, Legislatura de Idaho (en inglés)"),
+             ("https://legislature.idaho.gov/committees/senate-standing/", "Comités del Senado, con los contactos de sus secretarios, Legislatura de Idaho (en inglés)"),
+             ("https://legislature.idaho.gov/committees/house-standing/", "Comités de la Cámara de Representantes, con los contactos de sus secretarios, Legislatura de Idaho (en inglés)"),
              ("https://www.idahoptv.org/shows/idahoinsession/Legislature/", "Idaho in Session, Idaho Public Television (en inglés)")])
 
 G["state-budgets"] = dict(
@@ -949,7 +949,7 @@ G["federal-offices"] = dict(
   </ul>
 """,
     sources=[("https://constitution.congress.gov/constitution/", "La Constitución de los Estados Unidos, Congress.gov (en inglés)"),
-             ("https://legislature.idaho.gov/legislators/congressional-delegation/", "La delegación de Idaho en el Congreso, Legislatura de Idaho (en inglés)"),
+             ("https://legislature.idaho.gov/resources/congressional-delegation/", "La delegación de Idaho en el Congreso, Legislatura de Idaho (en inglés)"),
              ("https://voteidaho.gov/?p=2486", "Cómo postularse a un cargo, Secretaría de Estado de Idaho (en inglés)"),
              ("https://www.congress.gov/", "Congress.gov (en inglés)"),
              ("https://www.fec.gov/", "Comisión Federal de Elecciones (en inglés)")])
@@ -1078,7 +1078,7 @@ G["federal-agencies"] = dict(
     sources=[("https://www.regulations.gov/", "Regulations.gov (en inglés)"),
              ("https://www.federalregister.gov/", "Registro Federal (Federal Register) (en inglés)"),
              ("https://www.foia.gov/", "FOIA.gov (en inglés)"),
-             ("https://legislature.idaho.gov/legislators/congressional-delegation/", "La delegación de Idaho en el Congreso, Legislatura de Idaho (en inglés)")])
+             ("https://legislature.idaho.gov/resources/congressional-delegation/", "La delegación de Idaho en el Congreso, Legislatura de Idaho (en inglés)")])
 
 G["federal-budget"] = dict(
     cat="Federal", title="El presupuesto federal y dónde puede opinar",
