@@ -1,132 +1,16 @@
 {
- "cassia-list.json": {
-  "url": "https://www.cassia.gov/meetings/get_list?selected_calendar_ids=419,870,871,873&start_date=12/01/2026&end_date=01/31/2027&search=&sort_order=date_start&current_webpage=meeting",
+ "benewah.ics": {
+  "url": "https://benewahcountyid.gov/?feed=my-calendar-ics",
   "status": 200,
-  "final": "https://www.cassia.gov/meetings/get_list?selected_calendar_ids=419,870,871,873&start_date=12/01/2026&end_date=01/31/2027&search=&sort_order=date_start&current_webpage=meeting",
-  "type": "application/json",
-  "bytes": 2164
+  "final": "https://benewahcountyid.gov/?feed=my-calendar-ics",
+  "type": "text/calendar; charset=UTF-8",
+  "bytes": 1937
  },
- "clearwater-cal.json": {
-  "url": "https://www.clearwatercounty.org/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=clearwaternew&relative_revize_url=//cms3.revize.com&protocol=https:",
+ "benewah-robots.txt": {
+  "url": "https://benewahcountyid.gov/robots.txt",
   "status": 200,
-  "final": "https://www.clearwatercounty.org/_assets_/plugins/revizeCalendar/calendar_data_handler.php?webspace=clearwaternew&relative_revize_url=//cms3.revize.com&protocol=https:",
-  "type": "application/json",
-  "bytes": 44819
- },
- "bb-2127.html": {
-  "url": "https://meetings.boardbook.org/Public/Organization/2127",
-  "status": 200,
-  "final": "https://meetings.boardbook.org/Public/Organization/2127",
-  "type": "text/html; charset=utf-8",
-  "bytes": 909810
- },
- "bb-2069.html": {
-  "url": "https://meetings.boardbook.org/Public/Organization/2069",
-  "status": 200,
-  "final": "https://meetings.boardbook.org/Public/Organization/2069",
-  "type": "text/html; charset=utf-8",
-  "bytes": 463225
- },
- "bb-2041.html": {
-  "url": "https://meetings.boardbook.org/Public/Organization/2041",
-  "status": 200,
-  "final": "https://meetings.boardbook.org/Public/Organization/2041",
-  "type": "text/html; charset=utf-8",
-  "bytes": 1510831
- },
- "bb-2093.html": {
-  "url": "https://meetings.boardbook.org/Public/Organization/2093",
-  "status": 200,
-  "final": "https://meetings.boardbook.org/Public/Organization/2093",
-  "type": "text/html; charset=utf-8",
-  "bytes": 302595
- },
- "sd83.html": {
-  "url": "https://www.sd83.org/board-of-trustees/board-meetings",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sd83.org/board-of-trustees/board-meetings"
- },
- "mdsd.html": {
-  "url": "https://www.mdsd.org/o/mdsd/page/board-of-trustees",
-  "status": 200,
-  "final": "https://www.mdsd.org/o/mdsd/page/board-of-trustees",
-  "type": "text/html;charset=utf-8",
-  "bytes": 1734347
- },
- "msd134.html": {
-  "url": "https://www.msd134.org/school-board/meetings",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.msd134.org/school-board/meetings"
- },
- "caldwell.html": {
-  "url": "https://www.caldwellschools.org/apps/pages/index.jsp?uREC_ID=453519&type=d&pREC_ID=979297",
-  "status": 200,
-  "final": "https://www.caldwellschools.org/apps/pages/index.jsp?uREC_ID=453519&type=d&pREC_ID=979297",
-  "type": "text/html;charset=UTF-8",
-  "bytes": 59323
- },
- "emmett.html": {
-  "url": "https://www.emmettschools.org/school-board-trustees/school-board",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.emmettschools.org/school-board-trustees/school-board"
- },
- "d93.html": {
-  "url": "https://www.d93schools.org/school-board",
-  "status": 200,
-  "final": "https://www.d93schools.org/board-of-trustees",
-  "type": "text/html; charset=UTF-8",
-  "bytes": 270652
- },
- "ifsd.html": {
-  "url": "https://www.ifschools.org/our-district/board-of-trustees",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.ifschools.org/our-district/board-of-trustees"
- },
- "kuna.html": {
-  "url": "https://www.kunaschools.org/boardagendas",
-  "status": 200,
-  "final": "https://www.kunaschools.org/boardagendas",
-  "type": "text/html; charset=UTF-8",
-  "bytes": 289392
- },
- "fruitland.html": {
-  "url": "https://www.fruitlandschools.org/",
-  "status": 200,
-  "final": "https://www.fruitlandschools.org/",
-  "type": "text/html;charset=utf-8",
-  "bytes": 1266818
- },
- "weiser.html": {
-  "url": "https://www.weiserschools.org/",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.weiserschools.org/"
- },
- "sd41.html": {
-  "url": "https://www.sd41.org/",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sd41.org/"
- },
- "notus.html": {
-  "url": "https://www.notusschools.org/",
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.notusschools.org/"
- },
- "sd215.html": {
-  "url": "https://www.sd215.net/",
-  "status": 200,
-  "final": "https://www.sd215.net/",
-  "type": "text/html;charset=utf-8",
-  "bytes": 1304526
- },
- "homedale.html": {
-  "url": "https://www.homedaleschools.org/",
-  "status": 200,
-  "final": "https://www.homedaleschools.org/en-US",
-  "type": "text/html; charset=utf-8",
-  "bytes": 300753
- },
- "latahlib.html": {
-  "url": "https://www.latahlibrary.org/",
-  "status": 200,
-  "final": "https://www.latahlibrary.org/",
-  "type": "text/html; charset=UTF-8",
-  "bytes": 257682
- },
- "minidoka-sd.html": {
-  "url": "https://www.msd331.org/",
-  "error": "RobotsUnavailable: couldn't read robots.txt at www.msd331.org (ConnectionError), so nothing was fetched"
+  "final": "https://benewahcountyid.gov/robots.txt",
+  "type": "text/plain; charset=utf-8",
+  "bytes": 120
  }
 }
