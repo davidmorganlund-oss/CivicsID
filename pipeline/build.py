@@ -503,7 +503,9 @@ def normalize_ics(src, ics_text, start_day, end_day, tz):
 
     cal = icalendar.Calendar.from_ical(ics_text)
     # Some WordPress calendars publish repeat rules that can't be expanded
-    # (e.g. "COUNT=0"). Drop just those events rather than the whole feed.
+    # (e.g. My Calendar's "COUNT=0"). Drop just the rule and keep the event's
+    # own date: My Calendar sets DTSTART to the next occurrence, so a nightly
+    # read still shows the next meeting (Benewah County's commissioners).
     from dateutil.rrule import rrulestr
     for comp in list(cal.walk("VEVENT")):
         rule = comp.get("RRULE")
@@ -514,7 +516,7 @@ def normalize_ics(src, ics_text, start_day, end_day, tz):
                 raise ValueError("empty repeat rule")
             rrulestr(rule.to_ical().decode(), dtstart=comp["DTSTART"].dt if isinstance(comp["DTSTART"].dt, datetime) else None)
         except Exception:
-            cal.subcomponents.remove(comp)
+            del comp["RRULE"]
     window_start = datetime.combine(start_day, time(0, 0), tz)
     window_end = datetime.combine(end_day, time(23, 59), tz)
     events = []
@@ -1171,6 +1173,52 @@ def normalize_iqm2_rss(src, xml_text, tz):
 
 def fetch_iqm2_rss(src, start_day, end_day, tz):
     return normalize_iqm2_rss(src, get(src["url"]).text, tz)
+
+
+# --- IQM2 public calendar page (Citizens/Calendar.aspx) ---
+# Boise's IQM2 "RSS" now answers with an HTML page that lists only posted
+# agendas. The calendar page lists every scheduled meeting, with its board,
+# type, status (Scheduled, Cancelled, Closed) and room in each row's tooltip.
+
+IQM2_ROW = re.compile(r'<div class="Row MeetingRow.*?(?=<div class="Row MeetingRow|\Z)', re.S)
+IQM2_LINK = re.compile(r'<div class="RowLink"><a href="([^"]*Detail_Meeting\.aspx\?ID=(\d+))" title="([^"]*)"')
+
+
+def normalize_iqm2_calendar(src, page, start_day, end_day, tz):
+    import html as htmllib
+    boards = {b.lower() for b in src.get("boards", [])}
+    events = []
+    for row in IQM2_ROW.findall(page):
+        link = IQM2_LINK.search(row)
+        if not link:
+            continue
+        info = htmllib.unescape(link.group(3)).replace("\r\n", "\r")
+        lines = [ln.strip() for ln in info.split("\r")]
+        when = re.match(r"[A-Z]+DAY, ([A-Z]+ \d{1,2}, \d{4})\s+(\d{1,2}:\d{2}\s*[AP]M)", lines[0] if lines else "")
+        if not when:
+            continue
+        fields = dict(ln.split("\t", 1) for ln in lines if "\t" in ln and ln.split("\t", 1)[0].endswith(":"))
+        board = fields.get("Board:", "").strip()
+        kind = fields.get("Type:", "").strip()
+        status = fields.get("Status:", "").strip()
+        if boards and board.lower() not in boards:
+            continue
+        day = datetime.strptime(when.group(1).title(), "%B %d, %Y").date()
+        if not (start_day <= day <= end_day) or (src.get("until") and day > date.fromisoformat(str(src["until"]))):
+            continue
+        place = ", ".join(ln for ln in lines[1:] if ln and "\t" not in ln and not ln.endswith(":") and ":" not in ln[:10])
+        url = urljoin(src["url"], htmllib.unescape(link.group(1)))
+        agenda = re.search(r"<a href='([^']+)'[^>]*>Agenda</a>", row)
+        title = board if not kind or kind.lower() == board.lower() else f"{board} {kind}"
+        events.append(make_event(
+            src, title=title, start=datetime.combine(day, parse_clock(when.group(2).replace(" ", "")), tz),
+            location=place, url=url, uid=f"iqm2-{link.group(2)}", cancelled=status.lower() == "cancelled",
+            agenda_url=urljoin(src["url"], htmllib.unescape(agenda.group(1))) if agenda else ""))
+    return events
+
+
+def fetch_iqm2_calendar(src, start_day, end_day, tz):
+    return normalize_iqm2_calendar(src, get(src["url"]).text, start_day, end_day, tz)
 
 
 # --- BoardBook Premier public pages (a table of posted meetings, each with an agenda page) ---
@@ -2126,7 +2174,7 @@ CONNECTORS = {"legistar": fetch_legistar, "civicclerk": fetch_civicclerk, "ics":
               "bibliocommons": fetch_bibliocommons, "municode": fetch_municode, "mec_rss": fetch_mec_rss,
               "govaccess_rss": fetch_govaccess_rss, "civicplus": fetch_civicplus, "tyler_mm": fetch_tyler_mm, "daily_agendas": fetch_daily_agendas,
               "primegov": fetch_primegov, "civicweb": fetch_civicweb,
-              "schedule": fetch_schedule, "iqm2_rss": fetch_iqm2_rss, "boardbook": fetch_boardbook,
+              "schedule": fetch_schedule, "iqm2_rss": fetch_iqm2_rss, "iqm2_calendar": fetch_iqm2_calendar, "boardbook": fetch_boardbook,
               "libcal": fetch_libcal, "mec_library": fetch_mec_library, "tribe": fetch_tribe,
               "evo": fetch_evo, "revize": fetch_revize, "agendacenter": fetch_agendacenter,
               "canyon_agenda": fetch_canyon_agenda, "jevents": fetch_jevents,

@@ -42,13 +42,18 @@ sources:
     homepage: https://pub-cityofboise.escribemeetings.com/
 
   # Boise City Council stays on its old IQM2 portal until it moves to eScribe
-  # on Jan. 12, 2027. This feed reaches about a week ahead; remove it then.
+  # on Jan. 12, 2027. Its IQM2 "RSS" now answers with an HTML page of posted
+  # agendas only, so this reads the IQM2 calendar page, which lists every
+  # council meeting with its status (cancellations included). eScribe already
+  # lists council meetings from Jan. 5, so this stops the day before.
   - id: boise-council-iqm2
     name: City of Boise
     review_by: 2027-01-13
     review_note: Boise City Council moves to eScribe on Jan. 12, 2027; remove this old IQM2 source and confirm council meetings come through the boise eScribe source
-    type: iqm2_rss
-    url: https://boisecityid.iqm2.com/Services/RSS.aspx?Feed=Calendar
+    type: iqm2_calendar
+    url: https://boisecityid.iqm2.com/Citizens/Calendar.aspx
+    boards: [City Council]
+    until: 2027-01-04
     county: Ada
     area: Boise
     default_category: council
@@ -972,12 +977,15 @@ sources:
         url: https://maladidaho.org/city-council-calendar/
         agenda_page: https://www.maladidaho.org/minutes-agendas-2/
 
-  # Gem County posts each week's Monday/Tuesday agenda as a PDF on this list.
+  # Gem County links each week's Monday/Tuesday agenda PDF from its Agendas and
+  # Minutes page ("Click here to view current Agenda"). The Previous Agendas
+  # page lists 2021 first, so it only ever turned up old agendas.
   - id: gem-county
     name: Gem County
     type: pdf_agendas
-    list_url: https://www.gemcounty.org/government/county_commissioners/previous_agendas.php
+    list_url: https://www.gemcounty.org/government/county_commissioners/agendas_and_minutes.php
     link_match: Commissioner Agenda
+    recent: 1
     default_location: Commissioners Meeting Room, Gem County Courthouse, 415 E. Main St, Emmett
     county: Gem
     area: countywide
@@ -2249,6 +2257,24 @@ sources:
         category: library
         url: https://www.mld.org/board
 
+  # East Bonner's events feed carries programs only, not board meetings. Its
+  # Board of Trustees page: "The Library Board meets on the second Monday of
+  # each month at 4 PM in the Sandpoint Library, unless otherwise noted."
+  - id: east-bonner-library-board
+    name: East Bonner County Library District
+    type: schedule
+    county: Bonner
+    area: Sandpoint
+    timezone: America/Los_Angeles
+    homepage: https://ebonnerlibrary.org/board-of-trustees/
+    meetings:
+      - title: Library Board of Trustees
+        when: 2nd Monday
+        time: "16:00"
+        location: Sandpoint Library
+        category: library
+        url: https://ebonnerlibrary.org/board-of-trustees/
+
   # "The Board meets the third Wednesday of each month at 6:00 pm at Eagle City Hall."
   - id: eagle-library
     name: Eagle Public Library
@@ -2825,11 +2851,13 @@ sources:
 
   # --- Statewide sweep of city websites (Nov 2026) ---
 
+  # Agenda Center categories: 4 is City Council, 2 is Planning & Zoning
+  # (3 is the Golf Committee, last posted in 2024).
   - id: bonners-ferry
     name: City of Bonners Ferry
     type: agendacenter
     site: https://www.bonnersferry.id.gov
-    category: 3
+    category: 4
     default_category: council
     county: Boundary
     area: Bonners Ferry
@@ -2840,7 +2868,7 @@ sources:
     name: City of Bonners Ferry
     type: agendacenter
     site: https://www.bonnersferry.id.gov
-    category: 4
+    category: 2
     default_category: council
     county: Boundary
     area: Bonners Ferry

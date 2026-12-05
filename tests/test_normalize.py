@@ -466,11 +466,15 @@ def test_ics_skips_broken_repeat_rules():
     ics = ("BEGIN:VCALENDAR\r\nVERSION:2.0\r\n"
            "BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:Veterans Day\r\nDTSTART:20261111T090000Z\r\nRRULE:FREQ=YEARLY;BYMONTH=11;COUNT=0\r\nEND:VEVENT\r\n"
            "BEGIN:VEVENT\r\nUID:b\r\nSUMMARY:Commissioners Meeting\r\nDTSTART:20261116T160000Z\r\nEND:VEVENT\r\n"
+           "BEGIN:VEVENT\r\nUID:246-3\r\nSUMMARY:Commissioners Meeting\r\nRRULE:FREQ=MONTHLY;BYDAY=2MO;COUNT=0\r\n"
+           "DTSTART;TZID=America/Los_Angeles:20261214T080000\r\nEND:VEVENT\r\n"
            "END:VCALENDAR\r\n")
     src = {"id": "benewah", "name": "Benewah County", "area": "countywide", "county": "Benewah"}
     tz = ZoneInfo("America/Los_Angeles")
     evs = build.normalize_ics(src, ics, date(2026, 11, 1), date(2026, 12, 31), tz)
-    assert [e["title"] for e in evs] == ["Commissioners Meeting"]
+    # The unusable rule is dropped and each event keeps its own date, once.
+    assert sorted((e["start"][:10], e["title"]) for e in evs) == [
+        ("2026-11-11", "Veterans Day"), ("2026-11-16", "Commissioners Meeting"), ("2026-12-14", "Commissioners Meeting")]
 
 
 def test_pdf_agenda_and_next_meeting():
@@ -1035,3 +1039,28 @@ def test_civicweb_site_for_diligent_community():
                                           "Name": "Regular Board Meeting - Dec 08 2026"}], TZ)
     assert e["title"] == "Regular Board Meeting"
     assert e["url"] == "https://blaineschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=9"
+
+
+def test_iqm2_calendar_page():
+    """Boise's IQM2 calendar page: every meeting with board, type and status in
+    each row's tooltip; cancelled rows are kept and marked, other boards dropped."""
+    def row(mid, when, board, kind, status, agenda=""):
+        tip = (f"{when}&#13;&#13;Board:&#09;{board}&#13;Type:&#09;{kind}&#13;Status:&#09;{status}&#13;&#13;"
+               "&#09;City Hall - Council Chambers&#13;&#09;150 Capitol Blvd, Boise, ID  83702")
+        link = f"<a href='{agenda}' class='DocumentLink'>Agenda</a>" if agenda else "<a href='' class='HiddenDocumentLink'>Agenda</a>"
+        return (f'<div class="Row MeetingRow" ><div class="RowTop"><div class="RowLink">'
+                f'<a href="/Citizens/Detail_Meeting.aspx?ID={mid}" title="{tip}" >x</a></div>'
+                f'<div class="RowRight MeetingLinks"><div>{link}</div></div></div></div>')
+    page = (row(5484, "TUESDAY, DECEMBER 8, 2026  6:00 PM", "City Council", "Regular Evening Meeting", "Scheduled",
+                "FileOpen.aspx?Type=14&amp;ID=6061&amp;Inline=True")
+            + row(5483, "TUESDAY, DECEMBER 8, 2026  3:30 PM", "City Council", "Work Session", "Cancelled")
+            + row(9, "WEDNESDAY, DECEMBER 9, 2026  4:00 PM", "Public Works Commission", "Regular Meeting", "Scheduled")
+            + row(5500, "TUESDAY, JANUARY 5, 2027  6:00 PM", "City Council", "Regular Evening Meeting", "Scheduled"))
+    src = {"id": "boise-council-iqm2", "name": "City of Boise", "area": "Boise", "default_category": "council",
+           "url": "https://boisecityid.iqm2.com/Citizens/Calendar.aspx", "boards": ["City Council"], "until": "2027-01-04"}
+    evening, work = build.normalize_iqm2_calendar(src, page, date(2026, 12, 1), date(2027, 2, 1), ZoneInfo("America/Boise"))
+    assert evening["title"] == "City Council Regular Evening Meeting" and evening["start"] == "2026-12-08T18:00:00-07:00"
+    assert evening["url"] == "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5484"
+    assert evening["agenda_url"] == "https://boisecityid.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=6061&Inline=True"
+    assert evening["location"] == "City Hall - Council Chambers, 150 Capitol Blvd, Boise, ID 83702"
+    assert not evening["cancelled"] and work["cancelled"] and work["start"] == "2026-12-08T15:30:00-07:00"
