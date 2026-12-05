@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:05:12-07:00",
+ "generated": "2026-12-05T02:10:40-07:00",
  "events": [
   {
    "id": "f1a11d3b0970",
@@ -272,24 +272,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "8d42e3c82022",
-   "title": "Commissioners Meeting",
-   "host": "Payette County",
-   "source": "payette-county",
-   "area": "countywide",
-   "county": "Payette",
-   "tz": "MT",
-   "category": "council",
-   "start": "2026-12-07T09:00:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "",
-   "url": "https://www.payettecounty.org/calendar/eventdetail/14056/-/commissioners-meeting",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "f108ebe858f1",
@@ -1564,6 +1546,24 @@
    "agenda_read": 3
   },
   {
+   "id": "c40d8ee6dc71",
+   "title": "City Council Work Session",
+   "host": "City of Boise",
+   "source": "boise-council-iqm2",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-08T15:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702",
+   "url": "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5483",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "c9e2a2711b8e",
    "title": "Board Work Session",
    "host": "Pocatello/Chubbuck School District 25",
@@ -1864,6 +1864,24 @@
    "location": "Community Campus / Bullion Room 1050 Fox Acres Road, Hailey, Idaho",
    "url": "https://blaineschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=387",
    "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "8ff86a20453c",
+   "title": "City Council Regular Evening Meeting",
+   "host": "City of Boise",
+   "source": "boise-council-iqm2",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-08T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702",
+   "url": "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5484",
+   "agenda_url": "https://boisecityid.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=6061&Inline=True",
    "note": "",
    "cancelled": false
   },
@@ -4315,6 +4333,25 @@
    "cancelled": false
   },
   {
+   "id": "18be3992159e",
+   "title": "Library Board of Trustees",
+   "host": "East Bonner County Library District",
+   "source": "east-bonner-library-board",
+   "area": "Sandpoint",
+   "county": "Bonner",
+   "tz": "PT",
+   "category": "library",
+   "start": "2026-12-14T16:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Sandpoint Library",
+   "url": "https://ebonnerlibrary.org/board-of-trustees/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
    "id": "a3dd94910d0b",
    "title": "City Council Meeting",
    "host": "City of Twin Falls",
@@ -4821,6 +4858,24 @@
    "regular": true
   },
   {
+   "id": "7900001e3bab",
+   "title": "City Council Strategic Planning Session",
+   "host": "City of Boise",
+   "source": "boise-council-iqm2",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-15T08:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702",
+   "url": "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5485",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "081e43f4d7bf",
    "title": "Bannock County Commissioners\u2019 \u2013 Meeting",
    "host": "Bannock County",
@@ -4981,6 +5036,24 @@
    "all_day": false,
    "location": "Community Room (Room 116)",
    "url": "https://cdalibrary.libcal.com/event/18118506",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "30743a9fb2ac",
+   "title": "City Council Regular Day Meeting",
+   "host": "City of Boise",
+   "source": "boise-council-iqm2",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-15T12:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702",
+   "url": "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5486",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -7363,6 +7436,24 @@
    "cancelled": false
   },
   {
+   "id": "ef220ee4e3ae",
+   "title": "City Council Work Session",
+   "host": "City of Boise",
+   "source": "boise-council-iqm2",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-22T15:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702",
+   "url": "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5487",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "63d2028cbac9",
    "title": "City Council Work Session",
    "host": "City of Meridian",
@@ -7436,6 +7527,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "764e0fdc135f",
+   "title": "City Council Regular Evening Meeting",
+   "host": "City of Boise",
+   "source": "boise-council-iqm2",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-22T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702",
+   "url": "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5488",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
   },
   {
    "id": "14770262f637",
@@ -8722,6 +8831,24 @@
    "cancelled": false
   },
   {
+   "id": "f3e5ade2ccd0",
+   "title": "City Council Work Session",
+   "host": "City of Boise",
+   "source": "boise-council-iqm2",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-29T15:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702",
+   "url": "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5489",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "3bc1aa918f37",
    "title": "Library Board of Trustees",
    "host": "Burley Public Library",
@@ -8757,6 +8884,24 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "8c2318836399",
+   "title": "City Council Regular Evening Meeting",
+   "host": "City of Boise",
+   "source": "boise-council-iqm2",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-29T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702",
+   "url": "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5490",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
   },
   {
    "id": "57c2a9de4af2",
@@ -11020,6 +11165,25 @@
    "agenda_url": "",
    "note": "Second Monday of the month at 4:00 PM",
    "cancelled": false
+  },
+  {
+   "id": "01a56dad2584",
+   "title": "Library Board of Trustees",
+   "host": "East Bonner County Library District",
+   "source": "east-bonner-library-board",
+   "area": "Sandpoint",
+   "county": "Bonner",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-11T16:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Sandpoint Library",
+   "url": "https://ebonnerlibrary.org/board-of-trustees/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "540c99a1545e",
