@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:10:40-07:00",
+ "generated": "2026-12-05T02:16:44-07:00",
  "events": [
   {
    "id": "f1a11d3b0970",
@@ -272,6 +272,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "8d42e3c82022",
+   "title": "Commissioners Meeting",
+   "host": "Payette County",
+   "source": "payette-county",
+   "area": "countywide",
+   "county": "Payette",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-07T09:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://www.payettecounty.org/calendar/eventdetail/14056/-/commissioners-meeting",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "f108ebe858f1",
@@ -3885,6 +3903,24 @@
    "all_day": false,
    "location": "200 Fulton St",
    "url": "https://www.lemhicountyidaho.org/Calendar.aspx?EID=285",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "0d730cfb841b",
+   "title": "Commissioners Meeting",
+   "host": "Benewah County",
+   "source": "benewah-county",
+   "area": "countywide",
+   "county": "Benewah",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-14T08:00:00-08:00",
+   "end": "2026-12-14T09:00:00-08:00",
+   "all_day": false,
+   "location": "Commissioners Office 701 W College Ave, Suite 106 St Maries ID 83861",
+   "url": "https://benewahcountyid.gov/mc-events/commissioners-meeting-2/?mc_id=246",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -8087,6 +8123,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "33d3f69c6ce5",
+   "title": "Commissioners Meeting",
+   "host": "Benewah County",
+   "source": "benewah-county",
+   "area": "countywide",
+   "county": "Benewah",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-28T08:00:00-08:00",
+   "end": "2026-12-28T09:00:00-08:00",
+   "all_day": false,
+   "location": "Commissioners Office 701 W College Ave, Suite 106 St Maries ID 83861",
+   "url": "https://benewahcountyid.gov/mc-events/commissioners-meeting/?mc_id=5",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "2901b5ba32f4",

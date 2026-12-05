@@ -4,7 +4,20 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-05T02:10:40-07:00</updated>
+  <updated>2026-12-05T02:16:44-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicsid.org,2026:33d3f69c6ce5:new</id>
+    <title>New meeting: Commissioners Meeting (2026-12-28 08:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://benewahcountyid.gov/mc-events/commissioners-meeting/?mc_id=5"/>
+    <summary>Benewah County · 2026-12-28 08:00 (PT) · Commissioners Office 701 W College Ave, Suite 106 St Maries ID 83861</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:0d730cfb841b:new</id>
+    <title>New meeting: Commissioners Meeting (2026-12-14 08:00)</title>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <link href="https://benewahcountyid.gov/mc-events/commissioners-meeting-2/?mc_id=246"/>
+    <summary>Benewah County · 2026-12-14 08:00 (PT) · Commissioners Office 701 W College Ave, Suite 106 St Maries ID 83861</summary>
+  </entry>
 </feed>
