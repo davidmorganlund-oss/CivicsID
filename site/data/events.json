@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:32:02-07:00",
+ "generated": "2026-12-05T15:09:22-07:00",
  "events": [
   {
    "id": "f1a11d3b0970",
@@ -272,24 +272,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "8d42e3c82022",
-   "title": "Commissioners Meeting",
-   "host": "Payette County",
-   "source": "payette-county",
-   "area": "countywide",
-   "county": "Payette",
-   "tz": "MT",
-   "category": "council",
-   "start": "2026-12-07T09:00:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "",
-   "url": "https://www.payettecounty.org/calendar/eventdetail/14056/-/commissioners-meeting",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "f108ebe858f1",
@@ -1886,8 +1868,8 @@
    "cancelled": false
   },
   {
-   "id": "4503b0a357ff",
-   "title": "Regular Board Meeting",
+   "id": "ba48cefd03d7",
+   "title": "Board of Trustees Regular Meeting",
    "host": "Blaine County School District 61",
    "source": "blaine-schools",
    "area": "Hailey",
@@ -1897,11 +1879,12 @@
    "start": "2026-12-08T18:00:00-07:00",
    "end": null,
    "all_day": false,
-   "location": "Community Campus / Bullion Room 1050 Fox Acres Road, Hailey, Idaho",
-   "url": "https://blaineschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=387",
+   "location": "Community Campus, 1050 Fox Acres Road, Hailey",
+   "url": "https://blaineschools.community.highbond.com/Portal/",
    "agenda_url": "",
-   "note": "",
-   "cancelled": false
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. Agendas and packets are posted on the board's meetings portal.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "8ff86a20453c",
@@ -12131,8 +12114,8 @@
    "cancelled": false
   },
   {
-   "id": "ef6d36369c28",
-   "title": "Regular Board Meeting",
+   "id": "b577f9fb462b",
+   "title": "Board of Trustees Regular Meeting",
    "host": "Blaine County School District 61",
    "source": "blaine-schools",
    "area": "Hailey",
@@ -12142,11 +12125,12 @@
    "start": "2027-01-12T18:00:00-07:00",
    "end": null,
    "all_day": false,
-   "location": "Community Campus / Bullion Room 1050 Fox Acres Road, Hailey, Idaho",
-   "url": "https://blaineschools.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=399",
+   "location": "Community Campus, 1050 Fox Acres Road, Hailey",
+   "url": "https://blaineschools.community.highbond.com/Portal/",
    "agenda_url": "",
-   "note": "",
-   "cancelled": false
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. Agendas and packets are posted on the board's meetings portal.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "d8a2727501fe",
