@@ -1282,8 +1282,7 @@
   },
   "Shoshone": {
    "site": "https://shoshonecounty.id.gov/",
-   "commissioners": "https://shoshonecounty.id.gov/commissioners/",
-   "meetings": "https://shoshonecounty.id.gov/commissioners/",
+   "commissioners": "https://shoshonecounty.id.gov/directory",
    "districts": [
     {
      "name": "Clarkia District Library",
@@ -2188,7 +2187,7 @@
   },
   "Mackay": {
    "county": "Custer",
-   "site": "https://mackayidaho-city.com/"
+   "clerk": "https://business.idaho.gov/faq/city-clerks-offices-in-idaho/"
   },
   "Malad City": {
    "county": "Oneida",
