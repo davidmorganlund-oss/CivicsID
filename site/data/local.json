@@ -1,5 +1,5 @@
 {
- "_note": "Official websites and commissioners, meetings and boards pages for Idaho's 44 counties and some of its larger cities, gathered in November 2026. County website addresses started from the Secretary of State's Idaho Blue Book and were opened and checked where the site allowed it. A county with only 'site' has no deeper page we could confirm; Benewah County has no website we could confirm. 'meetings' is the county's or city's own meetings or agendas page. Added November 2026: more cities; each county's 'schools' (school districts, from the State Department of Education list) and 'districts' (libraries, from the Idaho Commission for Libraries directory, and the Port of Lewiston). Cities with no website of their own have 'clerk' instead of 'site': a link to the Idaho Department of Commerce directory of city clerk offices.",
+ "_note": "Official websites and commissioners, meetings and boards pages for Idaho's 44 counties and some of its larger cities, gathered in November 2026. County website addresses started from the Secretary of State's Idaho Blue Book and were opened and checked where the site allowed it. A county with only 'site' has no deeper page we could confirm; 'meetings' is the county's or city's own meetings or agendas page. Added November 2026: more cities; each county's 'schools' (school districts, from the State Department of Education list) and 'districts' (libraries, from the Idaho Commission for Libraries directory, and the Port of Lewiston). Cities with no website of their own have 'clerk' instead of 'site': a link to the Idaho Department of Commerce directory of city clerk offices.",
  "counties": {
   "Ada": {
    "site": "https://adacounty.id.gov/",
@@ -24,7 +24,7 @@
     "alerts": "Ada Alert",
     "alerts_url": "https://adaalert.genasys.com/portal/",
     "zones": "Find your evacuation zone (Genasys Protect)",
-    "zones_es": "Encuentre su zona de evacuación (Genasys Protect)",
+    "zones_es": "Encuentre su zona de evacuaci\u00f3n (Genasys Protect)",
     "zones_url": "https://protect.genasys.com/search"
    }
   },
@@ -108,7 +108,7 @@
    ]
   },
   "Benewah": {
-   "site": "",
+   "site": "https://benewahcountyid.gov/",
    "districts": [
     {
      "name": "St Maries Public Library",
@@ -116,9 +116,9 @@
      "site": "https://stmarieslibrary.lili.org/"
     },
     {
-     "name": "Benewah County District Library (Tri-Community branch)",
+     "name": "Benewah County District Library (Myrtle Mellen UpRiver Community Library)",
      "kind": "library",
-     "site": "http://tricommunity.lili.org/"
+     "site": "https://tricommunity.lili.org/"
     }
    ],
    "schools": [
@@ -126,7 +126,8 @@
      "name": "Plummer/Worley Joint School District 44",
      "site": "https://www.pwsd.com/"
     }
-   ]
+   ],
+   "commissioners": "https://benewahcountyid.gov/commissioners/"
   },
   "Bingham": {
    "site": "https://www.binghamid.gov/",
@@ -212,7 +213,7 @@
      "site": "https://www.gvsd.net/"
     },
     {
-     "name": "Horseshoe Bend School School District 73",
+     "name": "Horseshoe Bend School District 73",
      "site": "https://www.hsbschools.org/"
     }
    ],
@@ -220,7 +221,10 @@
     "office": "Boise County Emergency Management",
     "url": "https://www.boisecounty.us/services/emergency-management/",
     "alerts": "AlertSense",
-    "alerts_url": "https://www.boisecounty.us/?p=626"
+    "alerts_url": "https://public.alertsense.com/signup/?regionid=1163",
+    "zones": "Find your evacuation zone",
+    "zones_es": "Encuentre su zona de evacuaci\u00f3n",
+    "zones_url": "https://boisecounty.maps.arcgis.com/apps/instant/lookup/index.html?appid=fb26e037e233400f948a7c3364a61993"
    }
   },
   "Bonner": {
@@ -235,7 +239,7 @@
    "emergency": {
     "office": "Bonner County Emergency Management",
     "url": "https://www.bonnercountyid.gov/departments/EmergencyManagement",
-    "alerts": "Nixle",
+    "alerts": "Nixle: text your ZIP code to 888777",
     "alerts_url": "https://www.bonnercountyid.gov/departments/EmergencyManagement"
    }
   },
@@ -278,8 +282,8 @@
    "emergency": {
     "office": "Boundary County Office of Emergency Management",
     "url": "https://boundarycountyid.org/departments/office-emergency-management/",
-    "alerts": "Everbridge",
-    "alerts_url": "https://member.everbridge.net/311440963535101/login"
+    "alerts": "Nixle (Sheriff): text your ZIP code to 888777",
+    "alerts_url": "https://local.nixle.com/boundary-county-sheriffs-office/"
    }
   },
   "Butte": {
@@ -460,7 +464,7 @@
     "office": "Custer County Emergency Services",
     "url": "https://custercountyidaho.org/departments/emergency-services/",
     "alerts": "CodeRED",
-    "alerts_url": "https://custercountyidaho.org/documents/codered/"
+    "alerts_url": "https://accountportal.onsolve.net/custercountyid"
    }
   },
   "Elmore": {
@@ -485,7 +489,7 @@
     {
      "name": "Glenns Ferry Public Library",
      "kind": "library",
-     "site": "https://www.glennsferryidaho.org/city/departments/library/"
+     "site": "https://glennsferrylibrary.lili.org/"
     }
    ],
    "emergency": {
@@ -503,7 +507,7 @@
     {
      "name": "Larsen-Sant/Franklin District Library",
      "kind": "library",
-     "site": "https://larsen-sant.lili.org/"
+     "site": "https://www.larsensantlibrary.org/"
     }
    ],
    "emergency": {
@@ -588,7 +592,7 @@
    ],
    "emergency": {
     "office": "Gooding County Office of Emergency Management",
-    "url": "https://goodingcounty.org/177/Disaster-Services"
+    "url": "https://goodingcounty.org/177/Office-of-Emergency-Management"
    }
   },
   "Idaho": {
@@ -602,8 +606,8 @@
      "site": "https://sd242.org/"
     },
     {
-     "name": "Grangeville School District 246 (formerly Mountain View School District 244)",
-     "site": "https://sd244.org/"
+     "name": "Grangeville School District 246",
+     "site": "https://sd246.org/"
     },
     {
      "name": "Salmon River Joint School District 243",
@@ -619,7 +623,7 @@
     {
      "name": "Salmon River Public Library",
      "kind": "library",
-     "site": "http://www.rigginsidaho.org/library.html"
+     "site": "https://www.rigginsidaho.org/library"
     }
    ],
    "emergency": {
@@ -631,12 +635,12 @@
    "site": "https://www.co.jefferson.id.us/",
    "districts": [
     {
-     "name": "Lewisville Public Library",
+     "name": "Lewisville Legacy Library",
      "kind": "library",
      "site": "https://lewisville.lili.org/"
     },
     {
-     "name": "Rigby Public Library",
+     "name": "Rigby City Library",
      "kind": "library",
      "site": "https://rigby.lili.org/"
     },
@@ -648,10 +652,10 @@
     {
      "name": "Jefferson County District Library (Menan Annis Grant branch)",
      "kind": "library",
-     "site": "http://menanlibrary.weebly.com/"
+     "site": "https://maglibrary.org/"
     },
     {
-     "name": "Ririe Public Library",
+     "name": "Ririe City Library",
      "kind": "library",
      "site": "https://ririelibrary.lili.org/"
     }
@@ -660,6 +664,10 @@
     {
      "name": "Ririe Joint School District 252",
      "site": "https://sites.google.com/ririe252.org/ririeschooldistrict252/home"
+    },
+    {
+     "name": "West Jefferson School District 253",
+     "site": "https://www.wjsd.org/"
     }
    ],
    "emergency": {
@@ -712,7 +720,7 @@
     "alerts": "Alert! Kootenai",
     "alerts_url": "https://member.everbridge.net/892807736727064/login",
     "zones": "Know your zone",
-    "zones_es": "Conozca su zona de evacuación",
+    "zones_es": "Conozca su zona de evacuaci\u00f3n",
     "zones_url": "https://gis.kcgov.us/app/KCEarth_Evac_Zone_Pub/"
    }
   },
@@ -752,7 +760,11 @@
      "kind": "library",
      "site": "https://salmonlibrary.org/"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Lemhi County Emergency Management",
+    "url": "https://www.lemhicountyidaho.org/node/731"
+   }
   },
   "Lewis": {
    "site": "http://www.lewiscountyid.us/",
@@ -829,10 +841,6 @@
     {
      "name": "Sugar-Salem School District 322",
      "site": "https://www.sugarsalem.org/"
-    },
-    {
-     "name": "West Jefferson School District 253",
-     "site": "https://www.wjsd.org/"
     }
    ],
    "emergency": {
@@ -854,9 +862,7 @@
    ],
    "emergency": {
     "office": "Minidoka County Disaster Services",
-    "url": "https://www.minidoka.id.us/273/Disaster-Services",
-    "alerts": "MyFreeAlerts",
-    "alerts_url": "https://minidoka-county-id.myfreealerts.com/"
+    "url": "https://www.minidoka.id.us/273/Disaster-Services"
    }
   },
   "Nez Perce": {
@@ -911,8 +917,8 @@
    "emergency": {
     "office": "Oneida County Emergency Services",
     "url": "https://oneidaid.us/departments/emergency_services/index.php",
-    "alerts": "AlertSense",
-    "alerts_url": "https://oneidaid.us/Documents/Departments/Emergency%20Services/Alert%20Sense%20Reverse%20911.pdf"
+    "alerts": "Oneida County ALERT",
+    "alerts_url": "https://public.alertsense.com/signup/?regionid=1394"
    }
   },
   "Owyhee": {
@@ -925,7 +931,7 @@
      "site": "https://bruneau.lili.org/"
     },
     {
-     "name": "Homedale Public Library",
+     "name": "Gypsy Jackson Memorial Library",
      "kind": "library",
      "site": "https://homedale.lili.org/"
     },
@@ -962,7 +968,7 @@
    ],
    "schools": [
     {
-     "name": "New Plymouth School School District 372",
+     "name": "New Plymouth School District 372",
      "site": "https://www.npschools.us/"
     }
    ],
@@ -984,7 +990,7 @@
     {
      "name": "Rockland School/Community Library",
      "kind": "library",
-     "site": "https://rbulldogs.org/"
+     "site": "https://www.rbulldogs.org/rocklandlibrary"
     }
    ],
    "schools": [
@@ -994,7 +1000,7 @@
     },
     {
      "name": "Arbon Elementary School District 383",
-     "site": "https://arbonvalley.com/school-district/"
+     "site": "https://arbonschool.com/"
     },
     {
      "name": "Rockland School District 382",
@@ -1123,7 +1129,7 @@
     },
     {
      "name": "Kimberly School District 414",
-     "site": "http://www.kimberly.edu/"
+     "site": "https://www.kimberly.edu/"
     },
     {
      "name": "Murtaugh Joint School District 418",
@@ -1169,8 +1175,8 @@
     "alerts": "CodeRED",
     "alerts_url": "https://accountportal.onsolve.net/valleycountyid",
     "zones": "Find your wildfire evacuation zone",
-    "zones_es": "Encuentre su zona de evacuación por incendios forestales",
-    "zones_url": "https://valleycounty.maps.arcgis.com/apps/instant/lookup/index.html?appid=57698168b4814db79ec92a6631154e53"
+    "zones_es": "Encuentre su zona de evacuaci\u00f3n por incendios forestales",
+    "zones_url": "https://www.valleycountyid.gov/wildfireevacuation"
    }
   },
   "Washington": {
@@ -1179,12 +1185,12 @@
    "meetings": "https://www.co.washington.id.us/calendar.aspx?CID=14",
    "districts": [
     {
-     "name": "Cambridge District Library",
+     "name": "Cambridge Community Library",
      "kind": "library",
      "site": "https://cambridge.lili.org/"
     },
     {
-     "name": "Midvale District Library",
+     "name": "Midvale Community Library",
      "kind": "library",
      "site": "https://midvale.lili.org/"
     },
@@ -1857,6 +1863,11 @@
   "Mackay": {
    "county": "Custer",
    "site": "https://mackayidaho-city.com/"
+  },
+  "Malad City": {
+   "county": "Oneida",
+   "site": "https://www.maladidaho.org/",
+   "meetings": "https://www.maladidaho.org/minutes-agendas-2/"
   },
   "Malta": {
    "county": "Cassia",

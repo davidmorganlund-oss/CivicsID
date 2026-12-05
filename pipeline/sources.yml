@@ -970,7 +970,7 @@ sources:
         location: Malad City Hall (in person or by Zoom)
         category: council
         url: https://maladidaho.org/city-council-calendar/
-        agenda_page: https://maladidaho.org/minutes-agendas/
+        agenda_page: https://www.maladidaho.org/minutes-agendas-2/
 
   # Gem County posts each week's Monday/Tuesday agenda as a PDF on this list.
   - id: gem-county
@@ -3327,7 +3327,7 @@ sources:
     county: Franklin
     area: Preston
     default_category: school
-    homepage: https://www.prestonschools.org/boe/boe-meetings
+    homepage: https://psd201.org/meeting-minutes-agendas-691ac9e8
 
   - id: marsing-schools
     name: Marsing Joint School District 363
