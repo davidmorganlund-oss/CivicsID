@@ -1,0 +1,146 @@
+{
+ "iqm2.xml": {
+  "url": "https://boisecityid.iqm2.com/Services/RSS.aspx?Feed=Calendar",
+  "status": 200,
+  "final": "https://boisecityid.iqm2.com/Services/RSS.aspx?Feed=Calendar",
+  "type": "text/html; charset=utf-8",
+  "bytes": 25557
+ },
+ "iqm2cal.html": {
+  "url": "https://boisecityid.iqm2.com/Citizens/Calendar.aspx",
+  "status": 200,
+  "final": "https://boisecityid.iqm2.com/Citizens/Calendar.aspx",
+  "type": "text/html; charset=utf-8",
+  "bytes": 568220
+ },
+ "simbli-nampa.html": {
+  "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031905",
+  "status": 200,
+  "final": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031905",
+  "type": "text/html; charset=utf-8",
+  "bytes": 223195
+ },
+ "simbli-westada.html": {
+  "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031062",
+  "status": 200,
+  "final": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031062",
+  "type": "text/html; charset=utf-8",
+  "bytes": 151593
+ },
+ "simbli-caldwell.html": {
+  "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031513",
+  "status": 200,
+  "final": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031513",
+  "type": "text/html; charset=utf-8",
+  "bytes": 179684
+ },
+ "bb-1349.html": {
+  "url": "https://meetings.boardbook.org/Public/Organization/1349",
+  "status": 200,
+  "final": "https://meetings.boardbook.org/Public/Organization/1349",
+  "type": "text/html; charset=utf-8",
+  "bytes": 825656
+ },
+ "bb-2136.html": {
+  "url": "https://meetings.boardbook.org/Public/Organization/2136",
+  "status": 200,
+  "final": "https://meetings.boardbook.org/Public/Organization/2136",
+  "type": "text/html; charset=utf-8",
+  "bytes": 1195752
+ },
+ "bb-2366.html": {
+  "url": "https://meetings.boardbook.org/Public/Organization/2366",
+  "status": 200,
+  "final": "https://meetings.boardbook.org/Public/Organization/2366",
+  "type": "text/html; charset=utf-8",
+  "bytes": 166002
+ },
+ "ebonner-feed.xml": {
+  "url": "https://ebonnerlibrary.org/events/feed/",
+  "status": 200,
+  "final": "https://ebonnerlibrary.org/events/feed/",
+  "type": "application/rss+xml; charset=UTF-8",
+  "bytes": 17550
+ },
+ "ebonner-board.html": {
+  "url": "https://ebonnerlibrary.org/board-of-trustees/",
+  "status": 200,
+  "final": "https://ebonnerlibrary.org/board-of-trustees/",
+  "type": "text/html; charset=UTF-8",
+  "bytes": 161414
+ },
+ "cassia.html": {
+  "url": "https://www.cassia.gov/meetings",
+  "status": 200,
+  "final": "https://www.cassia.gov/meetings",
+  "type": "text/html; charset=utf-8",
+  "bytes": 167794
+ },
+ "clearwater-meet.html": {
+  "url": "https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php",
+  "status": 200,
+  "final": "https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php",
+  "type": "text/html; charset=UTF-8",
+  "bytes": 37695
+ },
+ "clearwater-comm.html": {
+  "url": "https://www.clearwatercounty.org/departments/commissioners/index.php",
+  "status": 200,
+  "final": "https://www.clearwatercounty.org/departments/commissioners/index.php",
+  "type": "text/html; charset=UTF-8",
+  "bytes": 38165
+ },
+ "benewah.ics": {
+  "url": "https://benewahcountyid.gov/?feed=my-calendar-ics",
+  "status": 200,
+  "final": "https://benewahcountyid.gov/?feed=my-calendar-ics",
+  "type": "text/calendar; charset=UTF-8",
+  "bytes": 1937
+ },
+ "benewah-home.html": {
+  "url": "https://benewahcountyid.gov/",
+  "status": 200,
+  "final": "https://benewahcountyid.gov/",
+  "type": "text/html; charset=UTF-8",
+  "bytes": 165512
+ },
+ "gem.html": {
+  "url": "https://www.gemcounty.org/government/county_commissioners/previous_agendas.php",
+  "status": 200,
+  "final": "https://www.gemcounty.org/government/county_commissioners/previous_agendas.php",
+  "type": "text/html; charset=UTF-8",
+  "bytes": 332373
+ },
+ "gem2.html": {
+  "url": "https://www.gemcounty.org/government/county_commissioners/agendas_and_minutes.php",
+  "status": 200,
+  "final": "https://www.gemcounty.org/government/county_commissioners/agendas_and_minutes.php",
+  "type": "text/html; charset=UTF-8",
+  "bytes": 59939
+ },
+ "burley-ac.html": {
+  "url": "https://www.burleyidaho.org/AgendaCenter",
+  "status": 200,
+  "final": "https://www.burleyidaho.org/AgendaCenter",
+  "type": "text/html; charset=utf-8",
+  "bytes": 250772
+ },
+ "bonnersferry-ac.html": {
+  "url": "https://www.bonnersferry.id.gov/AgendaCenter",
+  "status": 200,
+  "final": "https://www.bonnersferry.id.gov/AgendaCenter",
+  "type": "text/html; charset=utf-8",
+  "bytes": 159421
+ },
+ "marsing.html": {
+  "url": "https://www.marsingschools.org/page/board-meetings",
+  "status": 200,
+  "final": "https://www.marsingschools.org/page/board-meetings",
+  "type": "text/html;charset=utf-8",
+  "bytes": 1326965
+ },
+ "preston.html": {
+  "url": "https://psd201.org/meeting-minutes-agendas-691ac9e8",
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.psd201.org/meeting-minutes-agendas-691ac9e8/?dst=static"
+ }
+}
