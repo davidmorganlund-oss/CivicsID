@@ -1024,12 +1024,21 @@ def test_pdf_agenda_skips_notices_and_minutes():
     assert build.pick_highlights(build.pdf_agenda_items(text)) == ["Planning Job Descriptions Update: Planner I, Permit Technician"]
 
 
-def test_diligent_portals_are_read_despite_robots(monkeypatch):
-    monkeypatch.setattr(build, "robots_rules", lambda url: (_ for _ in ()).throw(AssertionError("robots checked")))
+def test_diligent_portals_honor_robots(monkeypatch):
+    # Since 2026-12-05 there is no robots exception: these portals disallow
+    # every automated reader, so they must be turned away like any other site.
+    from urllib.robotparser import RobotFileParser
+    rp = RobotFileParser()
+    rp.parse(["user-agent: *", "disallow: /"])
+    monkeypatch.setattr(build, "robots_rules", lambda url: rp)
     for url in ["https://blaineschools.community.highbond.com/Services/MeetingsService.svc/meetings",
                 "https://skps.diligent.community/Portal/", "https://x.community.diligentoneplatform.com/a",
                 "https://cityofx.civicweb.net/Portal/"]:
-        build.check_robots(url)
+        try:
+            build.check_robots(url)
+        except build.RobotsBlocked:
+            continue
+        raise AssertionError(url + " was not checked against robots.txt")
 
 
 def test_civicweb_site_for_diligent_community():
