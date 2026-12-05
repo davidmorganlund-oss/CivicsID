@@ -1064,3 +1064,14 @@ def test_iqm2_calendar_page():
     assert evening["agenda_url"] == "https://boisecityid.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=6061&Inline=True"
     assert evening["location"] == "City Hall - Council Chambers, 150 Capitol Blvd, Boise, ID 83702"
     assert not evening["cancelled"] and work["cancelled"] and work["start"] == "2026-12-08T15:30:00-07:00"
+
+
+def test_link_check_flags_generic_redirects_and_covers_schools():
+    import checks
+    assert checks.generic_redirect("https://co.org/emergency/alerts", "https://co.org/") == "https://co.org/"
+    assert checks.generic_redirect("https://vendor.com/signup/123", "https://other.com/signup/") == "https://other.com/signup/"
+    assert checks.generic_redirect("http://co.org/page", "https://www.co.org/page") == ""
+    assert checks.generic_redirect("https://co.org/", "https://co.org/home") == ""
+    urls = checks.site_links()
+    assert "https://www.marsingschools.org/" in urls or any("lili.org" in u for u in urls)
+    assert "https://legislature.idaho.gov/sessioninfo/agenda/" in urls

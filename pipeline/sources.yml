@@ -538,8 +538,12 @@ sources:
         category: council
         url: https://www.franklincountyidaho.org/government/agendas_minutes.php
 
+  # The county's site calendar holds county events and trainings, not meetings
+  # (checked Dec. 5, 2026); commissioners' meetings come from
+  # clearwater-county-schedule below. Kept in case meetings are added there.
   - id: clearwater-county
     name: Clearwater County
+    quiet_ok: true
     type: revize
     site: https://www.clearwatercounty.org
     webspace: clearwaternew

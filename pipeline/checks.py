@@ -53,7 +53,19 @@ def site_links():
                     urls.add(entry[key])
             if isinstance(entry.get("mayor"), dict):
                 urls.add(entry["mayor"]["source"])
-    return sorted(u.replace("&amp;", "&") for u in urls)
+            # School districts and libraries, and the emergency office, alert
+            # sign-up and evacuation-zone links (Dec. 2026 audit: these weren't checked).
+            for item in entry.get("schools", []) + entry.get("districts", []):
+                if str(item.get("site", "")).startswith("http"):
+                    urls.add(item["site"])
+            for key in ("url", "alerts_url", "zones_url"):
+                value = (entry.get("emergency") or {}).get(key, "")
+                if isinstance(value, str) and value.startswith("http"):
+                    urls.add(value)
+    # Links written into the page scripts (the Legislature page, the reps lookup).
+    for script in SITE.glob("*.js"):
+        urls.update(re.findall(r"""['"](https?://[^'"#\s]+?/[^'"#\s]*)['"]""", script.read_text()))
+    return sorted(u.replace("&amp;", "&") for u in urls if "${" not in u and "' +" not in u)
 
 
 def check(url):
@@ -66,9 +78,23 @@ def check(url):
     try:
         r = requests.get(url, headers={"User-Agent": UA}, timeout=20, allow_redirects=True, stream=True)
         r.close()
-        return url, r.status_code, ""
+        return url, r.status_code, generic_redirect(url, r.url)
     except Exception as exc:
         return url, 0, type(exc).__name__
+
+
+def generic_redirect(url, final):
+    """A link to a specific page that now lands on some site's home page, or
+    on a different site's page, has usually moved. Returns the new address."""
+    from urllib.parse import urlsplit
+    a, b = urlsplit(url), urlsplit(final)
+    host = lambda u: (u.hostname or "").lower().removeprefix("www.")
+    deep = a.path.strip("/") != ""
+    if deep and b.path.strip("/") == "" and not b.query:
+        return final
+    if host(a) != host(b) and deep:
+        return final
+    return ""
 
 
 def links(urls):
@@ -78,7 +104,9 @@ def links(urls):
     with ThreadPoolExecutor(max_workers=12) as pool:
         results = list(pool.map(check, urls))
     broken = [(u, c, e) for u, c, e in results if c in (404, 410) or e in ("ConnectionError",) and c == 0]
-    return [f"- Broken ({c or e}): {u}" for u, c, e in broken]
+    moved = [(u, e) for u, c, e in results if c and c < 400 and e.startswith("http")]
+    return ([f"- Broken ({c or e}): {u}" for u, c, e in broken]
+            + [f"- Redirects to a home page or another site (check it): {u} -> {e}" for u, e in moved])
 
 
 def previous_status():

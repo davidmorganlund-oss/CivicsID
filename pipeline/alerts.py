@@ -109,6 +109,19 @@ def quiet_text(text):
     return re.sub(r"@(?=[A-Za-z0-9])", "@\u2060", text)
 
 
+LINK_LINE = re.compile(r"^- (Broken \(|Redirects to a home page)")
+
+
+def previous_link_lines(title):
+    try:
+        found = json.loads(gh("issue", "list", "--state", "open", "--search", f'"{title}" in:title',
+                              "--json", "number,title,body"))
+    except Exception:
+        return []
+    body = next((i.get("body", "") for i in found if i["title"] == title), "")
+    return [line for line in body.splitlines() if LINK_LINE.match(line)]
+
+
 def sync_issue(title, lines, closing):
     lines = [quiet_text(line) for line in lines]
     found = json.loads(gh("issue", "list", "--state", "open", "--search", f'"{title}" in:title',
@@ -139,6 +152,11 @@ def main():
                               + items) if items else [], "Every hand-entered schedule has dates for the next three weeks.")
     import checks
     found = checks.report()
+    if date.today().weekday() != 0:
+        # Links are only checked on Mondays. Keep last Monday's link findings
+        # until the next check, so the issue doesn't close itself on a quiet
+        # Tuesday while the links are still broken (issue #28, Dec. 2026).
+        found += previous_link_lines("Data or link problems to look at")
     sync_issue("Data or link problems to look at", (["The nightly checks found these. Listings that look wrong may be a parsing or time zone "
                                                    "problem; broken links are pages that moved (checked Mondays).", ""] + found) if found else [],
                "Tonight's data and link checks came back clean.")
