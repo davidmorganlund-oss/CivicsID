@@ -50,7 +50,7 @@ has a `timezone` (Mountain unless it says otherwise), each event carries a
 | Latah County Library District | Latah | Events feed | `mec_library` | Civic programs only |
 | City of Lewiston | Nez Perce | CivicClerk | `civicclerk` | Pacific time |
 | City of Moscow | Latah | CivicClerk | `civicclerk` | Pacific time |
-| City of Boise | Ada | eScribe | `escribe` | Council, commissions and the Library Board of Trustees; council stays on IQM2 (`iqm2_rss`) until Jan. 12, 2027 |
+| City of Boise | Ada | eScribe | `escribe` | Council, commissions and the Library Board of Trustees; council stays on IQM2 (its calendar page, `iqm2_calendar`) until Jan. 12, 2027 |
 | Ada County | Ada | Daily agenda PDFs in the county file browser | `ada_agendas` | Lists the meetings the agenda marks public and streamed; public-hearing highlights |
 | City of Nampa | Canyon | Published council schedule | `schedule` | Calendar turns away automated readers; 1st and 3rd Mondays, 5 p.m. |
 | Chubbuck | Bannock | WordPress events feed | `tribe` | |
@@ -71,7 +71,7 @@ has a `timezone` (Mountain unless it says otherwise), each event carries a
 | Middleton, Payette, Fruitland, Rupert, Weiser, Preston, Rigby, Shelley, American Falls, Buhl, St. Anthony, Gooding, Heyburn, Grangeville, Orofino, Salmon, Soda Springs | various | Published regular schedules | `schedule` | Read from each city's own pages (Nov 2026); agendas stay on the city's site. American Falls doesn't publish its council start time. Grangeville and Orofino are on Pacific time |
 | Boise School District | Ada | Board meeting notice page | `notice_page` | Shows the next posted meeting |
 | West Ada, Nampa, Idaho Falls D91, Pocatello/Chubbuck D25, Middleton, Emmett, Lewiston, Fremont County, Kuna, Fruitland, Weiser, Payette, St. Maries, Wilder, Butte County, Notus, Caldwell school districts | various | Simbli | `simbli` | Nampa also shows its published 2026 calendar until each meeting posts |
-| Bonneville D93, Minidoka County, Lakeland 272, Homedale, West Bonner, McCall-Donnelly, Preston, Marsing, Lake Pend Oreille and the Canyon-Owyhee School Service Agency school districts | various | BoardBook | `boardbook` | |
+| Bonneville D93, Minidoka County, Lakeland 272, Homedale, West Bonner, McCall-Donnelly, Preston, Lake Pend Oreille and the Canyon-Owyhee School Service Agency school districts | various | BoardBook | `boardbook` | |
 | Twin Falls, Madison, Blackfoot, Lake Pend Oreille, Shelley, Caldwell, Vallivue, Moscow, Post Falls, Jefferson 251, Blaine County and Lewiston (until posted) school districts | various | Published board schedules and dates | `schedule` | Read from each district's own pages (Nov 2026); recheck each January |
 | Coeur d'Alene Public Schools | Kootenai | Published schedule | `schedule` | Its meetings portal asks automated readers to stay away |
 | Ada Community, Twin Falls and Marshall (Pocatello) libraries | various | Published board schedules | `schedule` | Boise Public Library's board comes through Boise's eScribe |

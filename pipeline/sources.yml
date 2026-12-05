@@ -3361,14 +3361,10 @@ sources:
     default_category: school
     homepage: https://psd201.org/meeting-minutes-agendas-691ac9e8
 
-  - id: marsing-schools
-    name: Marsing Joint School District 363
-    type: boardbook
-    organization: 2142
-    county: Owyhee
-    area: Marsing
-    default_category: school
-    homepage: https://meetings.boardbook.org/Public/Organization/2142
+  # Marsing Joint School District 363 left BoardBook (organization 2142 now
+  # goes to BoardBook's general list, Dec. 2026). Its board page,
+  # https://www.marsingschools.org/page/board-meetings, loads meetings with
+  # scripts and states no regular schedule, so there is no source for now.
 
   - id: cossa
     name: Canyon-Owyhee School Service Agency

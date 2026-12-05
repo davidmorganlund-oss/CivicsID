@@ -1073,5 +1073,5 @@ def test_link_check_flags_generic_redirects_and_covers_schools():
     assert checks.generic_redirect("http://co.org/page", "https://www.co.org/page") == ""
     assert checks.generic_redirect("https://co.org/", "https://co.org/home") == ""
     urls = checks.site_links()
-    assert "https://www.marsingschools.org/" in urls or any("lili.org" in u for u in urls)
+    assert any("lili.org" in u for u in urls)  # library links are covered
     assert "https://legislature.idaho.gov/sessioninfo/agenda/" in urls
