@@ -1,5 +1,5 @@
 {
- "_note": "Official websites and commissioners, meetings and boards pages for Idaho's 44 counties and some of its larger cities, gathered in November 2026. County website addresses started from the Secretary of State's Idaho Blue Book and were opened and checked where the site allowed it. A county with only 'site' has no deeper page we could confirm; 'meetings' is the county's or city's own meetings or agendas page. Added November 2026: more cities; each county's 'schools' (school districts, from the State Department of Education list) and 'districts' (libraries, from the Idaho Commission for Libraries directory, and the Port of Lewiston). Cities with no website of their own have 'clerk' instead of 'site': a link to the Idaho Department of Commerce directory of city clerk offices.",
+ "_note": "Official websites and commissioners, meetings and boards pages for Idaho's 44 counties and some of its larger cities, gathered in November 2026. County website addresses started from the Secretary of State's Idaho Blue Book and were opened and checked where the site allowed it. A county with only 'site' has no deeper page we could confirm; 'meetings' is the county's or city's own meetings or agendas page. Added November 2026: more cities; each county's 'schools' (school districts, from the State Department of Education list) and 'districts' (libraries, from the Idaho Commission for Libraries directory, and the Port of Lewiston). Cities with no website of their own have 'clerk' instead of 'site': a link to the Idaho Department of Commerce directory of city clerk offices. Added December 2026: highway districts that have their own website (13 of Idaho's 63; the rest have none), from a link and coverage audit.",
  "counties": {
   "Ada": {
    "site": "https://adacounty.id.gov/",
@@ -16,6 +16,11 @@
      "name": "Garden City Public Library",
      "kind": "library",
      "site": "https://notaquietlibrary.org/"
+    },
+    {
+     "name": "Ada County Highway District",
+     "kind": "highway",
+     "site": "https://www.achdidaho.org/"
     }
    ],
    "emergency": {
@@ -25,7 +30,7 @@
     "alerts_url": "https://adaalert.genasys.com/portal/",
     "zones": "Find your evacuation zone (Genasys Protect)",
     "zones_es": "Encuentre su zona de evacuaci\u00f3n (Genasys Protect)",
-    "zones_url": "https://protect.genasys.com/search"
+    "zones_url": "https://www.genasysprotect.com/search"
    }
   },
   "Adams": {
@@ -105,7 +110,11 @@
      "name": "Bear Lake County School District 33",
      "site": "https://www.blsd.net/en-US"
     }
-   ]
+   ],
+   "emergency": {
+    "office": "Bear Lake County Emergency Management",
+    "url": "https://www.bearlakecounty.info/departments.html"
+   }
   },
   "Benewah": {
    "site": "https://benewahcountyid.gov/",
@@ -184,7 +193,7 @@
    ],
    "emergency": {
     "office": "Blaine County Emergency Management",
-    "url": "https://www.co.blaine.id.us/151/Emergency-Management",
+    "url": "https://www.blainecountyid.gov/151/Emergency-Management",
     "alerts": "Smart911",
     "alerts_url": "https://www.smart911.com/smart911/ref/reg.action?pa=blainecountyidaho"
    }
@@ -333,6 +342,26 @@
      "name": "Patricia Romanko Public Library",
      "kind": "library",
      "site": "http://parma.lili.org/"
+    },
+    {
+     "name": "Nampa Highway District No. 1",
+     "kind": "highway",
+     "site": "https://www.nampahighway1.com/"
+    },
+    {
+     "name": "Notus-Parma Highway District No. 2",
+     "kind": "highway",
+     "site": "https://www.nphd.net/"
+    },
+    {
+     "name": "Golden Gate Highway District No. 3",
+     "kind": "highway",
+     "site": "https://www.gghd3.org/"
+    },
+    {
+     "name": "Canyon Highway District No. 4",
+     "kind": "highway",
+     "site": "https://www.canyonhd4.org/"
     }
    ],
    "schools": [
@@ -602,6 +631,10 @@
    "boards": "https://idahocounty.org/planb/commissioners/idaho-county-commissioners-advisory-boards/",
    "schools": [
     {
+     "name": "Clearwater Valley School District 245",
+     "site": "https://www.sd245.org/"
+    },
+    {
      "name": "Cottonwood Joint School District 242",
      "site": "https://www.idahoreportcard.org/about-us/district?districtId=242",
      "note": "State report card page with the district's address and phone. The district's own website (sd242.org) was showing spam in December 2026, so we don't link to it.",
@@ -634,7 +667,9 @@
    }
   },
   "Jefferson": {
-   "site": "https://www.co.jefferson.id.us/",
+   "site": "https://jcgov.us/",
+   "commissioners": "https://jcgov.us/261/Commissioners",
+   "meetings": "https://jcgov.us/AgendaCenter/County-Commissioners-2",
    "districts": [
     {
      "name": "Lewisville Legacy Library",
@@ -724,7 +759,29 @@
     "zones": "Know your zone",
     "zones_es": "Conozca su zona de evacuaci\u00f3n",
     "zones_url": "https://gis.kcgov.us/app/KCEarth_Evac_Zone_Pub/"
-   }
+   },
+   "districts": [
+    {
+     "name": "East Side Highway District",
+     "kind": "highway",
+     "site": "https://eastsidehighwaydistrict.com/"
+    },
+    {
+     "name": "Lakes Highway District",
+     "kind": "highway",
+     "site": "https://www.lakeshighwaydistrict.com/"
+    },
+    {
+     "name": "Post Falls Highway District",
+     "kind": "highway",
+     "site": "https://www.postfallshd.com/"
+    },
+    {
+     "name": "Worley Highway District",
+     "kind": "highway",
+     "site": "https://worleyhwy.com/"
+    }
+   ]
   },
   "Latah": {
    "site": "https://latahcountyid.gov/",
@@ -773,7 +830,9 @@
    "schools": [
     {
      "name": "Highland School District 305",
-     "site": "http://www.sd305.k12.id.us/"
+     "site": "https://www.idahoreportcard.org/about-us/district?districtId=305",
+     "note": "State report card page with the district's address and phone. The district's own website wasn't loading in December 2026.",
+     "note_es": "P\u00e1gina del informe escolar del estado con la direcci\u00f3n y el tel\u00e9fono del distrito (en ingl\u00e9s). El sitio web propio del distrito no cargaba en diciembre de 2026."
     },
     {
      "name": "Kamiah Joint School District 304",
@@ -783,11 +842,7 @@
      "name": "Nezperce School District 302",
      "site": "https://sites.google.com/nezpercesd.us/school"
     }
-   ],
-   "emergency": {
-    "office": "Lewis County Emergency Management",
-    "url": "http://www.lewiscountyid.us/Departments/Emergency-Management"
-   }
+   ]
   },
   "Lincoln": {
    "site": "https://www.lincolncountyid.gov/",
@@ -889,11 +944,15 @@
    "schools": [
     {
      "name": "Culdesac Joint School District 342",
-     "site": "https://www.culsch.org/"
+     "site": "https://www.idahoreportcard.org/about-us/district?districtId=342",
+     "note": "State report card page with the district's address and phone. The district's own website wasn't loading in December 2026.",
+     "note_es": "P\u00e1gina del informe escolar del estado con la direcci\u00f3n y el tel\u00e9fono del distrito (en ingl\u00e9s). El sitio web propio del distrito no cargaba en diciembre de 2026."
     },
     {
      "name": "Lapwai School District 341",
-     "site": "http://www.lapwai.org/"
+     "site": "https://www.idahoreportcard.org/about-us/district?districtId=341",
+     "note": "State report card page with the district's address and phone. The district's own website wasn't loading in December 2026.",
+     "note_es": "P\u00e1gina del informe escolar del estado con la direcci\u00f3n y el tel\u00e9fono del distrito (en ingl\u00e9s). El sitio web propio del distrito no cargaba en diciembre de 2026."
     }
    ],
    "emergency": {
@@ -945,6 +1004,10 @@
    ],
    "schools": [
     {
+     "name": "Marsing Joint School District 363",
+     "site": "https://www.marsingschools.org/"
+    },
+    {
      "name": "Pleasant Valley School District 364",
      "site": "https://www.pleasantvalleyschools.org/"
     }
@@ -966,6 +1029,11 @@
      "name": "Armoral Tuttle Public Library",
      "kind": "library",
      "site": "https://newplymouth.lili.org/"
+    },
+    {
+     "name": "Highway District No. 1",
+     "kind": "highway",
+     "site": "https://www.hwd1.org/"
     }
    ],
    "schools": [
@@ -1110,6 +1178,21 @@
      "name": "Kimberly Public Library",
      "kind": "library",
      "site": "https://kimberly.lili.org/"
+    },
+    {
+     "name": "Twin Falls Highway District",
+     "kind": "highway",
+     "site": "https://twinfallshd.org/"
+    },
+    {
+     "name": "Buhl Highway District",
+     "kind": "highway",
+     "site": "https://buhlhd.com/"
+    },
+    {
+     "name": "Filer Highway District",
+     "kind": "highway",
+     "site": "https://www.filerhighwaydistrict.com/"
     }
    ],
    "schools": [
@@ -1272,7 +1355,7 @@
   },
   "Athol": {
    "county": "Kootenai",
-   "site": "https://atholidaho.com/"
+   "site": "https://www.cityofathol.us/"
   },
   "Atomic City": {
    "county": "Bingham",
@@ -1371,7 +1454,8 @@
   },
   "Cambridge": {
    "county": "Washington",
-   "site": "https://cambridgeidaho.com/"
+   "site": "https://www.cambridge.id.gov/",
+   "meetings": "https://www.cambridge.id.gov/agendacenter"
   },
   "Carey": {
    "county": "Blaine",
@@ -1862,6 +1946,10 @@
    "county": "Jefferson",
    "site": "http://www.cityoflewisville.org/"
   },
+  "Lost River": {
+   "county": "Custer",
+   "clerk": "https://business.idaho.gov/faq/city-clerks-offices-in-idaho/"
+  },
   "Mackay": {
    "county": "Custer",
    "site": "https://mackayidaho-city.com/"
@@ -1873,8 +1961,7 @@
   },
   "Malta": {
    "county": "Cassia",
-   "site": "https://www.maltaidaho.org/",
-   "meetings": "https://www.maltaidaho.org/city-council"
+   "clerk": "https://business.idaho.gov/faq/city-clerks-offices-in-idaho/"
   },
   "Marsing": {
    "county": "Owyhee",
@@ -2340,7 +2427,7 @@
   "Tetonia": {
    "county": "Teton",
    "site": "https://www.tetoniaidaho.com/",
-   "meetings": "https://www.tetoniaidaho.com/meeting-agendas-and-minutes"
+   "meetings": "https://www.tetoniaidaho.com/meeting-agendas-minutes-and-public-hearing-notices"
   },
   "Troy": {
    "county": "Latah",
