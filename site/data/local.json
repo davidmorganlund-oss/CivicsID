@@ -603,7 +603,9 @@
    "schools": [
     {
      "name": "Cottonwood Joint School District 242",
-     "site": "https://sd242.org/"
+     "site": "https://www.idahoreportcard.org/about-us/district?districtId=242",
+     "note": "State report card page with the district's address and phone. The district's own website (sd242.org) was showing spam in December 2026, so we don't link to it.",
+     "note_es": "P\u00e1gina del informe escolar del estado con la direcci\u00f3n y el tel\u00e9fono del distrito (en ingl\u00e9s). El sitio web propio del distrito (sd242.org) mostraba spam en diciembre de 2026, as\u00ed que no lo enlazamos."
     },
     {
      "name": "Grangeville School District 246",

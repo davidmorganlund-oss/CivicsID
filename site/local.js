@@ -158,7 +158,7 @@
         emergency(ul, county && county.emergency);
       }
       if (kind === 'schools') {
-        ((county && county.schools) || []).forEach(function (d) { item(ul, d.site, d.name, T.schoolsNote); });
+        ((county && county.schools) || []).forEach(function (d) { item(ul, d.site, d.name, (T.emEn ? d.note_es : d.note) || T.schoolsNote); });
         item(ul, SDE_DIRECTORY, T.sdeDirectory, T.sdeDirectoryNote);
       }
       if (kind === 'districts') {
