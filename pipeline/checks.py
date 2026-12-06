@@ -38,6 +38,10 @@ def sanity(events, status, previous):
         was = before.get(s["id"], 0)
         if was >= 5 and s.get("count", 0) == 0 and s.get("state") != "failing":
             lines.append(f"- Went quiet: `{s['id']}` ({s.get('name', '')}) had {was} meetings last run and 0 tonight, without an error. The site may have changed its layout.")
+        if s.get("skipped"):
+            examples = "; ".join(s.get("skipped_examples", []))
+            lines.append(f"- Skipped rows: `{s['id']}` ({s.get('name', '')}) saw {s['skipped']} listing(s) it couldn't read tonight, "
+                         f"so a meeting may be missing. The site may have changed its layout. Examples: {examples}")
     return lines
 
 
