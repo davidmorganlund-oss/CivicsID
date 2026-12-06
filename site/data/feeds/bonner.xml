@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-05T23:18:09-07:00</updated>
+  <updated>2026-12-06T12:17:45-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:a45509ebd5ed:new</id>
+    <title>New meeting: BCASD Meeting (2027-02-04 11:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/102311/"/>
+    <summary>Bonner County · 2027-02-04 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:16e149f9e6d2:new</id>
+    <title>New meeting: Executive Session - Records Exempt &amp; Litigation (2027-02-04 10:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/102328/"/>
+    <summary>Bonner County · 2027-02-04 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:cb1f97c21cba:new</id>
     <title>New meeting: Bonner County Business Meeting (2027-02-02 09:00)</title>

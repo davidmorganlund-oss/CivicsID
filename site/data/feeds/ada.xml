@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-05T23:18:09-07:00</updated>
+  <updated>2026-12-06T12:17:45-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:8d018c0fa718:new</id>
+    <title>New meeting: Planning and Zoning Commission Meeting (2027-02-04 18:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/251/overview"/>
+    <summary>City of Meridian · 2027-02-04 18:00 (MT) · 33 E Broadway, City Council Chambers, Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:42e21c1bfc77:new</id>
+    <title>New meeting: Arts and History Commission (2027-02-03 17:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-02-03 17:00 (MT) · City Hall - 3rd Floor Greenbelt Room, 150 N. Capitol Blvd</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:f1523970a15a:new</id>
     <title>New meeting: City Council Regular Evening Meeting (2027-02-02 18:00)</title>

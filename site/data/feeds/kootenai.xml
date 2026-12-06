@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-05T23:18:09-07:00</updated>
+  <updated>2026-12-06T12:17:45-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:01714e905145:new</id>
+    <title>New meeting: Hearing Examiner: Community Development - Public Hearing (2027-02-04 18:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5619"/>
+    <summary>Kootenai County · 2027-02-04 18:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ed3b3aac93c4:new</id>
+    <title>New meeting: BOCC: Human Resources (2027-02-04 10:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5473"/>
+    <summary>Kootenai County · 2027-02-04 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:d506707c3467:new</id>
     <title>New meeting: Aquifer Protection District Advisory Board (2027-02-03 16:00)</title>

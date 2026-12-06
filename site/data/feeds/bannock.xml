@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-05T23:18:09-07:00</updated>
+  <updated>2026-12-06T12:17:45-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:942eb2f991e4:new</id>
+    <title>New meeting: City Council Meeting (2027-02-04 18:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://www.pocatello.gov/Calendar.aspx?EID=10233"/>
+    <summary>City of Pocatello · 2027-02-04 18:00 (MT) · City Hall, 911 N 7th Ave</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:53ed86d653f8:new</id>
+    <title>New meeting: City Council Clarification Meeting (2027-02-04 17:30)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://www.pocatello.gov/Calendar.aspx?EID=8192"/>
+    <summary>City of Pocatello · 2027-02-04 17:30 (MT) · Council Chambers, 911 N 7th Ave</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:51726242596b:new</id>
+    <title>New meeting: Parks &amp; Recreation Advisory Board Meeting (2027-02-04 12:00)</title>
+    <updated>2026-12-06T12:00:00Z</updated>
+    <link href="https://www.pocatello.gov/Calendar.aspx?EID=9145"/>
+    <summary>City of Pocatello · 2027-02-04 12:00 (MT) · Community Recreation Center, 144 Wilson Avenue</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:2b76fdae9a5e:new</id>
     <title>New meeting: Historic Preservation Commission Meeting (2027-02-03 18:00)</title>
