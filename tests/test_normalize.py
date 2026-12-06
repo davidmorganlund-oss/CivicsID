@@ -471,10 +471,59 @@ def test_ics_skips_broken_repeat_rules():
            "END:VCALENDAR\r\n")
     src = {"id": "benewah", "name": "Benewah County", "area": "countywide", "county": "Benewah"}
     tz = ZoneInfo("America/Los_Angeles")
-    evs = build.normalize_ics(src, ics, date(2026, 11, 1), date(2026, 12, 31), tz)
-    # The unusable rule is dropped and each event keeps its own date, once.
+    evs = build.normalize_ics(src, ics, date(2026, 11, 1), date(2027, 1, 31), tz)
+    # My Calendar's COUNT=0 means "no end": the series fills the window, it is
+    # not cut to its next meeting (2nd Mondays: Dec. 14 and Jan. 11).
     assert sorted((e["start"][:10], e["title"]) for e in evs) == [
-        ("2026-11-11", "Veterans Day"), ("2026-11-16", "Commissioners Meeting"), ("2026-12-14", "Commissioners Meeting")]
+        ("2026-11-11", "Veterans Day"), ("2026-11-16", "Commissioners Meeting"),
+        ("2026-12-14", "Commissioners Meeting"), ("2027-01-11", "Commissioners Meeting")]
+    assert evs and all(e["start"].endswith("-08:00") for e in evs if e["title"] == "Commissioners Meeting" and e["start"] > "2026-12")
+
+
+def _ics(*events):
+    body = "".join(f"BEGIN:VEVENT\r\n{e}END:VEVENT\r\n" for e in events)
+    return f"BEGIN:VCALENDAR\r\nVERSION:2.0\r\n{body}END:VCALENDAR\r\n"
+
+
+def test_ics_keeps_rules_dateutil_alone_refuses():
+    # An UNTIL with no time zone on a zoned start: dateutil's rrulestr turns it
+    # down, but it's a common, readable rule and the series must still show.
+    ics = _ics("UID:x\r\nSUMMARY:Board Meeting\r\nDTSTART;TZID=America/Boise:20260105T180000\r\n"
+               "RRULE:FREQ=MONTHLY;BYDAY=1MO;UNTIL=20271231T235959\r\n")
+    src = {"id": "t", "name": "T", "area": "a", "county": "c"}
+    build.SKIPPED.clear()
+    evs = build.normalize_ics(src, ics, date(2026, 12, 1), date(2027, 1, 31), ZoneInfo("America/Boise"))
+    assert [e["start"] for e in evs] == ["2026-12-07T18:00:00-07:00", "2027-01-04T18:00:00-07:00"]
+    assert not build.SKIPPED
+
+
+def test_ics_sets_aside_unreadable_rules_and_counts_them():
+    # A rule that can't be expanded (or would never end, like INTERVAL=0)
+    # costs only its own event, and is counted for the nightly checks.
+    for bad in ["FREQ=MONTHLY;BYDAY=ZZ", "FREQ=MONTHLY;INTERVAL=0", "FREQ=MONTHLY;BYSETPOS=0;BYDAY=MO"]:
+        ics = _ics(f"UID:bad\r\nSUMMARY:Broken\r\nDTSTART:20261201T170000Z\r\nRRULE:{bad}\r\n",
+                   "UID:ok\r\nSUMMARY:Good\r\nDTSTART:20261202T170000Z\r\n")
+        src = {"id": "t", "name": "T", "area": "a", "county": "c"}
+        build.SKIPPED.clear()
+        evs = build.normalize_ics(src, ics, date(2026, 12, 1), date(2027, 1, 31), ZoneInfo("America/Boise"))
+        assert [e["title"] for e in evs] == ["Good"], bad
+        assert len(build.SKIPPED["t"]) == 1 and "Broken" in build.SKIPPED["t"][0], bad
+    build.SKIPPED.clear()
+
+
+def test_ics_feed_that_answers_with_a_web_page():
+    class Resp:
+        def __init__(self, body):
+            self.content, self.url = body, "https://county.example/?feed=my-calendar-ics"
+    page = (b'<html><head><link rel="icon" href="data:;"><meta http-equiv="refresh" '
+            b'content="0;/.well-known/sgcaptcha/?r=%2F"></meta></head></html>')
+    import pytest
+    with pytest.raises(build.NotACalendar, match="bot check"):
+        build.ics_bytes(Resp(page))
+    with pytest.raises(build.NotACalendar, match="a web page"):
+        build.ics_bytes(Resp(b"<!DOCTYPE html><html><body>Events</body></html>"))
+    assert build.ics_bytes(Resp(b"\r\nBEGIN:VCALENDAR\r\nEND:VCALENDAR\r\n")).lstrip().startswith(b"BEGIN")
+    assert build.ics_bytes(Resp(b"\xef\xbb\xbfBEGIN:VCALENDAR\r\nEND:VCALENDAR\r\n"))  # a byte-order mark is fine
 
 
 def test_pdf_agenda_and_next_meeting():
@@ -1073,6 +1122,37 @@ def test_iqm2_calendar_page():
     assert evening["agenda_url"] == "https://boisecityid.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=6061&Inline=True"
     assert evening["location"] == "City Hall - Council Chambers, 150 Capitol Blvd, Boise, ID 83702"
     assert not evening["cancelled"] and work["cancelled"] and work["start"] == "2026-12-08T15:30:00-07:00"
+
+
+def test_iqm2_calendar_counts_rows_it_cannot_read():
+    """A row the reader can't make sense of is counted, not dropped quietly; a
+    row with a date but no time is shown as a day-long listing; a board whose
+    name starts with a wanted board ("City Council Special") is kept."""
+    def row(mid, when, board):
+        tip = f"{when}&#13;&#13;Board:&#09;{board}&#13;Type:&#09;Special Meeting&#13;Status:&#09;Scheduled&#13;"
+        return (f'<div class="Row MeetingRow" ><div class="RowTop"><div class="RowLink">'
+                f'<a href="/Citizens/Detail_Meeting.aspx?ID={mid}" title="{tip}" >x</a></div></div></div>')
+    page = (row(1, "TUESDAY, DECEMBER 15, 2026", "City Council")
+            + row(2, "Tuesday, December 15, 2026  4:00 PM", "City Council Special")
+            + row(3, "Date to be announced", "City Council")
+            + row(4, "TUESDAY, DECEMBER 15, 2026  9:00 AM", "Public Works Commission")
+            + '<div class="Row MeetingRow"><div class="RowTop">no link</div></div>')
+    src = {"id": "boise-council-iqm2", "name": "City of Boise", "area": "Boise",
+           "url": "https://boisecityid.iqm2.com/Citizens/Calendar.aspx", "boards": ["City Council"]}
+    build.SKIPPED.clear()
+    day, special = build.normalize_iqm2_calendar(src, page, date(2026, 12, 1), date(2027, 2, 1), ZoneInfo("America/Boise"))
+    assert day["all_day"] and day["start"].startswith("2026-12-15")
+    assert special["start"] == "2026-12-15T16:00:00-07:00" and special["title"].startswith("City Council Special")
+    assert len(build.SKIPPED["boise-council-iqm2"]) == 2  # the undated row and the row with no link; not the other board
+    build.SKIPPED.clear()
+
+
+def test_checks_report_skipped_rows():
+    import checks
+    status = {"sources": [{"id": "boise-council-iqm2", "name": "City of Boise", "count": 8, "state": "ok",
+                           "skipped": 2, "skipped_examples": ["meeting 3: no date"]}]}
+    lines = checks.sanity([], status, {"sources": []})
+    assert any(line.startswith("- Skipped rows: `boise-council-iqm2`") and "meeting 3" in line for line in lines)
 
 
 def test_link_check_flags_generic_redirects_and_covers_schools():

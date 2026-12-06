@@ -726,6 +726,11 @@ sources:
     area: countywide
     homepage: https://www.payettecounty.org/elected-officials/commissioners/agenda
 
+  # Since the Dec. 5, 2026 build the county's web host answers this feed with a
+  # bot check, so the source shows as failing ("answered with a bot check").
+  # If it stays that way, list the commissioners from their published meeting
+  # schedule instead (type: schedule), once someone has read it on the county's
+  # site; the schedule isn't recorded here yet.
   - id: benewah-county
     name: Benewah County
     type: ics

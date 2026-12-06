@@ -107,6 +107,17 @@ class RobotsBlocked(Exception):
     pass
 
 
+# Rows a reader saw but couldn't read, per source, for tonight's status.json
+# and the nightly checks (a reader that skips quietly can lose a meeting
+# without anyone noticing).
+SKIPPED: dict = {}
+
+
+def note_skipped(src, reason):
+    SKIPPED.setdefault(src["id"], []).append(reason)
+    print(f"[warn] {src['id']}: skipped {reason}", file=sys.stderr)
+
+
 class RobotsUnavailable(Exception):
     """robots.txt couldn't be read (timeout, server error): treated like any
     other outage, so last night's listings stay up, but nothing is fetched."""
@@ -494,28 +505,33 @@ def fetch_civicclerk(src, start_day, end_day, tz):
 def normalize_ics(src, ics_text, start_day, end_day, tz):
     import html as htmllib
     import icalendar
-    import recurring_ical_events
 
     cal = icalendar.Calendar.from_ical(ics_text)
-    # Some WordPress calendars publish repeat rules that can't be expanded
-    # (e.g. My Calendar's "COUNT=0"). Drop just the rule and keep the event's
-    # own date: My Calendar sets DTSTART to the next occurrence, so a nightly
-    # read still shows the next meeting (Benewah County's commissioners).
-    from dateutil.rrule import rrulestr
+    # The WordPress My Calendar plugin writes "COUNT=0" for a series with no
+    # end (Benewah County's commissioners). Read literally that is zero
+    # meetings, so drop just the COUNT and keep the rest of the rule: the
+    # series then fills the whole window, not only its next meeting.
+    # A rule with INTERVAL=0 never moves forward, which hangs the expander, and
+    # one that can't even be parsed can't be expanded; set those events aside
+    # (counted in status.json) and keep the rest of the feed.
     for comp in list(cal.walk("VEVENT")):
-        rule = comp.get("RRULE")
-        if rule is None:
+        if comp.get("RRULE") is None:
             continue
         try:
-            if "COUNT=0" in rule.to_ical().decode().replace("\\", ""):
-                raise ValueError("empty repeat rule")
-            rrulestr(rule.to_ical().decode(), dtstart=comp["DTSTART"].dt if isinstance(comp["DTSTART"].dt, datetime) else None)
-        except Exception:
-            del comp["RRULE"]
+            rules = comp["RRULE"]
+            for rule in rules if isinstance(rules, list) else [rules]:
+                if [str(c) for c in rule.get("COUNT", [])] == ["0"]:
+                    del rule["COUNT"]
+                if any(int(str(i)) <= 0 for i in rule.get("INTERVAL", [])):
+                    raise ValueError("INTERVAL must be 1 or more")
+        except Exception as exc:
+            cal.subcomponents.remove(comp)
+            note_skipped(src, f"event {str(comp.get('SUMMARY', '')).strip() or str(comp.get('UID', ''))!r}: "
+                              f"repeat rule can't be read ({exc})"[:200])
     window_start = datetime.combine(start_day, time(0, 0), tz)
     window_end = datetime.combine(end_day, time(23, 59), tz)
     events = []
-    for comp in recurring_ical_events.of(cal).between(window_start, window_end):
+    for comp in ics_occurrences(src, cal, window_start, window_end):
         raw_start = comp["DTSTART"].dt
         raw_end = comp["DTEND"].dt if comp.get("DTEND") else None
         all_day = not isinstance(raw_start, datetime)
@@ -544,8 +560,53 @@ def normalize_ics(src, ics_text, start_day, end_day, tz):
     return events
 
 
+def ics_occurrences(src, cal, window_start, window_end):
+    """Every occurrence in the window. recurring_ical_events reads repeat rules
+    that dateutil alone turns down (an UNTIL with no time zone on a zoned
+    start is common), so let it expand the feed; only if one event's rule
+    still can't be expanded, set that event aside and count it, rather than
+    losing the whole feed or quietly showing a series as a single date."""
+    import icalendar
+    import recurring_ical_events
+    try:
+        return list(recurring_ical_events.of(cal).between(window_start, window_end))
+    except Exception:
+        pass
+    found = []
+    for comp in cal.walk("VEVENT"):
+        one = icalendar.Calendar()
+        for tzc in cal.walk("VTIMEZONE"):
+            one.add_component(tzc)
+        one.add_component(comp)
+        try:
+            found += recurring_ical_events.of(one).between(window_start, window_end)
+        except Exception as exc:
+            note_skipped(src, f"event {str(comp.get('SUMMARY', '')).strip() or comp.get('UID', '')!r}: "
+                              f"repeat rule can't be read ({type(exc).__name__})")
+    return found
+
+
+class NotACalendar(Exception):
+    """A calendar address answered with a web page: usually a bot check."""
+
+
+def ics_bytes(resp):
+    """The body of a calendar feed, or a plain error when the site sent a web
+    page instead (Benewah County's host started answering with a bot check on
+    Dec. 5, 2026, which surfaced as a baffling parse error)."""
+    body = resp.content or b""
+    head = body.lstrip().removeprefix(b"\xef\xbb\xbf").lstrip()[:512].lower()
+    if head.startswith(b"begin:vcalendar"):
+        return body
+    if head.startswith((b"<!doctype", b"<html", b"<head", b"<?xml")) or b"<html" in head:
+        kind = ("a bot check" if re.search(rb"captcha|challenge|sgcaptcha|cf-chl|are you (a )?human", body[:4096], re.I)
+                else "a web page")
+        raise NotACalendar(f"the calendar address answered with {kind}, not a calendar feed ({resp.url})")
+    raise NotACalendar(f"the calendar address did not answer with a calendar feed ({resp.url})")
+
+
 def fetch_ics(src, start_day, end_day, tz):
-    return normalize_ics(src, get(src["url"]).content, start_day, end_day, tz)
+    return normalize_ics(src, ics_bytes(get(src["url"])), start_day, end_day, tz)
 
 
 def local(tag: str) -> str:
@@ -1180,34 +1241,42 @@ IQM2_LINK = re.compile(r'<div class="RowLink"><a href="([^"]*Detail_Meeting\.asp
 
 
 def normalize_iqm2_calendar(src, page, start_day, end_day, tz):
+    """Rows this can't read are counted in the source's status (note_skipped)
+    rather than dropped quietly. A board is kept when its name is one of
+    src["boards"] or starts with one ("City Council Special Meeting"); other
+    boards are left out on purpose and not counted."""
     import html as htmllib
-    boards = {b.lower() for b in src.get("boards", [])}
+    boards = [b.lower() for b in src.get("boards", [])]
     events = []
     for row in IQM2_ROW.findall(page):
         link = IQM2_LINK.search(row)
         if not link:
+            note_skipped(src, "meeting row without a meeting link")
             continue
         info = htmllib.unescape(link.group(3)).replace("\r\n", "\r")
         lines = [ln.strip() for ln in info.split("\r")]
-        when = re.match(r"[A-Z]+DAY, ([A-Z]+ \d{1,2}, \d{4})\s+(\d{1,2}:\d{2}\s*[AP]M)", lines[0] if lines else "")
+        when = re.match(r"[A-Z]+DAY, ([A-Z]+ \d{1,2}, \d{4})(?:\s+(\d{1,2}:\d{2}\s*[AP]M))?", (lines[0] if lines else "").upper())
         if not when:
+            note_skipped(src, f"meeting {link.group(2)}: no date in {(lines[0] if lines else '')[:60]!r}")
             continue
         fields = dict(ln.split("\t", 1) for ln in lines if "\t" in ln and ln.split("\t", 1)[0].endswith(":"))
         board = fields.get("Board:", "").strip()
         kind = fields.get("Type:", "").strip()
         status = fields.get("Status:", "").strip()
-        if boards and board.lower() not in boards:
+        if boards and not any(board.lower() == b or board.lower().startswith(b + " ") for b in boards):
             continue
         day = datetime.strptime(when.group(1).title(), "%B %d, %Y").date()
+        clock = parse_clock(when.group(2).replace(" ", "")) if when.group(2) else None
         if not (start_day <= day <= end_day) or (src.get("until") and day > date.fromisoformat(str(src["until"]))):
             continue
         place = ", ".join(ln for ln in lines[1:] if ln and "\t" not in ln and not ln.endswith(":") and ":" not in ln[:10])
         url = urljoin(src["url"], htmllib.unescape(link.group(1)))
         agenda = re.search(r"<a href='([^']+)'[^>]*>Agenda</a>", row)
         title = board if not kind or kind.lower() == board.lower() else f"{board} {kind}"
+        # A meeting with no posted time is still shown, as a day-long listing.
         events.append(make_event(
-            src, title=title, start=datetime.combine(day, parse_clock(when.group(2).replace(" ", "")), tz),
-            location=place, url=url, uid=f"iqm2-{link.group(2)}", cancelled=status.lower() == "cancelled",
+            src, title=title, start=datetime.combine(day, clock or time(0, 0), tz), all_day=clock is None,
+            location=place, url=url, uid=f"iqm2-{link.group(2)}", cancelled=status.lower() in ("cancelled", "canceled"),
             agenda_url=urljoin(src["url"], htmllib.unescape(agenda.group(1))) if agenda else ""))
     return events
 
@@ -2141,7 +2210,7 @@ def fetch_legislature(src, start_day, end_day, tz):
 
 def fetch_legislature_feed(src, start_day, end_day, tz):
     import io
-    events = normalize_ics(src, get(src["url"]).content, start_day, end_day, tz)
+    events = normalize_ics(src, ics_bytes(get(src["url"])), start_day, end_day, tz)
     links = {}
     months = sorted({(d.year, d.month) for d in (start_day, start_day + timedelta(days=31), end_day)})
     for y, mo in months:
@@ -2410,6 +2479,7 @@ def main() -> int:
                   "checked": now.isoformat(timespec="seconds")}
         src.setdefault("timezone", default_tz)
         tz = ZoneInfo(src["timezone"])
+        SKIPPED.pop(src["id"], None)
         try:
             found = CONNECTORS[src["type"]](src, start_day, end_day, tz)
             found = [e for e in found if start_day <= datetime.fromisoformat(e["start"]).date() <= end_day]
@@ -2431,6 +2501,9 @@ def main() -> int:
                           last_success=previous.get(src["id"], {}).get("last_success", ""),
                           error=f"{type(exc).__name__}: {exc}"[:300])
             print(f"[warn] {src['id']}: {status['error']}", file=sys.stderr)
+        if SKIPPED.get(src["id"]):
+            status["skipped"] = len(SKIPPED[src["id"]])
+            status["skipped_examples"] = SKIPPED[src["id"]][:3]
         all_events.extend(found)
         statuses.append(status)
 
