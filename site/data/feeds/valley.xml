@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-06T12:17:45-07:00</updated>
+  <updated>2026-12-07T17:32:46-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:e61c5dfdd49c:agenda</id>
+    <title>Agenda posted: Library Board of Trustees (2026-12-10 10:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12102026-491?html=true"/>
+    <summary>City of McCall · 2026-12-10 10:00 (MT) · Hershberger Room, 218 Park Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:12d19a44a684:new</id>
+    <title>New meeting: Special City Council Meeting (2026-12-10 09:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=1765"/>
+    <summary>City of McCall · 2026-12-10 09:00 (MT) · Legion Hall, 216 E PARK ST</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:c10da6294cf2:new</id>
+    <title>New meeting: Recreation Advisory Council meeting (2026-12-07 17:30)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/events/17723/"/>
+    <summary>Valley County · 2026-12-07 17:30 (MT) · Valley County Lake Fork Office, 48 E. Lake Fork Road, McCall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:c10da6294cf2:agenda</id>
+    <title>Agenda posted: Recreation Advisory Council meeting (2026-12-07 17:30)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/meetingfiles/17723/agendas/fa32a62f443f4ceebe92b7432bf949ec.docx"/>
+    <summary>Valley County · 2026-12-07 17:30 (MT) · Valley County Lake Fork Office, 48 E. Lake Fork Road, McCall</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:d9503aa803c3:agenda</id>
     <title>Agenda posted: Board of County Commissioners Meeting (2026-12-07 08:00)</title>

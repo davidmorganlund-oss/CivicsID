@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:17:45-07:00",
+ "generated": "2026-12-07T17:32:46-07:00",
  "events": [
   {
    "id": "f1a11d3b0970",
@@ -89,24 +89,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "7bc1866a3bdb",
-   "title": "Board of Lewis County Commissioners (Regular Business Meeting)",
-   "host": "Lewis County",
-   "source": "lewis-county",
-   "area": "countywide",
-   "county": "Lewis",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T00:00:00-08:00",
-   "end": null,
-   "all_day": true,
-   "location": "Lewis County Courthouse, 510 Oak St, Nezperce",
-   "url": "http://www.lewiscountyid.us/Elected-Officials/Commissioners/Meeting-Agendas",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "d9503aa803c3",
@@ -398,6 +380,24 @@
    "agenda_read": 3
   },
   {
+   "id": "dc700d0bcdc7",
+   "title": "Board of County Commissioners: Treasure Valley Partnership Meeting- Meridian CANCELLED",
+   "host": "Ada County",
+   "source": "ada-county",
+   "area": "countywide",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-07T11:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise",
+   "url": "https://adacounty.id.gov/commissioners/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "1b6de75f4a7c",
    "title": "Notice of Council Quorum",
    "host": "City of McCall",
@@ -412,24 +412,6 @@
    "location": "Pueblo Lindo",
    "url": "https://www.mccall.id.us/Calendar.aspx?EID=2395",
    "agenda_url": "https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12072026-490?html=true",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "bcdb7a8cfd3a",
-   "title": "General Services/Public Works",
-   "host": "City of Coeur d'Alene",
-   "source": "coeur-dalene-boards",
-   "area": "Coeur d'Alene",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T12:00:00-08:00",
-   "end": "2026-12-07T14:00:00-08:00",
-   "all_day": false,
-   "location": "Community Room (Room 116)",
-   "url": "https://cdalibrary.libcal.com/event/13648095",
-   "agenda_url": "",
    "note": "",
    "cancelled": false
   },
@@ -667,6 +649,24 @@
    "regular": true
   },
   {
+   "id": "c10da6294cf2",
+   "title": "Recreation Advisory Council meeting",
+   "host": "Valley County",
+   "source": "valley-county",
+   "area": "countywide",
+   "county": "Valley",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-07T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Valley County Lake Fork Office, 48 E. Lake Fork Road, McCall",
+   "url": "https://www.valleycountyid.gov/events/17723/",
+   "agenda_url": "https://www.valleycountyid.gov/meetingfiles/17723/agendas/fa32a62f443f4ceebe92b7432bf949ec.docx",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "207ca2027435",
    "title": "Planning and Zoning Commission Meeting",
    "host": "City of Hayden",
@@ -789,8 +789,8 @@
     "ACTION ITEM: Public Hearing (Quasi-Judicial): Case Number SPP26-000006: The applicant, Tim Mokwa, on behalf of Schmidt Investments LP, is\u2026",
     "Discussion Item: Pedestrian Bridge Replacement"
    ],
-   "highlights_more": 13,
-   "agenda_text": "Caldwell Police and Fire Department Pinning and Promotions \u00b7 ACTION ITEM: Public Hearing (Quasi-Judicial): Case Number SPP26-000006: The applicant, Tim Mokwa, on behalf of Schmidt Investments LP, is\u2026 \u00b7 Discussion Item: Pedestrian Bridge Replacement \u00b7 Action Item: Consider the adoption of Bill 63 Ordinance 3797 establishing and codifying Privately Financed Municipal Wells and ERU Capacity\u2026 \u00b7 ACTION ITEM: Public Hearing (Quasi-Judicial and Legislative): Case Number ANN26-000018: The applicant, KB Home Idaho LLC, is requesting\u2026 \u00b7 ACTION ITEM: Consider Bill No. 33 (Ordinance No. 3767) associated with ANN26-000018, with a request to move for its passage by title only\u2026 \u00b7 ACTION ITEM: Public Hearing (Quasi-Judicial and Legislative): Case Number ANN25-000015, SPP25-000017, SUP25-000019: The applicant, Bonnie\u2026 \u00b7 ACTION ITEM: Consider Bill No. 75 (Ordinance No. 3727) associated with ANN25-000015, with a request to move for its passage by title only\u2026 \u00b7 ACTION ITEM: Public Hearing (Quasi-Judicial "
+   "highlights_more": 14,
+   "agenda_text": "Caldwell Police and Fire Department Pinning and Promotions \u00b7 ACTION ITEM: Public Hearing (Quasi-Judicial): Case Number SPP26-000006: The applicant, Tim Mokwa, on behalf of Schmidt Investments LP, is\u2026 \u00b7 Discussion Item: Pedestrian Bridge Replacement \u00b7 Approve engineering services agreement with Bowen Collins & Associates, Inc. in the amount of $149,300 for the Well 20 Transmission Pipeline \u00b7 Action Item: Consider the adoption of Bill 63 Ordinance 3797 establishing and codifying Privately Financed Municipal Wells and ERU Capacity\u2026 \u00b7 ACTION ITEM: Public Hearing (Quasi-Judicial and Legislative): Case Number ANN26-000018: The applicant, KB Home Idaho LLC, is requesting\u2026 \u00b7 ACTION ITEM: Consider Bill No. 33 (Ordinance No. 3767) associated with ANN26-000018, with a request to move for its passage by title only\u2026 \u00b7 ACTION ITEM: Public Hearing (Quasi-Judicial and Legislative): Case Number ANN25-000015, SPP25-000017, SUP25-000019: The applicant, Bonnie\u2026 \u00b7 ACTION ITEM: Consider Bill No. 75 (Ordinan"
   },
   {
    "id": "28bd609e40a2",
@@ -848,24 +848,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "ab524945dfa5",
-   "title": "LJSD Policy Committee",
-   "host": "Lakeland Joint School District 272",
-   "source": "lakeland-schools",
-   "area": "Rathdrum",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-07T18:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Administrative Offices, 15506 N. Washington St.",
-   "url": "https://meetings.boardbook.org/Public/Agenda/2129?meeting=781250",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "357b02c7e817",
@@ -1569,17 +1551,9 @@
    "all_day": false,
    "location": "451 Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=4940",
-   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12082026-6194",
+   "agenda_url": "",
    "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Bid-Award Bid#23WFM-04 / Bid Award for Tubbs Hill Grant - George Anderl Memorial Park FireSmart Project / Office of Emergency Mgmt",
-    "Independent Contractor Agreement / Hazard Fuels Treatment / 23WFM-04 / George Anderl Memorial Park / Tietz Land Management / Office of\u2026",
-    "Bid-Award Bid#RFQ / Construction Management/General Contractor Services / Juvenile Justice Chiller Replacement / Building and Grounds"
-   ],
-   "highlights_more": 9,
-   "agenda_text": "Bid-Award Bid#23WFM-04 / Bid Award for Tubbs Hill Grant - George Anderl Memorial Park FireSmart Project / Office of Emergency Mgmt \u00b7 Independent Contractor Agreement / Hazard Fuels Treatment / 23WFM-04 / George Anderl Memorial Park / Tietz Land Management / Office of\u2026 \u00b7 Bid-Award Bid#RFQ / Construction Management/General Contractor Services / Juvenile Justice Chiller Replacement / Building and Grounds \u00b7 Development Lease AAL-2026-2000 Hangar Development / 33 Wolves LLC / Airport \u00b7 Financial/Budget: Purchase approval for final payment for ARFF Vehicle / Airport \u00b7 Grant Agreement # F27ICOE / State Match Portion of AIP 065 / Idaho Transportation Department (ITD) $27,132.71 / Cash Match $27,132.71 /\u2026 \u00b7 Grant Agreement # F278COE / State Match Portion of AIP 066 / Idaho Transportation Department (ITD) $56,897.74 / Cash Match $56,897.74 /\u2026 \u00b7 Board Approval Request: Approval for Signage / Forensic Center / Coroner \u00b7 County Department Annual Report \u00b7 Law Enforcement Services Agreement / City of",
-   "agenda_read": 3
+   "cancelled": false
   },
   {
    "id": "c40d8ee6dc71",
@@ -1600,8 +1574,8 @@
    "cancelled": true
   },
   {
-   "id": "c9e2a2711b8e",
-   "title": "Board Work Session",
+   "id": "9764327ad14a",
+   "title": "Board Work Session and Special Meeting for Action",
    "host": "Pocatello/Chubbuck School District 25",
    "source": "pocatello-schools",
    "area": "Pocatello",
@@ -2305,6 +2279,32 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. Check the agenda for the start time.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "05407f76d064",
+   "title": "2026 - December Regular Meeting Agenda",
+   "host": "City of Hazelton",
+   "source": "hazelton",
+   "area": "Hazelton",
+   "county": "Jerome",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-09T00:00:00-07:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://www.cityofhazelton.com/AgendaCenter",
+   "agenda_url": "https://www.cityofhazelton.com/AgendaCenter/ViewFile/Agenda/_12092026-52",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Jerome County Sheriff\u2019s Office (JCSO) Deputy Report",
+    "Camille Barigar with the Jerome 20/20 to talk to the Council about the proposed Medical Clinic in Hazelton",
+    "Approval of the purchase of the building (451 Main St.) and real property lots known as"
+   ],
+   "highlights_more": 9,
+   "agenda_text": "Jerome County Sheriff\u2019s Office (JCSO) Deputy Report \u00b7 Camille Barigar with the Jerome 20/20 to talk to the Council about the proposed Medical Clinic in Hazelton \u00b7 Approval of the purchase of the building (451 Main St.) and real property lots known as \u00b7 Frontier Community Resources \u2013 Request for Grant Funds Drawdown \u2013 ACTION ITEM \u00b7 Authorization for the Mayor to sign the Community Development Block Grant Request for Funds \u2013 ACTION ITEM \u00b7 Approval of the Side-by-Side purchase \u2013 ACTION ITEM \u00b7 Approval of the employee Christmas bonus\u2019 \u2013 ACTION ITEM \u00b7 Approval of the Council & Staff Turkey\u2019s & Hams \u2013 ACTION ITEM \u00b7 Discussion of Text-My-Gov communications for the city with several entities around the area \u00b7 Discussion of the funds from the Mayors Walking Challenge \u00b7 Update on the city\u2019s projects \u00b7 Approve the Financial Reports - ACTION ITEM",
+   "agenda_read": 3
   },
   {
    "id": "7faa746059d4",
@@ -3144,6 +3144,46 @@
    "cancelled": false
   },
   {
+   "id": "58627592ea0f",
+   "title": "Board of Commissioners Regular Meeting",
+   "host": "Bonneville County",
+   "source": "bonneville-county",
+   "area": "countywide",
+   "county": "Bonneville",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-10T09:00:00-07:00",
+   "end": "2026-12-10T10:00:00-07:00",
+   "all_day": false,
+   "location": "Commissioners Hearing Room, Bonneville County Courthouse",
+   "url": "https://www.bonnevillecountyidaho.gov/calendar",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Review/Approval of Claims, as needed",
+    "Credit Card Request"
+   ]
+  },
+  {
+   "id": "12d19a44a684",
+   "title": "Special City Council Meeting",
+   "host": "City of McCall",
+   "source": "mccall",
+   "area": "McCall",
+   "county": "Valley",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-10T09:00:00-07:00",
+   "end": "2026-12-10T11:00:00-07:00",
+   "all_day": false,
+   "location": "Legion Hall, 216 E PARK ST",
+   "url": "https://www.mccall.id.us/Calendar.aspx?EID=1765",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "f344bb1cdc07",
    "title": "City Council Work Session",
    "host": "City of Pocatello",
@@ -3244,7 +3284,7 @@
    "all_day": false,
    "location": "Hershberger Room, 218 Park Street",
    "url": "https://www.mccall.id.us/Calendar.aspx?EID=1538",
-   "agenda_url": "",
+   "agenda_url": "https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12102026-491?html=true",
    "note": "",
    "cancelled": false
   },
@@ -3308,24 +3348,6 @@
    "highlights_more": 0,
    "agenda_read": 3,
    "agenda_src": "https://lewistonid.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4101,plainText=false)"
-  },
-  {
-   "id": "05f71f495c58",
-   "title": "County Conversations with a Commissioner",
-   "host": "Bonneville County",
-   "source": "bonneville-county",
-   "area": "countywide",
-   "county": "Bonneville",
-   "tz": "MT",
-   "category": "council",
-   "start": "2026-12-10T13:30:00-07:00",
-   "end": "2026-12-10T15:30:00-07:00",
-   "all_day": false,
-   "location": "Commissioners Hearing Room, Bonneville County Courthouse",
-   "url": "https://www.bonnevillecountyidaho.gov/calendar",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "54ebb136085a",
@@ -3453,20 +3475,20 @@
    "regular": true
   },
   {
-   "id": "a85fb21adbe1",
-   "title": "One Time Event",
+   "id": "ee966e2155e1",
+   "title": "Parks & Recreation Commission",
    "host": "City of Moscow",
    "source": "moscow",
    "area": "Moscow",
    "county": "Latah",
    "tz": "PT",
-   "category": "other",
+   "category": "council",
    "start": "2026-12-10T17:15:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "",
-   "url": "https://moscowid.portal.civicclerk.com/event/4074/overview",
-   "agenda_url": "https://moscowid.portal.civicclerk.com/event/4074/files",
+   "location": "Mosocw",
+   "url": "https://moscowid.portal.civicclerk.com/event/4077/overview",
+   "agenda_url": "https://moscowid.portal.civicclerk.com/event/4077/files",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -3477,7 +3499,7 @@
    "highlights_more": 4,
    "agenda_text": "Welcome Erik Luvaas to the Parks and Recreation Commission ANNOUNCEMENTS \u00b7 David Schott Transition REGULAR AGENDA \u00b7 Woodbury Subdivision Parkland Dedication (ACTION ITEM) \u2013 David Schott Staff is requesting the Parks and Recreation Commission to recommend\u2026 \u00b7 Consideration of the 2027 Parks and Recreation Commission Officers (ACTION ITEM) \u2013 Cat Harner Each year the Parks and Recreation Commission\u2026 \u00b7 Recreation and Pool Update \u2013 Betsy Rawls \u00b7 Parks, Facilities and Community Forestry Update \u2013 David Schott \u00b7 January 28, 2027, Parks and Recreation Commisision meeting ADJOURN people. If you need assistance in participating in this meeting or event\u2026",
    "agenda_read": 3,
-   "agenda_src": "https://moscowid.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10132,plainText=false)"
+   "agenda_src": "https://moscowid.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10138,plainText=false)"
   },
   {
    "id": "9d11d9673694",
@@ -3493,42 +3515,6 @@
    "all_day": false,
    "location": "City Hall",
    "url": "https://ketchumidaho.gov/Calendar.aspx?EID=653",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "3fd55e5c3764",
-   "title": "Special City Council Meeting",
-   "host": "City of McCall",
-   "source": "mccall",
-   "area": "McCall",
-   "county": "Valley",
-   "tz": "MT",
-   "category": "council",
-   "start": "2026-12-10T17:30:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "Community Room, 218 Park Street",
-   "url": "https://www.mccall.id.us/Calendar.aspx?EID=1765",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "dc98906a595d",
-   "title": "Hearing Examiner",
-   "host": "City of Pocatello",
-   "source": "pocatello",
-   "area": "Pocatello",
-   "county": "Bannock",
-   "tz": "MT",
-   "category": "hearing",
-   "start": "2026-12-10T17:30:00-07:00",
-   "end": "2026-12-10T18:30:00-07:00",
-   "all_day": false,
-   "location": "Council Chambers, 911 N 7th Ave",
-   "url": "https://www.pocatello.gov/Calendar.aspx?EID=8130",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -3888,6 +3874,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "7aebbf3a096b",
+   "title": "Board of Lewis County Commissioners (Regular Business Meeting)",
+   "host": "Lewis County",
+   "source": "lewis-county",
+   "area": "countywide",
+   "county": "Lewis",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-14T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "Lewis County Courthouse, 510 Oak St, Nezperce",
+   "url": "http://www.lewiscountyid.us/Elected-Officials/Commissioners/Meeting-Agendas",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "c8e4ccdefa21",
@@ -4292,9 +4296,10 @@
    "all_day": false,
    "location": "Bonner County Administrative Building, 1500 US-2, Sandpoint",
    "url": "https://www.bonnercountyid.gov/events/97287/",
-   "agenda_url": "",
+   "agenda_url": "https://www.bonnercountyid.gov/meetingfiles/97287/agendas/dd4472651b0a48a3abbd974ac38e9faf.pdf",
    "note": "Topic: Road & Bridge Update - (recuring 2nd Monday each month) Please click the link below to join the webinar: https://bonnercounty.zoom.us/ j/85462797494 Passcode: 110459 Or One tap mobile : +16699006833,,85462797494# US (San Jose) +17193594580,,85462797494# US For Those Electronically Participating: Use of Zoom/YouTube is not intended as a substitute for in person, or written participation in the proceedings of County business. It is possible to have technology issues with the Zoom/YouTube to include, but not limited to, difficulty hearing and being heard. If you have information to communicate to the County, please come in person or send your information in writing. The County cannot assure that the information will be received via Zoom/YouTube. Use of Zoom/YouTube is at the risk of the user. Technology failure will not result in Bonner County re-agendizing and/or accepting post-deadline information on any given item or issue. In person attendance is recommended.",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 3
   },
   {
    "id": "2bc14af520e7",
@@ -4312,6 +4317,24 @@
    "url": "https://www.bonnercountyid.gov/events/97749/",
    "agenda_url": "",
    "note": "Monthly on the 2nd Monday",
+   "cancelled": false
+  },
+  {
+   "id": "ea9ddba5f237",
+   "title": "Planning & Zoning Commission Interviews with Executive Session",
+   "host": "Bonner County",
+   "source": "bonner-county",
+   "area": "countywide",
+   "county": "Bonner",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-14T13:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Bonner County Administrative Building, 1500 US-2, Sandpoint",
+   "url": "https://www.bonnercountyid.gov/events/103306/",
+   "agenda_url": "",
+   "note": "",
    "cancelled": false
   },
   {
@@ -4679,6 +4702,24 @@
    "all_day": false,
    "location": "Lewiston City Library, 411 D Street, Lewiston",
    "url": "https://lewistonid.portal.civicclerk.com/event/897/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "09475a17a9f8",
+   "title": "CAWG Regular Agenda",
+   "host": "City of Moscow",
+   "source": "moscow",
+   "area": "Moscow",
+   "county": "Latah",
+   "tz": "PT",
+   "category": "other",
+   "start": "2026-12-14T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://moscowid.portal.civicclerk.com/event/4076/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -5208,6 +5249,24 @@
    "cancelled": false
   },
   {
+   "id": "9ca935420138",
+   "title": "BOCC: Hardship Hearing",
+   "host": "Kootenai County",
+   "source": "kootenai-county",
+   "area": "countywide",
+   "county": "Kootenai",
+   "tz": "PT",
+   "category": "hearing",
+   "start": "2026-12-15T15:30:00-08:00",
+   "end": "2026-12-15T16:30:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.kcgov.us/Calendar.aspx?EID=5643",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "5dafaaf505b9",
    "title": "Library Board of Trustees",
    "host": "Ada Community Library",
@@ -5483,6 +5542,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "be42f5fed9af",
+   "title": "Sustainable Environment Commission Regular Meeting",
+   "host": "City of Moscow",
+   "source": "moscow",
+   "area": "Moscow",
+   "county": "Latah",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-15T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://moscowid.portal.civicclerk.com/event/4075/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "0880fc707154",
@@ -7993,24 +8070,6 @@
    "cancelled": true
   },
   {
-   "id": "1d8e146ea444",
-   "title": "City Council",
-   "host": "City of Ketchum",
-   "source": "ketchum",
-   "area": "Ketchum",
-   "county": "Blaine",
-   "tz": "MT",
-   "category": "council",
-   "start": "2026-12-24T17:30:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "191 5th Street",
-   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=862",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "9a093b38c57c",
    "title": "Design Review Board",
    "host": "City of Eagle",
@@ -8904,42 +8963,6 @@
    "cancelled": false
   },
   {
-   "id": "c183ccd01c65",
-   "title": "BOCC: Status Update",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-29T10:00:00-08:00",
-   "end": "2026-12-29T11:00:00-08:00",
-   "all_day": false,
-   "location": "451 Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=4891",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "5fef59886a5b",
-   "title": "BOCC: Business Meeting",
-   "host": "Kootenai County",
-   "source": "kootenai-county",
-   "area": "countywide",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-29T14:00:00-08:00",
-   "end": "2026-12-29T15:00:00-08:00",
-   "all_day": false,
-   "location": "451 Government Way",
-   "url": "https://www.kcgov.us/Calendar.aspx?EID=4943",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "f3e5ade2ccd0",
    "title": "City Council Work Session",
    "host": "City of Boise",
@@ -9049,6 +9072,42 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "1df66d4a4c2e",
+   "title": "BOCC: Status Update",
+   "host": "Kootenai County",
+   "source": "kootenai-county",
+   "area": "countywide",
+   "county": "Kootenai",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-30T10:00:00-08:00",
+   "end": "2026-12-30T11:00:00-08:00",
+   "all_day": false,
+   "location": "451 Government Way",
+   "url": "https://www.kcgov.us/Calendar.aspx?EID=4891",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "3da13e3d3288",
+   "title": "BOCC: Business Meeting",
+   "host": "Kootenai County",
+   "source": "kootenai-county",
+   "area": "countywide",
+   "county": "Kootenai",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-30T14:00:00-08:00",
+   "end": "2026-12-30T15:00:00-08:00",
+   "all_day": false,
+   "location": "451 Government Way",
+   "url": "https://www.kcgov.us/Calendar.aspx?EID=4943",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "3ace93167883",
@@ -14487,6 +14546,24 @@
    "regular": true
   },
   {
+   "id": "cdd1a6daa506",
+   "title": "January 20, 2027 Building Board of Appeals Meeting",
+   "host": "Jefferson County",
+   "source": "jefferson-county",
+   "area": "countywide",
+   "county": "Jefferson",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-20T17:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Annex Meeting Room, 210 Courthouse Way, Suite 240",
+   "url": "https://www.jcgov.us/Calendar.aspx?EID=5651",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "417bb5cc95e6",
    "title": "City Council Meeting",
    "host": "City of Middleton",
@@ -14650,7 +14727,7 @@
    "start": "2027-01-20T18:00:00-07:00",
    "end": null,
    "all_day": false,
-   "location": "Planning & Zoning Commission Meeting, 210 Courthouse Way, Suite 240",
+   "location": "Annex Meeting Room, 210 Courthouse Way, Suite 240",
    "url": "https://www.jcgov.us/Calendar.aspx?EID=5639",
    "agenda_url": "https://www.jcgov.us/AgendaCenter/ViewFile/Agenda/_01202027-534?html=true",
    "note": "",
@@ -18205,6 +18282,24 @@
    "cancelled": false
   },
   {
+   "id": "0d8ee5322dda",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-04T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=828",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "53ed86d653f8",
    "title": "City Council Clarification Meeting",
    "host": "City of Pocatello",
@@ -18347,6 +18442,25 @@
    "all_day": false,
    "location": "Rigby City Hall",
    "url": "https://cityofrigby.gov/city-council-agendas/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
+   "id": "249d2665dcfd",
+   "title": "Bingham County Commission",
+   "host": "Bingham County",
+   "source": "bingham-county",
+   "area": "countywide",
+   "county": "Bingham",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-05T08:15:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "501 N. Maple, Blackfoot",
+   "url": "https://www.binghamid.gov/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,

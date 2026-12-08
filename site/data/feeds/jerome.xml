@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-06T12:17:45-07:00</updated>
+  <updated>2026-12-07T17:32:46-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:05407f76d064:new</id>
+    <title>New meeting: 2026 - December Regular Meeting Agenda (2026-12-09)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://www.cityofhazelton.com/AgendaCenter"/>
+    <summary>City of Hazelton · 2026-12-09 (MT) · On the agenda: Jerome County Sheriff’s Office (JCSO) Deputy Report; Camille Barigar with the Jerome 20/20 to talk to the Council about the proposed Medical Clinic in Hazelton; Approval of the purchase of the building (451 Main St.) and real property lots known as</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:05407f76d064:agenda</id>
+    <title>Agenda posted: 2026 - December Regular Meeting Agenda (2026-12-09)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://www.cityofhazelton.com/AgendaCenter/ViewFile/Agenda/_12092026-52"/>
+    <summary>City of Hazelton · 2026-12-09 (MT) · On the agenda: Jerome County Sheriff’s Office (JCSO) Deputy Report; Camille Barigar with the Jerome 20/20 to talk to the Council about the proposed Medical Clinic in Hazelton; Approval of the purchase of the building (451 Main St.) and real property lots known as</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:190fbf1084a9:new</id>
     <title>New meeting: Urban Renewal Agency Meeting (2027-02-04 15:00)</title>

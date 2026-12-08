@@ -4,28 +4,42 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-06T12:17:45-07:00</updated>
+  <updated>2026-12-07T17:32:46-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:be42f5fed9af:new</id>
+    <title>New meeting: Sustainable Environment Commission Regular Meeting (2026-12-15 18:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4075/overview"/>
+    <summary>City of Moscow · 2026-12-15 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:09475a17a9f8:new</id>
+    <title>New meeting: CAWG Regular Agenda (2026-12-14 18:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4076/overview"/>
+    <summary>City of Moscow · 2026-12-14 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ee966e2155e1:new</id>
+    <title>New meeting: Parks &amp; Recreation Commission (2026-12-10 17:15)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4077/overview"/>
+    <summary>City of Moscow · 2026-12-10 17:15 (PT) · Mosocw · On the agenda: Welcome Erik Luvaas to the Parks and Recreation Commission ANNOUNCEMENTS; David Schott Transition REGULAR AGENDA; Woodbury Subdivision Parkland Dedication (ACTION ITEM) – David Schott Staff is requesting the Parks and Recreation Commission to recommend…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ee966e2155e1:agenda</id>
+    <title>Agenda posted: Parks &amp; Recreation Commission (2026-12-10 17:15)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4077/files"/>
+    <summary>City of Moscow · 2026-12-10 17:15 (PT) · Mosocw · On the agenda: Welcome Erik Luvaas to the Parks and Recreation Commission ANNOUNCEMENTS; David Schott Transition REGULAR AGENDA; Woodbury Subdivision Parkland Dedication (ACTION ITEM) – David Schott Staff is requesting the Parks and Recreation Commission to recommend…</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:c676367fbb7c:new</id>
     <title>New meeting: Fair &amp; Affordable Housing Commission Regular Meeting (2027-02-04 17:15)</title>
     <updated>2026-12-06T12:00:00Z</updated>
     <link href="https://moscowid.portal.civicclerk.com/event/3790/overview"/>
     <summary>City of Moscow · 2027-02-04 17:15 (PT) · Council Chambers, 206 E Third Street, Moscow</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a85fb21adbe1:new</id>
-    <title>New meeting: One Time Event (2026-12-10 17:15)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://moscowid.portal.civicclerk.com/event/4074/overview"/>
-    <summary>City of Moscow · 2026-12-10 17:15 (PT) · On the agenda: Welcome Erik Luvaas to the Parks and Recreation Commission ANNOUNCEMENTS; David Schott Transition REGULAR AGENDA; Woodbury Subdivision Parkland Dedication (ACTION ITEM) – David Schott Staff is requesting the Parks and Recreation Commission to recommend…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a85fb21adbe1:agenda</id>
-    <title>Agenda posted: One Time Event (2026-12-10 17:15)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://moscowid.portal.civicclerk.com/event/4074/files"/>
-    <summary>City of Moscow · 2026-12-10 17:15 (PT) · On the agenda: Welcome Erik Luvaas to the Parks and Recreation Commission ANNOUNCEMENTS; David Schott Transition REGULAR AGENDA; Woodbury Subdivision Parkland Dedication (ACTION ITEM) – David Schott Staff is requesting the Parks and Recreation Commission to recommend…</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:b0f92effe51e:new</id>

@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-06T12:17:45-07:00</updated>
+  <updated>2026-12-07T17:32:46-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:dc700d0bcdc7:new</id>
+    <title>New meeting: Board of County Commissioners: Treasure Valley Partnership Meeting- Meridian CANCELLED (2026-12-07 11:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-07 11:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:dc700d0bcdc7:cancelled</id>
+    <title>Cancelled: Board of County Commissioners: Treasure Valley Partnership Meeting- Meridian CANCELLED (2026-12-07 11:00)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-07 11:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:8d018c0fa718:new</id>
     <title>New meeting: Planning and Zoning Commission Meeting (2027-02-04 18:00)</title>

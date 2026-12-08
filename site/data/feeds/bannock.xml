@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-06T12:17:45-07:00</updated>
+  <updated>2026-12-07T17:32:46-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:9764327ad14a:new</id>
+    <title>New meeting: Board Work Session and Special Meeting for Action (2026-12-08 15:30)</title>
+    <updated>2026-12-07T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031884"/>
+    <summary>Pocatello/Chubbuck School District 25 · 2026-12-08 15:30 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:942eb2f991e4:new</id>
     <title>New meeting: City Council Meeting (2027-02-04 18:00)</title>
@@ -68,13 +75,6 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.pocatello.gov/AgendaCenter/ViewFile/Agenda/_12102026-1977?html=true"/>
     <summary>City of Pocatello · 2026-12-10 09:00 (MT) · Council Chambers, 911 N 7th Ave</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:c9e2a2711b8e:new</id>
-    <title>New meeting: Board Work Session (2026-12-08 15:30)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031884"/>
-    <summary>Pocatello/Chubbuck School District 25 · 2026-12-08 15:30 (MT)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:9ff876024afa:new</id>
