@@ -4,20 +4,20 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-07T17:32:46-07:00</updated>
+  <updated>2026-12-08T15:25:33-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:aa6b1925fd9b:new</id>
+    <title>New meeting: Regular Meeting of the Board of Trustees (2026-12-14 18:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031400"/>
+    <summary>Payette Joint School District 371 · 2026-12-14 18:30 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:5b7130dc5077:new</id>
     <title>New meeting: Commissioners Meeting (2026-12-14 09:00)</title>
     <updated>2026-12-06T12:00:00Z</updated>
     <link href="https://www.payettecounty.org/calendar/eventdetail/14057/-/commissioners-meeting"/>
     <summary>Payette County · 2026-12-14 09:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:8d42e3c82022:new</id>
-    <title>New meeting: Commissioners Meeting (2026-12-07 09:00)</title>
-    <updated>2026-11-29T12:00:00Z</updated>
-    <link href="https://www.payettecounty.org/calendar/eventdetail/14056/-/commissioners-meeting"/>
-    <summary>Payette County · 2026-12-07 09:00 (MT)</summary>
   </entry>
 </feed>

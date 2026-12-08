@@ -4,8 +4,43 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-07T17:32:46-07:00</updated>
+  <updated>2026-12-08T15:25:33-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:8be0641478da:new</id>
+    <title>New meeting: Hearing Examiner (2027-01-14 11:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/103334/"/>
+    <summary>Bonner County · 2027-01-14 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:8be0641478da:cancelled</id>
+    <title>Cancelled: Hearing Examiner (2027-01-14 11:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/103334/"/>
+    <summary>Bonner County · 2027-01-14 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:629d152dd175:new</id>
+    <title>New meeting: Planning Commission (2026-12-15 16:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/103336/"/>
+    <summary>Bonner County · 2026-12-15 16:30 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:629d152dd175:agenda</id>
+    <title>Agenda posted: Planning Commission (2026-12-15 16:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/103336/agendas/e5bd1a551a744b72935d2b97c4202aa1.pdf"/>
+    <summary>Bonner County · 2026-12-15 16:30 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:629d152dd175:cancelled</id>
+    <title>Cancelled: Planning Commission (2026-12-15 16:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/103336/"/>
+    <summary>Bonner County · 2026-12-15 16:30 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:ea9ddba5f237:new</id>
     <title>New meeting: Planning &amp; Zoning Commission Interviews with Executive Session (2026-12-14 13:30)</title>

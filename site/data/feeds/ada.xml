@@ -4,21 +4,28 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-07T17:32:46-07:00</updated>
+  <updated>2026-12-08T15:25:33-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
-    <id>tag:civicsid.org,2026:dc700d0bcdc7:new</id>
-    <title>New meeting: Board of County Commissioners: Treasure Valley Partnership Meeting- Meridian CANCELLED (2026-12-07 11:00)</title>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-07 11:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <id>tag:civicsid.org,2026:7900001e3bab:cancelled</id>
+    <title>Cancelled: City Council Strategic Planning Session (2026-12-15 08:30)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5485"/>
+    <summary>City of Boise · 2026-12-15 08:30 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:dc700d0bcdc7:cancelled</id>
-    <title>Cancelled: Board of County Commissioners: Treasure Valley Partnership Meeting- Meridian CANCELLED (2026-12-07 11:00)</title>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-07 11:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <id>tag:civicsid.org,2026:98e0355b6398:agenda</id>
+    <title>Agenda posted: Planning and Zoning Commission (2026-12-14 18:00)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=eee31cf9-e9d2-4529-a295-682f31e65ba5&amp;Agenda=Agenda&amp;lang=English"/>
+    <summary>City of Boise · 2026-12-14 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:cc48a53b5c6e:agenda</id>
+    <title>Agenda posted: Planning and Zoning Commission Work Session (2026-12-14 17:45)</title>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=048d5edb-db4f-48d2-98ed-abd35a487938&amp;Agenda=Agenda&amp;lang=English"/>
+    <summary>City of Boise · 2026-12-14 17:45 (MT) · City Hall - 3rd Floor Tablerock Room, 150 N. Capitol Blvd</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:8d018c0fa718:new</id>
@@ -257,27 +264,6 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/"/>
     <summary>City of Boise · 2027-01-13 12:00 (MT) · Boise Depot Meeting Station, 2603 W. Eastover Terrace</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:039d265e5529:agenda</id>
-    <title>Agenda posted: Planning and Zoning Commission (2026-12-07 18:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=2094a45f-950a-4128-8845-84941cc82216&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-07 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:339fb04c475a:agenda</id>
-    <title>Agenda posted: Planning and Zoning Commission Work Session (2026-12-07 17:45)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=760bbd28-9cec-4eb6-88fc-8c608930f5db&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-07 17:45 (MT) · City Hall - 3rd Floor Tablerock Room, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:9e72dd5b0bd4:agenda</id>
-    <title>Agenda posted: Hearing Examiner (2026-12-07 15:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=675285c7-1782-4f72-a001-338c4cf63c3e&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-07 15:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:f14df3ae40b3:new</id>

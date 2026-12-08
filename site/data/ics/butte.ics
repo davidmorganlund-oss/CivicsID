@@ -3,30 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Butte County
 BEGIN:VEVENT
-UID:6cb0b298ec6b@civicsid
-DTSTAMP:20261208T003246Z
-DTSTART:20261207T223000Z
-DTEND:20261207T233000Z
-SUMMARY:School-wide Christmas Party (Butte County Joint School District 111
- )
-LOCATION:
-URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
- =36032234
-END:VEVENT
-BEGIN:VEVENT
-UID:457ada21018c@civicsid
-DTSTAMP:20261208T003246Z
-DTSTART:20261207T233000Z
-DTEND:20261208T003000Z
-SUMMARY:December 7\, 2026\, Regular Board Meeting of Board of Trustees (But
- te County Joint School District 111)
-LOCATION:
-URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
- =36032234
-END:VEVENT
-BEGIN:VEVENT
 UID:4543555e829e@civicsid
-DTSTAMP:20261208T003246Z
+DTSTAMP:20261208T222533Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Board of County Commissioners (Butte County)
 LOCATION:
@@ -34,7 +12,7 @@ URL:https://buttecountyid.us/butte-county-public-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:7db6d3c7814b@civicsid
-DTSTAMP:20261208T003246Z
+DTSTAMP:20261208T222533Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:School Board Meeting (Butte County Joint School District 111)
 LOCATION:Modular behind Butte High School\, 120 South Water St.\, Arco
@@ -42,7 +20,7 @@ URL:https://www.butteschooldistrict.org/district_office/school_board
 END:VEVENT
 BEGIN:VEVENT
 UID:093f63b4cad4@civicsid
-DTSTAMP:20261208T003246Z
+DTSTAMP:20261208T222533Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:Board of County Commissioners (Butte County)
 LOCATION:
@@ -50,7 +28,7 @@ URL:https://buttecountyid.us/butte-county-public-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:ed9f8335e047@civicsid
-DTSTAMP:20261208T003246Z
+DTSTAMP:20261208T222533Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Board of County Commissioners (Butte County)
 LOCATION:
@@ -58,7 +36,7 @@ URL:https://buttecountyid.us/butte-county-public-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:34011a3aa2f1@civicsid
-DTSTAMP:20261208T003246Z
+DTSTAMP:20261208T222533Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Board of County Commissioners (Butte County)
 LOCATION:

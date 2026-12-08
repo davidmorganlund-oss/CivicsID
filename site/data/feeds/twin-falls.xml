@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-07T17:32:46-07:00</updated>
+  <updated>2026-12-08T15:25:33-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:ad441acf3d59:agenda</id>
@@ -40,34 +40,6 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://twinfallscounty.org/wp-content/uploads/Tuesday-12.8.26.pdf"/>
     <summary>Twin Falls County · 2026-12-08 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; Commissioner minutes; Programs; 3. Consideration of a vacation time extension request for Daryl Jemison</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:5da4f44a4075:agenda</id>
-    <title>Agenda posted: City Council Meeting (2026-12-07 17:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/6301/files"/>
-    <summary>City of Twin Falls · 2026-12-07 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls · On the agenda: Jeremy Vines, Pastor; Request for Council to reappoint Commissioner Gary Sipe to the Historic Preservation Commission; Consider a Request to Confirm the Mayor's appointment of Noah Heck and Andrew Sortor to serve on the Parks and Recreation Commission</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:b44f08d88f1a:cancelled</id>
-    <title>Cancelled: Historic Preservation Commission (2026-12-07 14:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/6120/overview"/>
-    <summary>City of Twin Falls · 2026-12-07 14:00 (MT) · 203 Main Ave East, Twin Falls</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:3697290c5dab:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-07)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
-    <summary>Twin Falls County · 2026-12-07 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; 2. Consideration of a CWMA Cost Share application; denial for a conditional use permit for Wade Dunlap; property roll</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:3697290c5dab:agenda</id>
-    <title>Agenda posted: Board of County Commissioners (2026-12-07)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/wp-content/uploads/Monday-12.7.26.pdf"/>
-    <summary>Twin Falls County · 2026-12-07 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; 2. Consideration of a CWMA Cost Share application; denial for a conditional use permit for Wade Dunlap; property roll</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:56e48bc12af0:new</id>
