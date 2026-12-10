@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-08T15:25:33-07:00</updated>
+  <updated>2026-12-09T18:31:51-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:4f7b373fea72:new</id>
+    <title>New meeting: Public Safety Commission (2026-12-15 13:30)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=780670"/>
+    <summary>City of Hayden · 2026-12-15 13:30 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Update on Fiscal Year 2027 Law Enforcement Contract with Kootenai County Sheriff; Approval of the 2027 Public Safety Commission Meeting Calendar; Election of Chair and Vice-Chair</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4b6c594a7fa7:new</id>
+    <title>New meeting: Historic Preservation Commission Meeting (2026-12-10 11:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=779869"/>
+    <summary>City of Hayden · 2026-12-10 11:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Government Way Properties - Review Photos</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:45ae975830ea:new</id>
+    <title>New meeting: Executive Session of the LJSD Board of Trustees (2026-12-09 18:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2129?meeting=781444"/>
+    <summary>Lakeland Joint School District 272 · 2026-12-09 18:00 (PT) · Administrative Offices, 15506 N. Washington St.</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:3da13e3d3288:new</id>
     <title>New meeting: BOCC: Business Meeting (2026-12-30 14:00)</title>
@@ -54,41 +75,6 @@
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://www.kcgov.us/Calendar.aspx?EID=5616"/>
     <summary>Kootenai County · 2027-02-03 08:30 (PT) · Search &amp; Rescue Building, 10865 N Ramsey Rd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:4bd68a85b0b7:new</id>
-    <title>New meeting: City Council Meeting (2026-12-08 17:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=779538"/>
-    <summary>City of Hayden · 2026-12-08 17:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Resolution Adopting Space Needs Assessment for City Hall; Resolution Adopting 2027 Meeting Calendar</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:9175ce37650d:agenda</id>
-    <title>Agenda posted: BOCC: Business Meeting (2026-12-08 14:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=4940"/>
-    <summary>Kootenai County · 2026-12-08 14:00 (PT) · 451 Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:74b60e59bf72:new</id>
-    <title>New meeting: BOCC: Advisory Board Interviews (2026-12-08 11:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5642"/>
-    <summary>Kootenai County · 2026-12-08 11:00 (PT) · 451 N Government Way · On the agenda: Advisory Board Interviews with the Following Individuals; Advisory Board Interview Reviews; Decisions / Direction (Open Meeting - Action)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:74b60e59bf72:agenda</id>
-    <title>Agenda posted: BOCC: Advisory Board Interviews (2026-12-08 11:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12082026-6198"/>
-    <summary>Kootenai County · 2026-12-08 11:00 (PT) · 451 N Government Way · On the agenda: Advisory Board Interviews with the Following Individuals; Advisory Board Interview Reviews; Decisions / Direction (Open Meeting - Action)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:6033c475a905:agenda</id>
-    <title>Agenda posted: BOCC: Status Update (2026-12-08 10:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12082026-6191"/>
-    <summary>Kootenai County · 2026-12-08 10:00 (PT) · 451 Government Way · On the agenda: Opioid Settlement Update (Discussion) Julina Hildreth; Patrol Car Connectivity (Discussion) Grant Kinsey; Trespass Policy (Discussion) Leslie Duncan</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:0a32094c64ce:new</id>
@@ -236,13 +222,6 @@
     <updated>2026-11-25T12:00:00Z</updated>
     <link href="https://www.postfalls.gov/Calendar.aspx?EID=1555"/>
     <summary>City of Post Falls · 2026-12-16 17:30 (PT) · City Council Chambers, 408 N Spokane Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:1de27b0330bb:agenda</id>
-    <title>Agenda posted: North Idaho Fair Advisory Board Meeting (2026-12-08 17:00)</title>
-    <updated>2026-11-25T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12082026-6176"/>
-    <summary>Kootenai County · 2026-12-08 17:00 (PT) · North Idaho Fairgrounds · On the agenda: Christmas Party; Board Retreat Planning ● New Business; 2027 Fair Board Meeting Dates</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:cdd43811e9b5:agenda</id>

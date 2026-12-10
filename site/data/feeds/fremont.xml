@@ -4,7 +4,13 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-08T15:25:33-07:00</updated>
+  <updated>2026-12-09T18:31:51-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicsid.org,2026:6ad954a8b13d:new</id>
+    <title>New meeting: Regular Meeting of the Board of Trustees (December 2026) (2026-12-14 17:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031552"/>
+    <summary>Fremont County Joint School District 215 · 2026-12-14 17:00 (MT)</summary>
+  </entry>
 </feed>

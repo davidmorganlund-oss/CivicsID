@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-08T15:25:33-07:00</updated>
+  <updated>2026-12-09T18:31:51-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:e66e75df2a8f:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-10 18:30)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/AgendaCenter/ViewFile/Agenda/_12102026-2212"/>
+    <summary>City of Idaho Falls · 2026-12-10 18:30 (MT) · Council Chambers</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:74ab748f354d:new</id>
     <title>New meeting: Information and Technology Services Meeting with BOCC for Administrative Business (2026-12-10 14:30)</title>
@@ -112,13 +119,6 @@
     <summary>Bonneville County · 2026-12-09 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Hearing &amp; Decision regarding Mountain View/Grand Teton Gastroenterology - PP1GRA-TEG01 (ACTION ITEM)</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:9f7573a34a14:new</id>
-    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-08 09:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-08 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; Authorization of Cancellation of Landfill Fees; Credit Card Requests; Tax Charge Corrections</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:8f28a05a4a29:new</id>
     <title>New meeting: BOCC Quarterly Meeting with Board of Guardians (2026-12-11 10:00)</title>
     <updated>2026-11-29T12:00:00Z</updated>
@@ -201,12 +201,5 @@
     <updated>2026-11-18T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2026-12-15 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:b441ff2ed8c8:new</id>
-    <title>New meeting: Board of Commissioner Public Works Meeting (2026-12-08 10:00)</title>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-08 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: South Bench PUD Final Plat, Road Maintenance Agreement, &amp; Development Agreement (ACTION ITEM); Snow Removal Agreement with Caribou County (ACTION ITEM); Adjustments to Parcels in the Greys Lake, State Line &amp; McCoy Creek Area for Landfill Unit Fees(ACTION ITEM); Draft Resolution for Uniform Winter Road Closures</summary>
   </entry>
 </feed>

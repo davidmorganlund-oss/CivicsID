@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-08T15:25:33-07:00</updated>
+  <updated>2026-12-09T18:31:51-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:12d19a44a684:agenda</id>
+    <title>Agenda posted: Special City Council Meeting (2026-12-10 09:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12102026-492?html=true"/>
+    <summary>City of McCall · 2026-12-10 09:00 (MT) · Legion Hall, 216 E PARK ST</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:41dc7e1bb412:new</id>
     <title>New meeting: Notice of Special Commissioners' Meeting (2026-12-09 12:00)</title>

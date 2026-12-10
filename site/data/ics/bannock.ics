@@ -3,56 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Bannock County
 BEGIN:VEVENT
-UID:fe12bdd97960@civicsid
-DTSTAMP:20261208T222533Z
-DTSTART:20261208T160000Z
-DTEND:20261208T170000Z
-SUMMARY:Bannock County Commissioners’ Business Meeting (Bannock County)
-LOCATION:Bannock County Courthouse\, room 119
-URL:https://www.bannockcounty.gov/event/bannock-county-commissioners-busine
- ss-meeting-action-items/
-END:VEVENT
-BEGIN:VEVENT
-UID:9764327ad14a@civicsid
-DTSTAMP:20261208T222533Z
-DTSTART:20261208T223000Z
-DTEND:20261208T233000Z
-SUMMARY:Board Work Session and Special Meeting for Action (Pocatello/Chubbu
- ck School District 25)
-LOCATION:
-URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
- =36031884
-END:VEVENT
-BEGIN:VEVENT
-UID:331ad9f0ba52@civicsid
-DTSTAMP:20261208T222533Z
-DTSTART:20261209T000000Z
-DTEND:20261209T010000Z
-SUMMARY:Chubbuck Development Authority (City of Chubbuck)
-LOCATION:
-URL:https://cityofchubbuck.us/event/chubbuck-development-authority-45/
-END:VEVENT
-BEGIN:VEVENT
-UID:9ff876024afa@civicsid
-DTSTAMP:20261208T222533Z
-DTSTART:20261209T010000Z
-DTEND:20261209T023000Z
-SUMMARY:Land Use and Development Commission (City of Chubbuck)
-LOCATION:
-URL:https://cityofchubbuck.us/event/land-use-and-development-commission-38/
-END:VEVENT
-BEGIN:VEVENT
-UID:6d1ad17916e2@civicsid
-DTSTAMP:20261208T222533Z
-DTSTART:20261209T020000Z
-DTEND:20261209T030000Z
-SUMMARY:City Council Meeting (City of Downey)
-LOCATION:Downey City Hall
-URL:https://downeyidaho.us/
-END:VEVENT
-BEGIN:VEVENT
 UID:eb11265e02e6@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261210T003000Z
 DTEND:20261210T010000Z
 SUMMARY:Planning & Zoning Commission Clarification Meeting (City of Pocatel
@@ -62,7 +14,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8507
 END:VEVENT
 BEGIN:VEVENT
 UID:ecc3d7a7452e@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261210T010000Z
 DTEND:20261210T023000Z
 SUMMARY:Planning & Zoning Commission Meeting (City of Pocatello)
@@ -71,18 +23,17 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8559
 END:VEVENT
 BEGIN:VEVENT
 UID:98b48e8478e0@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261210T160000Z
 DTEND:20261210T170000Z
 SUMMARY:Bannock County Commissioners’ Work Session and Claims Meeting (Ba
  nnock County)
 LOCATION:Bannock County Courthouse\, room 119
-URL:https://www.bannockcounty.gov/event/bannock-county-commissioners-work-s
- ession-and-claims-meeting-action-items-3/
+URL:https://www.bannockcounty.gov/event/work-session-10dec-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:f344bb1cdc07@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261210T160000Z
 DTEND:20261210T210000Z
 SUMMARY:City Council Work Session (City of Pocatello)
@@ -91,7 +42,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=10436
 END:VEVENT
 BEGIN:VEVENT
 UID:95322925fc69@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261214T221500Z
 DTEND:20261214T230000Z
 SUMMARY:Pocatello Mayor's Youth Advisory Council Meeting (City of Pocatello
@@ -100,8 +51,19 @@ LOCATION:Council Chambers\, 911 N 7th Ave
 URL:https://www.pocatello.gov/Calendar.aspx?EID=11047
 END:VEVENT
 BEGIN:VEVENT
+UID:00c251d7ec26@civicsid
+DTSTAMP:20261210T013151Z
+DTSTART:20261214T233000Z
+DTEND:20261215T003000Z
+SUMMARY:Board Work Session with Legislators (Pocatello/Chubbuck School Dist
+ rict 25)
+LOCATION:
+URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
+ =36031884
+END:VEVENT
+BEGIN:VEVENT
 UID:c3fddf5b132f@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261215T003000Z
 DTEND:20261215T013000Z
 SUMMARY:Human Relations Advisory Committee Meeting (City of Pocatello)
@@ -109,10 +71,10 @@ LOCATION:Council Chambers\, 911 N 7th Ave
 URL:https://www.pocatello.gov/Calendar.aspx?EID=10282
 END:VEVENT
 BEGIN:VEVENT
-UID:081e43f4d7bf@civicsid
-DTSTAMP:20261208T222533Z
-DTSTART:20261215T160000Z
-DTEND:20261215T170000Z
+UID:d48b1aedf6dd@civicsid
+DTSTAMP:20261210T013151Z
+DTSTART:20261215T170000Z
+DTEND:20261215T180000Z
 SUMMARY:Bannock County Commissioners’ – Meeting (Bannock County)
 LOCATION:Bannock County Courthouse\, room 119
 URL:https://www.bannockcounty.gov/event/bannock-county-commissioners-meetin
@@ -120,7 +82,7 @@ URL:https://www.bannockcounty.gov/event/bannock-county-commissioners-meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:dd41e16fc65a@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261215T180000Z
 DTEND:20261215T193000Z
 SUMMARY:Public Hearing – Comp Plan FLUM Amendment and Rezone Application 
@@ -130,18 +92,8 @@ URL:https://www.bannockcounty.gov/event/public-hearing-comp-plan-flum-amend
  ment-and-rezone-application-lakey/
 END:VEVENT
 BEGIN:VEVENT
-UID:941c9004398a@civicsid
-DTSTAMP:20261208T222533Z
-DTSTART:20261215T190000Z
-DTEND:20261215T200000Z
-SUMMARY:Community Development Block Grant Advisory Committee Meeting (City 
- of Pocatello)
-LOCATION:Council Chambers\, 911 N 7th Ave
-URL:https://www.pocatello.gov/Calendar.aspx?EID=8997
-END:VEVENT
-BEGIN:VEVENT
 UID:d4122d3503d6@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261215T230000Z
 DTEND:20261216T000000Z
 SUMMARY:Library Board Meeting (City of Pocatello)
@@ -150,7 +102,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8625
 END:VEVENT
 BEGIN:VEVENT
 UID:3314184af748@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261215T230000Z
 DTEND:20261216T000000Z
 SUMMARY:Library Board of Trustees (Marshall Public Library)
@@ -159,7 +111,7 @@ URL:https://marshallpl.org/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:e39d6c538bc5@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Pocatello Development Authority Meeting (City of Pocatello)
@@ -167,8 +119,17 @@ LOCATION:Council Chambers\, 911 N 7th Ave
 URL:https://www.pocatello.gov/Calendar.aspx?EID=8076
 END:VEVENT
 BEGIN:VEVENT
+UID:8ef4be8be0e8@civicsid
+DTSTAMP:20261210T013151Z
+DTSTART:20261217T010000Z
+DTEND:20261217T023000Z
+SUMMARY:City Council Meeting (City of Chubbuck)
+LOCATION:
+URL:https://cityofchubbuck.us/event/city-council-meeting-115/
+END:VEVENT
+BEGIN:VEVENT
 UID:fdd9251b7b56@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261217T160000Z
 DTEND:20261217T170000Z
 SUMMARY:Bannock County Commissioners’ Work Session and Claims Meeting (Ba
@@ -179,7 +140,7 @@ URL:https://www.bannockcounty.gov/event/bannock-county-commissioners-work-s
 END:VEVENT
 BEGIN:VEVENT
 UID:02005e23aa66@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261217T200000Z
 DTEND:20261217T210000Z
 SUMMARY:Quarterly Jail Inspection per Idaho Code §20-622 (potential action
@@ -190,7 +151,7 @@ URL:https://www.bannockcounty.gov/event/quarterly-jail-inspection-per-idaho
 END:VEVENT
 BEGIN:VEVENT
 UID:1d79e3ba8098@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261218T003000Z
 DTEND:20261218T010000Z
 SUMMARY:City Council Clarification Meeting (City of Pocatello)
@@ -199,7 +160,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=10163
 END:VEVENT
 BEGIN:VEVENT
 UID:407081337424@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261218T010000Z
 DTEND:20261218T030000Z
 SUMMARY:City Council Meeting (City of Pocatello)
@@ -208,7 +169,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8920
 END:VEVENT
 BEGIN:VEVENT
 UID:46a595ad7085@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261222T160000Z
 DTEND:20261222T170000Z
 SUMMARY:Bannock County Commissioners’ – Meeting (Bannock County)
@@ -218,7 +179,7 @@ URL:https://www.bannockcounty.gov/event/bannock-county-commissioners-meetin
 END:VEVENT
 BEGIN:VEVENT
 UID:6b33ace9a241@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261228T221500Z
 DTEND:20261228T230000Z
 SUMMARY:Pocatello Mayor's Youth Advisory Council Meeting (City of Pocatello
@@ -228,7 +189,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=11039
 END:VEVENT
 BEGIN:VEVENT
 UID:0a7482635f3f@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20261229T160000Z
 DTEND:20261229T170000Z
 SUMMARY:Bannock County Commissioners’ – Meeting (Bannock County)
@@ -237,8 +198,19 @@ URL:https://www.bannockcounty.gov/event/bannock-county-commissioners-meetin
  g-action-items-7/
 END:VEVENT
 BEGIN:VEVENT
+UID:a125754e0013@civicsid
+DTSTAMP:20261210T013151Z
+DTSTART:20261229T180000Z
+DTEND:20261229T183000Z
+SUMMARY:Public Hearing – Transfer of Rights of Development Application 
+ – Mitchell (Bannock County)
+LOCATION:Bannock County Courthouse\, room 119
+URL:https://www.bannockcounty.gov/event/public-hearing-transfer-of-rights-o
+ f-development-application-mitchell/
+END:VEVENT
+BEGIN:VEVENT
 UID:b788924cd53f@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270106T013000Z
 DTEND:20270106T023000Z
 SUMMARY:Pocatello Arts Council Meeting (City of Pocatello)
@@ -247,7 +219,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=10863
 END:VEVENT
 BEGIN:VEVENT
 UID:42f14a015db2@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270107T010000Z
 DTEND:20270107T020000Z
 SUMMARY:Historic Preservation Commission Meeting (City of Pocatello)
@@ -256,7 +228,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=9110
 END:VEVENT
 BEGIN:VEVENT
 UID:77f83d0e27d9@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270108T003000Z
 DTEND:20270108T010000Z
 SUMMARY:City Council Clarification Meeting (City of Pocatello)
@@ -265,7 +237,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8191
 END:VEVENT
 BEGIN:VEVENT
 UID:46722034e815@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270108T010000Z
 DTEND:20270108T023000Z
 SUMMARY:City Council Meeting (City of Pocatello)
@@ -274,7 +246,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=10232
 END:VEVENT
 BEGIN:VEVENT
 UID:b9a04ce974af@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270111T221500Z
 DTEND:20270111T230000Z
 SUMMARY:Pocatello Mayor's Youth Advisory Council Meeting (City of Pocatello
@@ -284,7 +256,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=11048
 END:VEVENT
 BEGIN:VEVENT
 UID:02fe8c1519e2@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270112T003000Z
 DTEND:20270112T013000Z
 SUMMARY:Human Relations Advisory Committee Meeting (City of Pocatello)
@@ -293,7 +265,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=10283
 END:VEVENT
 BEGIN:VEVENT
 UID:a0d1e9ff2996@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270112T180000Z
 DTEND:20270112T190000Z
 SUMMARY:Pocatello Regional Airport Commission Meeting (City of Pocatello)
@@ -302,7 +274,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=9535
 END:VEVENT
 BEGIN:VEVENT
 UID:9f2029f1e52a@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Council Meeting (City of Downey)
@@ -311,7 +283,7 @@ URL:https://downeyidaho.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:91f9dd373afc@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270114T003000Z
 DTEND:20270114T010000Z
 SUMMARY:Planning & Zoning Commission Clarification Meeting (City of Pocatel
@@ -321,7 +293,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8508
 END:VEVENT
 BEGIN:VEVENT
 UID:d3dcb178a537@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270114T010000Z
 DTEND:20270114T023000Z
 SUMMARY:Planning & Zoning Commission Meeting (City of Pocatello)
@@ -330,7 +302,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8560
 END:VEVENT
 BEGIN:VEVENT
 UID:d48e6d53e6bd@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270114T160000Z
 DTEND:20270114T210000Z
 SUMMARY:City Council Work Session (City of Pocatello)
@@ -339,7 +311,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=10437
 END:VEVENT
 BEGIN:VEVENT
 UID:ffe52bc0bbe4@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270115T003000Z
 DTEND:20270115T013000Z
 SUMMARY:Hearing Examiner (City of Pocatello)
@@ -348,7 +320,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8131
 END:VEVENT
 BEGIN:VEVENT
 UID:cbdee71742c9@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270119T190000Z
 DTEND:20270119T200000Z
 SUMMARY:Community Development Block Grant Advisory Committee Meeting (City 
@@ -358,7 +330,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8998
 END:VEVENT
 BEGIN:VEVENT
 UID:8034f5033d95@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270119T230000Z
 DTEND:20270120T000000Z
 SUMMARY:Library Board Meeting (City of Pocatello)
@@ -367,7 +339,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8626
 END:VEVENT
 BEGIN:VEVENT
 UID:6154cc79ced9@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270119T230000Z
 DTEND:20270120T000000Z
 SUMMARY:Library Board of Trustees (Marshall Public Library)
@@ -376,7 +348,7 @@ URL:https://marshallpl.org/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:29f23a6906cc@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270120T180000Z
 DTEND:20270120T200000Z
 SUMMARY:Pocatello Development Authority Meeting (City of Pocatello)
@@ -385,7 +357,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8077
 END:VEVENT
 BEGIN:VEVENT
 UID:4a7d354d74fd@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270122T003000Z
 DTEND:20270122T010000Z
 SUMMARY:City Council Clarification Meeting (City of Pocatello)
@@ -394,7 +366,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=10164
 END:VEVENT
 BEGIN:VEVENT
 UID:c513f2584e5b@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270122T010000Z
 DTEND:20270122T030000Z
 SUMMARY:City Council Meeting (City of Pocatello)
@@ -403,7 +375,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8921
 END:VEVENT
 BEGIN:VEVENT
 UID:e74667b68155@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270125T221500Z
 DTEND:20270125T230000Z
 SUMMARY:Pocatello Mayor's Youth Advisory Council Meeting (City of Pocatello
@@ -413,7 +385,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=11040
 END:VEVENT
 BEGIN:VEVENT
 UID:4ef1785de60b@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270126T170000Z
 DTEND:20270126T180000Z
 SUMMARY:Investment & Audit Committee Meeting (City of Pocatello)
@@ -422,7 +394,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=7649
 END:VEVENT
 BEGIN:VEVENT
 UID:d23ecd4a8486@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270127T190000Z
 DTEND:20270127T200000Z
 SUMMARY:Animal Shelter Advisory Board Meeting (City of Pocatello)
@@ -431,7 +403,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8824
 END:VEVENT
 BEGIN:VEVENT
 UID:d578634c2d05@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270203T013000Z
 DTEND:20270203T023000Z
 SUMMARY:Pocatello Arts Council Meeting (City of Pocatello)
@@ -440,7 +412,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=10864
 END:VEVENT
 BEGIN:VEVENT
 UID:2b76fdae9a5e@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270204T010000Z
 DTEND:20270204T020000Z
 SUMMARY:Historic Preservation Commission Meeting (City of Pocatello)
@@ -449,7 +421,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=9111
 END:VEVENT
 BEGIN:VEVENT
 UID:51726242596b@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270204T190000Z
 DTEND:20270204T200000Z
 SUMMARY:Parks & Recreation Advisory Board Meeting (City of Pocatello)
@@ -458,7 +430,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=9145
 END:VEVENT
 BEGIN:VEVENT
 UID:53ed86d653f8@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270205T003000Z
 DTEND:20270205T010000Z
 SUMMARY:City Council Clarification Meeting (City of Pocatello)
@@ -467,7 +439,7 @@ URL:https://www.pocatello.gov/Calendar.aspx?EID=8192
 END:VEVENT
 BEGIN:VEVENT
 UID:942eb2f991e4@civicsid
-DTSTAMP:20261208T222533Z
+DTSTAMP:20261210T013151Z
 DTSTART:20270205T010000Z
 DTEND:20270205T023000Z
 SUMMARY:City Council Meeting (City of Pocatello)

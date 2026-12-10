@@ -4,7 +4,27 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-08T15:25:33-07:00</updated>
+  <updated>2026-12-09T18:31:51-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicsid.org,2026:529ea35d7496:new</id>
+    <title>New meeting: Commissioner's Offsite Meeting (2026-12-14 15:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://www.powercounty.gov/Calendar.aspx?EID=1046"/>
+    <summary>Power County · 2026-12-14 15:00 (MT) · 2950 Landfill Rd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:529ea35d7496:agenda</id>
+    <title>Agenda posted: Commissioner's Offsite Meeting (2026-12-14 15:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://www.powercounty.gov/AgendaCenter/ViewFile/Agenda/_12142026-353"/>
+    <summary>Power County · 2026-12-14 15:00 (MT) · 2950 Landfill Rd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ddd21de2fd7c:agenda</id>
+    <title>Agenda posted: Commissioner's Meeting (2026-12-14 09:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://www.powercounty.gov/AgendaCenter/ViewFile/Agenda/_12142026-353"/>
+    <summary>Power County · 2026-12-14 09:00 (MT) · Commission Chambers, 543 Bannock Ave.</summary>
+  </entry>
 </feed>

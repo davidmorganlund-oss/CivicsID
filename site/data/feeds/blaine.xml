@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-08T15:25:33-07:00</updated>
+  <updated>2026-12-09T18:31:51-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:bb816a93a6f1:new</id>
+    <title>New meeting: Traffic Authority (2027-01-21 09:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=920"/>
+    <summary>City of Ketchum · 2027-01-21 09:00 (MT) · 191 5th Street West</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:0d8ee5322dda:new</id>
     <title>New meeting: City Council (2027-02-04 17:30)</title>

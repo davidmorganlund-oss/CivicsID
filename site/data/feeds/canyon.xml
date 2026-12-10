@@ -4,21 +4,21 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-08T15:25:33-07:00</updated>
+  <updated>2026-12-09T18:31:51-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
-    <id>tag:civicsid.org,2026:09341f203465:new</id>
-    <title>New meeting: Parma City Council Meeting (2026-12-08)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.parma.id.gov/AgendaCenter"/>
-    <summary>Parma Public Library · 2026-12-08 (MT) · On the agenda: Amendment for Authorization of Engineering Services through 2027 with HECO Engineers; Approval of New Agreement with T-Young Inspections and Steve Pierson Building Inspectors; Dodge Charger Surplus</summary>
+    <id>tag:civicsid.org,2026:026a5d98b632:new</id>
+    <title>New meeting: Regular Board of Trustees Meeting (2026-12-15 17:15)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031905"/>
+    <summary>Nampa School District · 2026-12-15 17:15 (MT)</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:09341f203465:agenda</id>
-    <title>Agenda posted: Parma City Council Meeting (2026-12-08)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.parma.id.gov/AgendaCenter/ViewFile/Agenda/_12082026-163"/>
-    <summary>Parma Public Library · 2026-12-08 (MT) · On the agenda: Amendment for Authorization of Engineering Services through 2027 with HECO Engineers; Approval of New Agreement with T-Young Inspections and Steve Pierson Building Inspectors; Dodge Charger Surplus</summary>
+    <id>tag:civicsid.org,2026:daa0b8e58498:new</id>
+    <title>New meeting: Regular Meeting of the Board of Trustees (2026-12-14 18:00)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031881"/>
+    <summary>Wilder School District 133 · 2026-12-14 18:00 (MT)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:1b0c3e47d637:new</id>
@@ -26,13 +26,6 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-10"/>
     <summary>Canyon County · 2026-12-10 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update; Meeting with Canyon County Ambulance District</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:daf87dc47ab9:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-08 09:30)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-08"/>
-    <summary>Canyon County · 2026-12-08 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items; Public Hearing to Receive Comments Regarding the Increase of Fees for Misdemeanor Probation; Meeting with DSD for General Business and to Consider an Action Item</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:2ed8f44e44ac:new</id>
@@ -61,13 +54,6 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://nampalibrary.libcal.com/event/17581183"/>
     <summary>Nampa Public Library · 2027-01-13 16:00 (MT) · Board Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:7d88a6d07c93:new</id>
-    <title>New meeting: Nampa Library Board of Trustees Monthly Meeting (2026-12-09 16:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://nampalibrary.libcal.com/event/17581182"/>
-    <summary>Nampa Public Library · 2026-12-09 16:00 (MT) · Board Room</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:e1107f95e627:new</id>

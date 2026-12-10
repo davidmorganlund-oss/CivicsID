@@ -4,14 +4,21 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-08T15:25:33-07:00</updated>
+  <updated>2026-12-09T18:31:51-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
-    <id>tag:civicsid.org,2026:ad441acf3d59:agenda</id>
-    <title>Agenda posted: Parks and Recreation Commission (2026-12-08 11:30)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/6092/files"/>
-    <summary>City of Twin Falls · 2026-12-08 11:30 (MT) · 203 Main Ave East, Twin Falls · On the agenda: Welcome and Introduction of new Commissioners, Andrew Sortor and Noah Heck; Consider a request from Deenie Dane for the donation of a picnic table to be placed at Shoshone Falls Park in memory of Willie Dane; Consider a request from Pat Sterling and family to donate two more benches in memory of Richard Sterling to be placed at the Scott Sterling…</summary>
+    <id>tag:civicsid.org,2026:2f8cb8e90aad:new</id>
+    <title>New meeting: Test (2027-02-02 14:40)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/7124/overview"/>
+    <summary>City of Twin Falls · 2027-02-02 14:40 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:08ebe31c1dbc:new</id>
+    <title>New meeting: February 2, 2027 Airport Advisory Board (2027-02-02 11:30)</title>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/7125/overview"/>
+    <summary>City of Twin Falls · 2027-02-02 11:30 (MT) · 492 Airport Loop, Snake River Room (Terminal), Twin Falls</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:344fc7168afc:new</id>
@@ -26,20 +33,6 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://twinfallsid.portal.civicclerk.com/event/7056/overview"/>
     <summary>City of Twin Falls · 2027-02-01 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:39d40df9dd63:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-08 09:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
-    <summary>Twin Falls County · 2026-12-08 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; Commissioner minutes; Programs; 3. Consideration of a vacation time extension request for Daryl Jemison</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:39d40df9dd63:agenda</id>
-    <title>Agenda posted: Board of County Commissioners (2026-12-08 09:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/wp-content/uploads/Tuesday-12.8.26.pdf"/>
-    <summary>Twin Falls County · 2026-12-08 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; Commissioner minutes; Programs; 3. Consideration of a vacation time extension request for Daryl Jemison</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:56e48bc12af0:new</id>
