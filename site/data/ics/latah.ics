@@ -3,27 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Latah County
 BEGIN:VEVENT
-UID:e907732fe27d@civicsid
-DTSTAMP:20261210T013151Z
-DTSTART:20261209T223000Z
-DTEND:20261209T233000Z
-SUMMARY:Farmers Market Commission Craft & Food Jury Subcommittee Meeting (C
- ity of Moscow)
-LOCATION:504 S. Washington Street\, Moscow
-URL:https://moscowid.portal.civicclerk.com/event/4013/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:19aef061f542@civicsid
-DTSTAMP:20261210T013151Z
-DTSTART:20261210T020000Z
-DTEND:20261210T030000Z
-SUMMARY:School Board Meeting (Genesee Joint School District 282)
-LOCATION:Genesee School Library\, Room 201
-URL:https://www.sd282.org/district-information/school-board
-END:VEVENT
-BEGIN:VEVENT
 UID:76dbb3bfd662@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261211T000000Z
 DTEND:20261211T010000Z
 SUMMARY:CANCELLED: Transportation Commission Regular Meeting (City of Mosco
@@ -34,7 +15,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:ee966e2155e1@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261211T011500Z
 DTEND:20261211T021500Z
 SUMMARY:Parks & Recreation Commission Regular Meeting (City of Moscow)
@@ -43,7 +24,7 @@ URL:https://moscowid.portal.civicclerk.com/event/4077/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c8e4ccdefa21@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Board of Trustees Regular Meeting (Whitepine Joint School District 
  288)
@@ -52,7 +33,7 @@ URL:https://www.sd288.org/schoolboardtrustees
 END:VEVENT
 BEGIN:VEVENT
 UID:22ce25f94716@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261215T000000Z
 DTEND:20261215T010000Z
 SUMMARY:Public Works/Finance Committee Regular Meeting (City of Moscow)
@@ -61,7 +42,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3687/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:09475a17a9f8@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:CAWG Regular Agenda (City of Moscow)
@@ -70,7 +51,7 @@ URL:https://moscowid.portal.civicclerk.com/event/4076/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:938c4ff4c218@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261215T023000Z
 DTEND:20261215T033000Z
 SUMMARY:School Board Meeting (Troy School District 287)
@@ -79,7 +60,7 @@ URL:https://www.troysd287.org/schoolboard
 END:VEVENT
 BEGIN:VEVENT
 UID:5432eabcd86e@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:City Council Meeting (City of Kendrick)
 LOCATION:Kendrick Fire Hall
@@ -87,7 +68,7 @@ URL:https://www.cityofkendrick.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:9d029a3bd715@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261215T170000Z
 DTEND:20261215T180000Z
 SUMMARY:Board of County Commissioners (Latah County)
@@ -95,17 +76,17 @@ LOCATION:
 URL:https://latahcountyid.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
-UID:3d1078de82af@civicsid
-DTSTAMP:20261210T013151Z
+UID:39be5f80535f@civicsid
+DTSTAMP:20261211T042640Z
 DTSTART:20261216T000000Z
 DTEND:20261216T010000Z
 SUMMARY:Human Rights Commission Regular Meeting (City of Moscow)
-LOCATION:206 E 3rd St\, Moscow
-URL:https://moscowid.portal.civicclerk.com/event/3896/overview
+LOCATION:Mayor's Conference Room\, First Floor\, 206 E 3rd St\, Moscow
+URL:https://moscowid.portal.civicclerk.com/event/4090/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:be42f5fed9af@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
 SUMMARY:Sustainable Environment Commission Regular Meeting (City of Moscow)
@@ -114,7 +95,7 @@ URL:https://moscowid.portal.civicclerk.com/event/4075/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a3bc9aeeeff2@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261217T030000Z
 DTEND:20261217T040000Z
 SUMMARY:DATE CHANGE Planning & Zoning Commission Regular Meeting (City of M
@@ -124,7 +105,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3950/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6405d415c694@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261217T030000Z
 DTEND:20261217T040000Z
 SUMMARY:Board of Trustees Meeting (Kendrick Joint School District 283)
@@ -133,7 +114,7 @@ URL:https://www.sd283.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:b7ad72d9c29c@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261217T030000Z
 DTEND:20261217T040000Z
 SUMMARY:Board of Trustees Regular Meeting (Moscow School District 281)
@@ -142,16 +123,17 @@ URL:https://www.msd281.org/page/board-meetings-minutes-notices
 END:VEVENT
 BEGIN:VEVENT
 UID:61aafbf398a7@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261222T030000Z
 DTEND:20261222T040000Z
-SUMMARY:City Council Regular Meeting (City of Moscow)
+SUMMARY:CANCELLED: City Council Regular Meeting (City of Moscow)
 LOCATION:206 E 3rd St\, Council Chambers\, Second Floor\, Moscow
 URL:https://moscowid.portal.civicclerk.com/event/3773/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:407dbbfa92c8@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261222T170000Z
 DTEND:20261222T180000Z
 SUMMARY:Board of County Commissioners (Latah County)
@@ -160,7 +142,7 @@ URL:https://latahcountyid.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:d8ac9387a82f@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261224T030000Z
 DTEND:20261224T040000Z
 SUMMARY:CANCELLED: Planning & Zoning Commission Regular Meeting (City of Mo
@@ -171,7 +153,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:71ac01a28bf0@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261225T003000Z
 DTEND:20261225T013000Z
 SUMMARY:CANCELLED: Historic Preservation Commission Regular Meeting (City o
@@ -182,16 +164,18 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:744736e6af92@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261229T000000Z
 DTEND:20261229T010000Z
-SUMMARY:Administrative Committee Regular Meeting (City of Moscow)
+SUMMARY:CANCELLED: Administrative Committee Regular Meeting (City of Moscow
+ )
 LOCATION:206 E 3rd St\, Second Floor\, Council Chambers\, Moscow
 URL:https://moscowid.portal.civicclerk.com/event/3676/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:af2f1e87b58a@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261229T170000Z
 DTEND:20261229T180000Z
 SUMMARY:Board of County Commissioners (Latah County)
@@ -200,7 +184,7 @@ URL:https://latahcountyid.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:550a4002e112@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270105T030000Z
 DTEND:20270105T040000Z
 SUMMARY:City Council Regular Meeting (City of Moscow)
@@ -209,7 +193,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3761/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:75c6bceebf9f@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270105T170000Z
 DTEND:20270105T180000Z
 SUMMARY:Board of County Commissioners (Latah County)
@@ -218,7 +202,7 @@ URL:https://latahcountyid.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:8ee182b090b3@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270106T000000Z
 DTEND:20270106T010000Z
 SUMMARY:Farmers Market Commission Regular Meeting (City of Moscow)
@@ -227,7 +211,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3744/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d846b1448aed@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270106T010000Z
 DTEND:20270106T020000Z
 SUMMARY:Moscow Tree Commission (City of Moscow)
@@ -236,7 +220,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3845/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:8bcbc678fd57@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270108T011500Z
 DTEND:20270108T021500Z
 SUMMARY:Fair & Affordable Housing Commission Regular Meeting (City of Mosco
@@ -246,7 +230,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3789/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:cb3f8cbbb255@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Board of Trustees Regular Meeting (Whitepine Joint School District 
  288)
@@ -255,7 +239,7 @@ URL:https://www.sd288.org/schoolboardtrustees
 END:VEVENT
 BEGIN:VEVENT
 UID:ef56c4cd4e47@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270112T000000Z
 DTEND:20270112T010000Z
 SUMMARY:Public Works/Finance Committee Regular Meeting (City of Moscow)
@@ -264,7 +248,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3688/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4c8137cc2948@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270112T023000Z
 DTEND:20270112T033000Z
 SUMMARY:School Board Meeting (Troy School District 287)
@@ -273,7 +257,7 @@ URL:https://www.troysd287.org/schoolboard
 END:VEVENT
 BEGIN:VEVENT
 UID:591ff0f66743@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270112T170000Z
 DTEND:20270112T180000Z
 SUMMARY:Board of County Commissioners (Latah County)
@@ -282,7 +266,7 @@ URL:https://latahcountyid.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:443a9d679fb7@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:Moscow Arts Commission Regular Meeting (City of Moscow)
@@ -291,7 +275,7 @@ URL:https://moscowid.portal.civicclerk.com/event/4078/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f65a835650a7@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270113T030000Z
 DTEND:20270113T040000Z
 SUMMARY:City Council Meeting (City of Juliaetta)
@@ -300,7 +284,7 @@ URL:https://cityofjuliaetta.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:98f6b3978c81@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:School Board Meeting (Genesee Joint School District 282)
@@ -309,7 +293,7 @@ URL:https://www.sd282.org/district-information/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:fc60685ec05f@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270114T030000Z
 DTEND:20270114T040000Z
 SUMMARY:Planning & Zoning Commission Regular Meeting (City of Moscow)
@@ -318,7 +302,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3951/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f38d4d465c97@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270115T000000Z
 DTEND:20270115T010000Z
 SUMMARY:Transportation Commission (City of Moscow)
@@ -327,7 +311,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3960/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:30ac6789bc2b@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270119T030000Z
 DTEND:20270119T040000Z
 SUMMARY:City Council Regular Meeting (City of Moscow)
@@ -336,7 +320,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3774/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:06bc028112fb@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:City Council Meeting (City of Kendrick)
 LOCATION:Kendrick Fire Hall
@@ -344,7 +328,7 @@ URL:https://www.cityofkendrick.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:4683df5294a7@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270119T170000Z
 DTEND:20270119T180000Z
 SUMMARY:Board of County Commissioners (Latah County)
@@ -353,7 +337,7 @@ URL:https://latahcountyid.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:e02469b6b0ea@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270120T000000Z
 DTEND:20270120T010000Z
 SUMMARY:Human Rights Commission Regular Meeting (City of Moscow)
@@ -362,7 +346,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3897/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:541114678368@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270126T000000Z
 DTEND:20270126T010000Z
 SUMMARY:Administrative Committee Regular Meeting (City of Moscow)
@@ -371,7 +355,7 @@ URL:https://moscowid.portal.civicclerk.com/event/4050/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0eaab40f2fb4@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270126T170000Z
 DTEND:20270126T180000Z
 SUMMARY:Board of County Commissioners (Latah County)
@@ -380,7 +364,7 @@ URL:https://latahcountyid.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:642c91c09911@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270128T030000Z
 DTEND:20270128T040000Z
 SUMMARY:Planning & Zoning Commission Regular Meeting (City of Moscow)
@@ -389,7 +373,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3909/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e4c57ad9778a@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270128T030000Z
 DTEND:20270128T040000Z
 SUMMARY:Board of Trustees Annual Meeting & Regular Board Meeting (Moscow Sc
@@ -399,7 +383,7 @@ URL:https://www.msd281.org/page/board-meetings-minutes-notices
 END:VEVENT
 BEGIN:VEVENT
 UID:caf9726cc1c0@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270129T003000Z
 DTEND:20270129T013000Z
 SUMMARY:Historic Preservation Commission Regular Meeting (City of Moscow)
@@ -408,7 +392,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3998/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:94542d4511c2@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270129T011500Z
 DTEND:20270129T021500Z
 SUMMARY:Parks & Recreation Commission Regular Meeting (City of Moscow)
@@ -417,7 +401,7 @@ URL:https://moscowid.portal.civicclerk.com/event/4063/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c5eac2f0fef7@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270202T030000Z
 DTEND:20270202T040000Z
 SUMMARY:City Council Regular Meeting (City of Moscow)
@@ -426,7 +410,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3762/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f1f13f804a48@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270202T170000Z
 DTEND:20270202T180000Z
 SUMMARY:Board of County Commissioners (Latah County)
@@ -435,7 +419,7 @@ URL:https://latahcountyid.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:13079673673d@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270203T000000Z
 DTEND:20270203T010000Z
 SUMMARY:Farmers Market Commission Regular Meeting (City of Moscow)
@@ -444,7 +428,7 @@ URL:https://moscowid.portal.civicclerk.com/event/3745/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b0f92effe51e@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270203T010000Z
 DTEND:20270203T020000Z
 SUMMARY:Moscow Tree Commission (City of Moscow)
@@ -453,12 +437,39 @@ URL:https://moscowid.portal.civicclerk.com/event/3813/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c676367fbb7c@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270205T011500Z
 DTEND:20270205T021500Z
 SUMMARY:Fair & Affordable Housing Commission Regular Meeting (City of Mosco
  w)
 LOCATION:Council Chambers\, 206 E Third Street\, Moscow
 URL:https://moscowid.portal.civicclerk.com/event/3790/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b23a6ed22e@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:Board of Trustees Regular Meeting (Whitepine Joint School District 
+ 288)
+LOCATION:
+URL:https://www.sd288.org/schoolboardtrustees
+END:VEVENT
+BEGIN:VEVENT
+UID:faab36507c98@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20270209T000000Z
+DTEND:20270209T010000Z
+SUMMARY:Public Works/Finance Committee Regular Meeting (City of Moscow)
+LOCATION:Second Floor\, Council Chambers\, 206 E 3rd St\, Moscow
+URL:https://moscowid.portal.civicclerk.com/event/4038/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:0b6c6dccfc18@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20270209T023000Z
+DTEND:20270209T033000Z
+SUMMARY:School Board Meeting (Troy School District 287)
+LOCATION:Troy High School Media Center
+URL:https://www.troysd287.org/schoolboard
 END:VEVENT
 END:VCALENDAR

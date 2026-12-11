@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:37e410a7affa:new</id>
+    <title>New meeting: City Council Meeting (2027-02-08 17:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/7057/overview"/>
+    <summary>City of Twin Falls · 2027-02-08 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:939961218995:new</id>
+    <title>New meeting: Airport Advisory Board (2027-02-02 11:30)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/7135/overview"/>
+    <summary>City of Twin Falls · 2027-02-02 11:30 (MT) · Snake River Room (Terminal), 492 Airport Loop, Twin Falls</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:1645d2467549:new</id>
+    <title>New meeting: Board of County Commissioners (2026-12-15 09:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
+    <summary>Twin Falls County · 2026-12-15 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; minutes; Guardians; 3. Consideration of the appointment of Jess Baithavong to the P&amp;Z Commission</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:1645d2467549:agenda</id>
+    <title>Agenda posted: Board of County Commissioners (2026-12-15 09:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/wp-content/uploads/Tuesday-12.15.26.pdf"/>
+    <summary>Twin Falls County · 2026-12-15 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; minutes; Guardians; 3. Consideration of the appointment of Jess Baithavong to the P&amp;Z Commission</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a3dd94910d0b:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-14 17:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6198/files"/>
+    <summary>City of Twin Falls · 2026-12-14 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls · On the agenda: A request to reappoint Lindsay Earls as a Library Board Trustee; The 2026 City of Twin Falls Wastewater Treatment Plant Facility Plan will serve as the City’s long-range planning document for wastewater…; Request approval of the yearly contract amendment to the 2024 agreement between the City of Twin Falls and OMI (Jacobs) for operations of…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:5178f0493b7b:new</id>
+    <title>New meeting: Board of County Commissioners (2026-12-14)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
+    <summary>Twin Falls County · 2026-12-14 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; Health Initiatives Trust Board; 3. Consideration of proposed Surplus Property Resolution #2026-008; 4. Consideration of proposed Surplus Vehicle Resolution #2026-009</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:5178f0493b7b:agenda</id>
+    <title>Agenda posted: Board of County Commissioners (2026-12-14)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/wp-content/uploads/Monday-12.14.26.pdf"/>
+    <summary>Twin Falls County · 2026-12-14 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; Health Initiatives Trust Board; 3. Consideration of proposed Surplus Property Resolution #2026-008; 4. Consideration of proposed Surplus Vehicle Resolution #2026-009</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:2f8cb8e90aad:new</id>
     <title>New meeting: Test (2027-02-02 14:40)</title>

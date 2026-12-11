@@ -4,7 +4,7 @@ PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Owyhee County
 BEGIN:VEVENT
 UID:5b6cb9e6efa3@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261211T020000Z
 DTEND:20261211T030000Z
 SUMMARY:City Council Meeting (City of Marsing)
@@ -13,7 +13,7 @@ URL:https://cityofmarsing.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:2984267f9be6@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261214T160000Z
 DTEND:20261214T170000Z
 SUMMARY:Board of County Commissioners (Owyhee County)
@@ -21,8 +21,17 @@ LOCATION:Courtroom No. 2\, Owyhee County Courthouse\, Murphy
 URL:https://owyheecounty.net/commissioners/meetings/
 END:VEVENT
 BEGIN:VEVENT
+UID:247ae9af4f52@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20261215T020000Z
+DTEND:20261215T030000Z
+SUMMARY:Regular Meeting (Homedale Joint School District 370)
+LOCATION:District Office Board Room\, 116 East Owyhee Ave.
+URL:https://meetings.boardbook.org/Public/Agenda/2069?meeting=779254
+END:VEVENT
+BEGIN:VEVENT
 UID:9bfb16185c12@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Library Board of Trustees (Eastern Owyhee County Library District)
 LOCATION:Eastern Owyhee County Library\, Grand View
@@ -30,7 +39,7 @@ URL:https://eastowyhee.lili.org/about-us/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:446a3624b2b3@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261221T160000Z
 DTEND:20261221T170000Z
 SUMMARY:Board of County Commissioners (Owyhee County)
@@ -39,7 +48,7 @@ URL:https://owyheecounty.net/commissioners/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:87039a2d02b6@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261228T160000Z
 DTEND:20261228T170000Z
 SUMMARY:Board of County Commissioners (Owyhee County)
@@ -48,7 +57,7 @@ URL:https://owyheecounty.net/commissioners/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:1a3844a2b95b@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270104T160000Z
 DTEND:20270104T170000Z
 SUMMARY:Board of County Commissioners (Owyhee County)
@@ -57,7 +66,7 @@ URL:https://owyheecounty.net/commissioners/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:ce773ccadab2@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270111T160000Z
 DTEND:20270111T170000Z
 SUMMARY:Board of County Commissioners (Owyhee County)
@@ -66,7 +75,7 @@ URL:https://owyheecounty.net/commissioners/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:358f13b762c4@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Board of Trustees Annual Meeting (Bruneau-Grand View Joint School D
@@ -76,7 +85,7 @@ URL:https://www.sd365.us/board-trustees
 END:VEVENT
 BEGIN:VEVENT
 UID:601ae063c3c0@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:City Council Meeting (City of Marsing)
@@ -85,7 +94,7 @@ URL:https://cityofmarsing.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:2241aaec4894@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Library Board of Trustees (Eastern Owyhee County Library District)
 LOCATION:Eastern Owyhee County Library\, Grand View
@@ -93,7 +102,7 @@ URL:https://eastowyhee.lili.org/about-us/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:a9036a1abac1@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270125T160000Z
 DTEND:20270125T170000Z
 SUMMARY:Board of County Commissioners (Owyhee County)
@@ -102,9 +111,18 @@ URL:https://owyheecounty.net/commissioners/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:11b0c96a54cf@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270201T160000Z
 DTEND:20270201T170000Z
+SUMMARY:Board of County Commissioners (Owyhee County)
+LOCATION:Courtroom No. 2\, Owyhee County Courthouse\, Murphy
+URL:https://owyheecounty.net/commissioners/meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:3e01b54df493@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20270208T160000Z
+DTEND:20270208T170000Z
 SUMMARY:Board of County Commissioners (Owyhee County)
 LOCATION:Courtroom No. 2\, Owyhee County Courthouse\, Murphy
 URL:https://owyheecounty.net/commissioners/meetings/

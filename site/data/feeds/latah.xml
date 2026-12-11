@@ -4,21 +4,77 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:faab36507c98:new</id>
+    <title>New meeting: Public Works/Finance Committee Regular Meeting (2027-02-08 16:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4038/overview"/>
+    <summary>City of Moscow · 2027-02-08 16:00 (PT) · Second Floor, Council Chambers, 206 E 3rd St, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:744736e6af92:cancelled</id>
+    <title>Cancelled: Administrative Committee Regular Meeting (2026-12-28 16:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3676/overview"/>
+    <summary>City of Moscow · 2026-12-28 16:00 (PT) · 206 E 3rd St, Second Floor, Council Chambers, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:61aafbf398a7:cancelled</id>
+    <title>Cancelled: City Council Regular Meeting (2026-12-21 19:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3773/overview"/>
+    <summary>City of Moscow · 2026-12-21 19:00 (PT) · 206 E 3rd St, Council Chambers, Second Floor, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a3bc9aeeeff2:agenda</id>
+    <title>Agenda posted: DATE CHANGE Planning &amp; Zoning Commission Regular Meeting (2026-12-16 19:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3950/files"/>
+    <summary>City of Moscow · 2026-12-16 19:00 (PT) · Council Chambers, 206 E Third Street, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:be42f5fed9af:agenda</id>
+    <title>Agenda posted: Sustainable Environment Commission Regular Meeting (2026-12-15 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4075/files"/>
+    <summary>City of Moscow · 2026-12-15 18:00 (PT) · On the agenda: ‘Climate at a Glance&quot; booklet Gordon will distribute four copies to share among SEC members with the intention that it be sent to and…; Moscow Bird City The City is working on becoming Idaho’s first Bird City. Kelli would like to bring a resolution forward for the commission…; Future SEC topics</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:39be5f80535f:agenda</id>
+    <title>Agenda posted: Human Rights Commission Regular Meeting (2026-12-15 16:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4090/files"/>
+    <summary>City of Moscow · 2026-12-15 16:00 (PT) · Mayor's Conference Room, First Floor, 206 E 3rd St, Moscow · On the agenda: Mission of the Human Rights Commission It is the duty of the Commission to affirm, encourage, and initiate programs and services within the…; Review of Calendar; Know Your Rights Forum</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:09475a17a9f8:agenda</id>
+    <title>Agenda posted: CAWG Regular Agenda (2026-12-14 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4076/files"/>
+    <summary>City of Moscow · 2026-12-14 18:00 (PT) · On the agenda: Solar Project The City is exploring options for a potential solar project and will discuss progress and next steps with the group; SolSmart Community designation SolSmart is a national program funded by the U.S. Department of Energy (DOE) that helps local governments…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:22ce25f94716:agenda</id>
+    <title>Agenda posted: Public Works/Finance Committee Regular Meeting (2026-12-14 16:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3687/files"/>
+    <summary>City of Moscow · 2026-12-14 16:00 (PT) · 206 E 3rd St, Second Floor, Council Chambers, Moscow · On the agenda: Approval of Public Works/Finance Committee November 9, 2026 Minutes (ACTION ITEM) - Laurie M. Hopkins; Disbursement Report November 2026 (ACTION ITEM) - Sarah Decker; Supplemental Landfill Closure Payment to Inland North Waste (ACTION ITEM) - Tyler Palmer</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:be42f5fed9af:new</id>
     <title>New meeting: Sustainable Environment Commission Regular Meeting (2026-12-15 18:00)</title>
     <updated>2026-12-07T12:00:00Z</updated>
     <link href="https://moscowid.portal.civicclerk.com/event/4075/overview"/>
-    <summary>City of Moscow · 2026-12-15 18:00 (PT)</summary>
+    <summary>City of Moscow · 2026-12-15 18:00 (PT) · On the agenda: ‘Climate at a Glance&quot; booklet Gordon will distribute four copies to share among SEC members with the intention that it be sent to and…; Moscow Bird City The City is working on becoming Idaho’s first Bird City. Kelli would like to bring a resolution forward for the commission…; Future SEC topics</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:09475a17a9f8:new</id>
     <title>New meeting: CAWG Regular Agenda (2026-12-14 18:00)</title>
     <updated>2026-12-07T12:00:00Z</updated>
     <link href="https://moscowid.portal.civicclerk.com/event/4076/overview"/>
-    <summary>City of Moscow · 2026-12-14 18:00 (PT)</summary>
+    <summary>City of Moscow · 2026-12-14 18:00 (PT) · On the agenda: Solar Project The City is exploring options for a potential solar project and will discuss progress and next steps with the group; SolSmart Community designation SolSmart is a national program funded by the U.S. Department of Energy (DOE) that helps local governments…</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:ee966e2155e1:new</id>
@@ -89,20 +145,6 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://moscowid.portal.civicclerk.com/event/3368/files"/>
     <summary>City of Moscow · 2026-12-10 16:00 (PT) · Council Chambers, 206 E Third Street, Moscow</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:e907732fe27d:new</id>
-    <title>New meeting: Farmers Market Commission Craft &amp; Food Jury Subcommittee Meeting (2026-12-09 14:30)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://moscowid.portal.civicclerk.com/event/4013/overview"/>
-    <summary>City of Moscow · 2026-12-09 14:30 (PT) · 504 S. Washington Street, Moscow · On the agenda: Finalize recommendations; # of juries designated for Food and Craft; Jury format and timeline</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:e907732fe27d:agenda</id>
-    <title>Agenda posted: Farmers Market Commission Craft &amp; Food Jury Subcommittee Meeting (2026-12-09 14:30)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://moscowid.portal.civicclerk.com/event/4013/files"/>
-    <summary>City of Moscow · 2026-12-09 14:30 (PT) · 504 S. Washington Street, Moscow · On the agenda: Finalize recommendations; # of juries designated for Food and Craft; Jury format and timeline</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:94542d4511c2:new</id>

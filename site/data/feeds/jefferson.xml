@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:3b96776f3f1b:new</id>
+    <title>New meeting: County Commissioner Meeting (2027-02-08 09:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.jcgov.us/Calendar.aspx?EID=5586"/>
+    <summary>Jefferson County · 2027-02-08 09:00 (MT) · Annex Meeting Room, 210 Courthouse Way, Suite 240</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:cdd1a6daa506:new</id>
     <title>New meeting: January 20, 2027 Building Board of Appeals Meeting (2027-01-20 17:00)</title>

@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:dcdbd575bf41:new</id>
+    <title>New meeting: Lemhi County Commissioners Meeting (2027-02-08 07:30)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.lemhicountyidaho.org/Calendar.aspx?EID=287"/>
+    <summary>Lemhi County · 2027-02-08 07:30 (MT) · 200 Fulton St</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:0bd10ce46f01:new</id>
     <title>New meeting: Fair Board Mtg (2027-02-01 19:00)</title>

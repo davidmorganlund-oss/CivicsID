@@ -3,16 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Cassia County
 BEGIN:VEVENT
-UID:24844e993c71@civicsid
-DTSTAMP:20261210T013151Z
-DTSTART;VALUE=DATE:20261209
-SUMMARY:Planning & Zoning Commission Meeting (City of Burley)
-LOCATION:Burley City Hall\, 1401 Overland Avenue
-URL:https://www.burleyidaho.org/AgendaCenter
-END:VEVENT
-BEGIN:VEVENT
 UID:e06f34044038@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261214T160000Z
 DTEND:20261214T170000Z
 SUMMARY:Board of County Commissioners (Cassia County)
@@ -21,7 +13,7 @@ URL:https://www.cassia.gov/media/public-notices/NoticeofMeetings2026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:0880fc707154@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
 SUMMARY:City Council Meeting (City of Burley)
@@ -30,7 +22,7 @@ URL:https://www.burleyidaho.org/175/City-Council
 END:VEVENT
 BEGIN:VEVENT
 UID:7cad235efea2@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261221T160000Z
 DTEND:20261221T170000Z
 SUMMARY:Board of County Commissioners (Cassia County)
@@ -39,7 +31,7 @@ URL:https://www.cassia.gov/media/public-notices/NoticeofMeetings2026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:7bebbac98a41@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261228T160000Z
 DTEND:20261228T170000Z
 SUMMARY:Board of County Commissioners (Cassia County)
@@ -48,7 +40,7 @@ URL:https://www.cassia.gov/media/public-notices/NoticeofMeetings2026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:3bc1aa918f37@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261229T230000Z
 DTEND:20261230T000000Z
 SUMMARY:Library Board of Trustees (Burley Public Library)
@@ -57,7 +49,7 @@ URL:https://bplibrary.org/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:6166c5ff5c3c@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270104T160000Z
 DTEND:20270104T170000Z
 SUMMARY:Board of County Commissioners (Cassia County)
@@ -66,7 +58,7 @@ URL:https://www.cassia.gov/media/public-notices/NoticeofMeetings2026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:4f1c3f4576db@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council Meeting (City of Burley)
@@ -75,7 +67,7 @@ URL:https://www.burleyidaho.org/175/City-Council
 END:VEVENT
 BEGIN:VEVENT
 UID:c7fd123b8044@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270111T160000Z
 DTEND:20270111T170000Z
 SUMMARY:Board of County Commissioners (Cassia County)
@@ -84,7 +76,7 @@ URL:https://www.cassia.gov/media/public-notices/NoticeofMeetings2026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:b20e88424252@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council Meeting (City of Burley)
@@ -93,7 +85,7 @@ URL:https://www.burleyidaho.org/175/City-Council
 END:VEVENT
 BEGIN:VEVENT
 UID:58c24913bdc7@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270125T160000Z
 DTEND:20270125T170000Z
 SUMMARY:Board of County Commissioners (Cassia County)
@@ -102,7 +94,7 @@ URL:https://www.cassia.gov/media/public-notices/NoticeofMeetings2026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:8a9cd127de92@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270126T230000Z
 DTEND:20270127T000000Z
 SUMMARY:Library Board of Trustees (Burley Public Library)
@@ -111,7 +103,7 @@ URL:https://bplibrary.org/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:f0b5b726ae64@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270201T160000Z
 DTEND:20270201T170000Z
 SUMMARY:Board of County Commissioners (Cassia County)
@@ -120,11 +112,20 @@ URL:https://www.cassia.gov/media/public-notices/NoticeofMeetings2026.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:c48300808461@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council Meeting (City of Burley)
 LOCATION:Burley City Hall\, 1401 Overland Avenue
 URL:https://www.burleyidaho.org/175/City-Council
+END:VEVENT
+BEGIN:VEVENT
+UID:d96b19e83312@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20270208T160000Z
+DTEND:20270208T170000Z
+SUMMARY:Board of County Commissioners (Cassia County)
+LOCATION:Commission Chambers\, Room 206\, 1459 Overland Avenue\, Burley
+URL:https://www.cassia.gov/media/public-notices/NoticeofMeetings2026.pdf
 END:VEVENT
 END:VCALENDAR

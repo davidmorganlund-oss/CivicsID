@@ -4,28 +4,56 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:a95b0d9cc446:new</id>
+    <title>New meeting: Board of County Commissioners Meeting (2027-02-08 09:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/events/18449/"/>
+    <summary>Valley County · 2027-02-08 09:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:df326729839b:new</id>
+    <title>New meeting: Snowmobile Advisory Committee (2027-01-14 19:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/events/18768/"/>
+    <summary>Valley County · 2027-01-14 19:00 (MT) · Valley County Lake Fork Office, 48 E. Lake Fork Road, McCall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:0904329db80a:agenda</id>
+    <title>Agenda posted: Regular City Council Meeting (2026-12-17 17:30)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12172026-494?html=true"/>
+    <summary>City of McCall · 2026-12-17 17:30 (MT) · Community Room, 218 Park Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:595e3718d0d8:agenda</id>
+    <title>Agenda posted: Parks &amp; Recreation Advisory Committee (2026-12-16 16:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12162026-493?html=true"/>
+    <summary>City of McCall · 2026-12-16 16:00 (MT) · Hershberger Room, 218 Park Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:89c37422627b:new</id>
+    <title>New meeting: Snowmobile Advisory Committee (2026-12-10 19:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/events/18773/"/>
+    <summary>Valley County · 2026-12-10 19:00 (MT) · Valley County Lake Fork Office, 48 E. Lake Fork Road, McCall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:89c37422627b:agenda</id>
+    <title>Agenda posted: Snowmobile Advisory Committee (2026-12-10 19:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/meetingfiles/18773/agendas/f7379e01f20d416cad737b867f42fa64.docx"/>
+    <summary>Valley County · 2026-12-10 19:00 (MT) · Valley County Lake Fork Office, 48 E. Lake Fork Road, McCall</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:12d19a44a684:agenda</id>
     <title>Agenda posted: Special City Council Meeting (2026-12-10 09:00)</title>
     <updated>2026-12-09T12:00:00Z</updated>
     <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12102026-492?html=true"/>
     <summary>City of McCall · 2026-12-10 09:00 (MT) · Legion Hall, 216 E PARK ST</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:41dc7e1bb412:new</id>
-    <title>New meeting: Notice of Special Commissioners' Meeting (2026-12-09 12:00)</title>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <link href="https://www.valleycountyid.gov/events/18742/"/>
-    <summary>Valley County · 2026-12-09 12:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:41dc7e1bb412:agenda</id>
-    <title>Agenda posted: Notice of Special Commissioners' Meeting (2026-12-09 12:00)</title>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <link href="https://www.valleycountyid.gov/meetingfiles/18742/agendas/b3d8479fab6240efab39c4fed37e90f1.pdf"/>
-    <summary>Valley County · 2026-12-09 12:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:e61c5dfdd49c:agenda</id>
@@ -47,13 +75,6 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://www.valleycountyid.gov/events/18448/"/>
     <summary>Valley County · 2027-02-01 09:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:c3cc9159fb9c:agenda</id>
-    <title>Agenda posted: Golf Course Advisory Committee (2026-12-09 16:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_12092026-489?html=true"/>
-    <summary>City of McCall · 2026-12-09 16:00 (MT) · McCall Golf Club / Banyans on the Green, 925 Fairway Dr</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:2990f3277967:new</id>

@@ -4,21 +4,35 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
-    <id>tag:civicsid.org,2026:05407f76d064:new</id>
-    <title>New meeting: 2026 - December Regular Meeting Agenda (2026-12-09)</title>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <link href="https://www.cityofhazelton.com/AgendaCenter"/>
-    <summary>City of Hazelton · 2026-12-09 (MT) · On the agenda: Jerome County Sheriff’s Office (JCSO) Deputy Report; Camille Barigar with the Jerome 20/20 to talk to the Council about the proposed Medical Clinic in Hazelton; Approval of the purchase of the building (451 Main St.) and real property lots known as</summary>
+    <id>tag:civicsid.org,2026:2d3df1ebdf75:new</id>
+    <title>New meeting: Commissioners Meeting (2026-12-15)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter"/>
+    <summary>Jerome County · 2026-12-15 (MT)</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:05407f76d064:agenda</id>
-    <title>Agenda posted: 2026 - December Regular Meeting Agenda (2026-12-09)</title>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <link href="https://www.cityofhazelton.com/AgendaCenter/ViewFile/Agenda/_12092026-52"/>
-    <summary>City of Hazelton · 2026-12-09 (MT) · On the agenda: Jerome County Sheriff’s Office (JCSO) Deputy Report; Camille Barigar with the Jerome 20/20 to talk to the Council about the proposed Medical Clinic in Hazelton; Approval of the purchase of the building (451 Main St.) and real property lots known as</summary>
+    <id>tag:civicsid.org,2026:2d3df1ebdf75:agenda</id>
+    <title>Agenda posted: Commissioners Meeting (2026-12-15)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter/ViewFile/Agenda/_12152026-1738"/>
+    <summary>Jerome County · 2026-12-15 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4d66ef5f74ac:new</id>
+    <title>New meeting: Commissioners Meeting (2026-12-14)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter"/>
+    <summary>Jerome County · 2026-12-14 (MT) · On the agenda: Marty Luhr, Brandon Buckway – Airport Weekly Meeting, Hangar Lease Contract; Brent Culbertson – Maintenance Monthly Report; Kathy Cline – Real Property Taxes Discussion</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4d66ef5f74ac:agenda</id>
+    <title>Agenda posted: Commissioners Meeting (2026-12-14)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter/ViewFile/Agenda/_12142026-1737"/>
+    <summary>Jerome County · 2026-12-14 (MT) · On the agenda: Marty Luhr, Brandon Buckway – Airport Weekly Meeting, Hangar Lease Contract; Brent Culbertson – Maintenance Monthly Report; Kathy Cline – Real Property Taxes Discussion</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:190fbf1084a9:new</id>

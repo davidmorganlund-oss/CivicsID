@@ -3,18 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Nez Perce County
 BEGIN:VEVENT
-UID:1b5968294eee@civicsid
-DTSTAMP:20261210T013151Z
-DTSTART:20261210T013000Z
-DTEND:20261210T023000Z
-SUMMARY:Planning & Zoning Commission Meeting (City of Lewiston)
-LOCATION:Bell Building - Second Floor Conference Room\, 215 D Street\, Lewi
- ston
-URL:https://lewistonid.portal.civicclerk.com/event/981/overview
-END:VEVENT
-BEGIN:VEVENT
 UID:34ae9f527e81@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261210T200000Z
 DTEND:20261210T210000Z
 SUMMARY:Disability Advisory Commission Meeting (City of Lewiston)
@@ -23,7 +13,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/910/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:2acbc6671ad7@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261214T213000Z
 DTEND:20261214T223000Z
 SUMMARY:County Commissioners agenda meeting (Nez Perce County)
@@ -34,7 +24,7 @@ URL:https://www.co.nezperce.id.us/Elected-Officials/Commissioners/Commissio
 END:VEVENT
 BEGIN:VEVENT
 UID:a94e5010cd0c@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:City Council Regular Meeting (City of Lewiston)
@@ -43,7 +33,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/897/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:39f8ac3d2cd0@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:Board of Trustees Meeting (Lewiston Independent School District 1)
@@ -53,7 +43,7 @@ URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
 END:VEVENT
 BEGIN:VEVENT
 UID:1f48612283a7@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261217T013000Z
 DTEND:20261217T023000Z
 SUMMARY:Library Board of Trustees Meeting (City of Lewiston)
@@ -62,7 +52,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/922/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:66c9e098c022@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261221T213000Z
 DTEND:20261221T223000Z
 SUMMARY:County Commissioners agenda meeting (Nez Perce County)
@@ -73,7 +63,7 @@ URL:https://www.co.nezperce.id.us/Elected-Officials/Commissioners/Commissio
 END:VEVENT
 BEGIN:VEVENT
 UID:089ff98b31a4@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261224T000000Z
 DTEND:20261224T010000Z
 SUMMARY:CANCELLED: Cemetery and Urban Forestry Advisory Commission Meeting 
@@ -84,7 +74,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:0df89e58ee57@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261224T013000Z
 DTEND:20261224T023000Z
 SUMMARY:Planning & Zoning Commission Meeting (City of Lewiston)
@@ -94,7 +84,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/993/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:115fb0d33864@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261228T213000Z
 DTEND:20261228T223000Z
 SUMMARY:County Commissioners agenda meeting (Nez Perce County)
@@ -105,7 +95,7 @@ URL:https://www.co.nezperce.id.us/Elected-Officials/Commissioners/Commissio
 END:VEVENT
 BEGIN:VEVENT
 UID:cfde57de3202@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261229T020000Z
 DTEND:20261229T030000Z
 SUMMARY:City Council Regular Meeting (City of Lewiston)
@@ -114,7 +104,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/886/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:396c2c6c802e@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261229T020000Z
 DTEND:20261229T030000Z
 SUMMARY:Board of Trustees Meeting (Lewiston Independent School District 1)
@@ -124,7 +114,7 @@ URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
 END:VEVENT
 BEGIN:VEVENT
 UID:1f0847dbe6c6@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270104T213000Z
 DTEND:20270104T223000Z
 SUMMARY:County Commissioners agenda meeting (Nez Perce County)
@@ -135,7 +125,7 @@ URL:https://www.co.nezperce.id.us/Elected-Officials/Commissioners/Commissio
 END:VEVENT
 BEGIN:VEVENT
 UID:41d550ef7d47@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270104T230000Z
 DTEND:20270105T000000Z
 SUMMARY:City Council Work Session (City of Lewiston)
@@ -145,7 +135,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/2056/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:72c6d2ed108b@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270107T180000Z
 DTEND:20270107T190000Z
 SUMMARY:Historic Preservation Commission Meeting (City of Lewiston)
@@ -154,7 +144,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/970/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a85aea5d6a5c@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270111T213000Z
 DTEND:20270111T223000Z
 SUMMARY:County Commissioners agenda meeting (Nez Perce County)
@@ -165,7 +155,7 @@ URL:https://www.co.nezperce.id.us/Elected-Officials/Commissioners/Commissio
 END:VEVENT
 BEGIN:VEVENT
 UID:23bc23643aa5@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:City Council Regular Meeting (City of Lewiston)
@@ -174,7 +164,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/898/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:7b2a5e84703a@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Board of Trustees Meeting (Lewiston Independent School District 1)
@@ -184,7 +174,7 @@ URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
 END:VEVENT
 BEGIN:VEVENT
 UID:9fbd983bc895@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270112T200000Z
 DTEND:20270112T210000Z
 SUMMARY:Urban Renewal Agency Meeting (City of Lewiston)
@@ -193,7 +183,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/958/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:eb5340e1d489@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270114T013000Z
 DTEND:20270114T023000Z
 SUMMARY:Planning & Zoning Commission Meeting (City of Lewiston)
@@ -203,7 +193,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/982/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0ea665c64331@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270125T213000Z
 DTEND:20270125T223000Z
 SUMMARY:County Commissioners agenda meeting (Nez Perce County)
@@ -214,7 +204,7 @@ URL:https://www.co.nezperce.id.us/Elected-Officials/Commissioners/Commissio
 END:VEVENT
 BEGIN:VEVENT
 UID:aebae0c83edc@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270126T020000Z
 DTEND:20270126T030000Z
 SUMMARY:Board of Trustees Meeting (Lewiston Independent School District 1)
@@ -224,7 +214,7 @@ URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
 END:VEVENT
 BEGIN:VEVENT
 UID:eab01e36ad1a@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270128T013000Z
 DTEND:20270128T023000Z
 SUMMARY:Planning & Zoning Commission Meeting (City of Lewiston)
@@ -234,7 +224,7 @@ URL:https://lewistonid.portal.civicclerk.com/event/994/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e31800c71075@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270201T213000Z
 DTEND:20270201T223000Z
 SUMMARY:County Commissioners agenda meeting (Nez Perce County)
@@ -245,12 +235,42 @@ URL:https://www.co.nezperce.id.us/Elected-Officials/Commissioners/Commissio
 END:VEVENT
 BEGIN:VEVENT
 UID:b45ccd4ca0f2@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270201T230000Z
 DTEND:20270202T000000Z
 SUMMARY:City Council Work Session (City of Lewiston)
 LOCATION:Bell Building - Second Floor Conference Room -\, 215 D Street\, Le
  wiston
 URL:https://lewistonid.portal.civicclerk.com/event/2057/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:a65a18414837@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20270208T213000Z
+DTEND:20270208T223000Z
+SUMMARY:County Commissioners agenda meeting (Nez Perce County)
+LOCATION:Confluence Room\, 1st Floor\, New Courthouse\, 1230 Main Street\, 
+ Lewiston
+URL:https://www.co.nezperce.id.us/Elected-Officials/Commissioners/Commissio
+ ner-Agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:f504ca07b8d1@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20270209T020000Z
+DTEND:20270209T030000Z
+SUMMARY:City Council Regular Meeting (City of Lewiston)
+LOCATION:Lewiston City Library\, 411 D Street\, Lewiston
+URL:https://lewistonid.portal.civicclerk.com/event/2073/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:d8545c5a7336@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20270209T020000Z
+DTEND:20270209T030000Z
+SUMMARY:Board of Trustees Meeting (Lewiston Independent School District 1)
+LOCATION:
+URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
+ =36031908
 END:VEVENT
 END:VCALENDAR

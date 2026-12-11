@@ -3,18 +3,18 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Payette County
 BEGIN:VEVENT
-UID:5b7130dc5077@civicsid
-DTSTAMP:20261210T013151Z
-DTSTART:20261214T160000Z
-DTEND:20261214T170000Z
-SUMMARY:Commissioners Meeting (Payette County)
+UID:e94d251e9403@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20261215T000000Z
+DTEND:20261215T010000Z
+SUMMARY:Regular Meeting (Fruitland School District 373)
 LOCATION:
-URL:https://www.payettecounty.org/calendar/eventdetail/14057/-/commissioner
- s-meeting
+URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
+ =36031635
 END:VEVENT
 BEGIN:VEVENT
 UID:aa6b1925fd9b@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261215T013000Z
 DTEND:20261215T023000Z
 SUMMARY:Regular Meeting of the Board of Trustees (Payette Joint School Dist
@@ -25,7 +25,7 @@ URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
 END:VEVENT
 BEGIN:VEVENT
 UID:af9454665a6b@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:City Council Meeting (City of Fruitland)
@@ -34,7 +34,7 @@ URL:https://www.fruitland.org/council-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:c4ca863b3344@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261222T003000Z
 DTEND:20261222T013000Z
 SUMMARY:City Council Meeting (City of Payette)
@@ -43,7 +43,7 @@ URL:https://cityofpayette.com/government
 END:VEVENT
 BEGIN:VEVENT
 UID:e633233d96ff@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20261229T020000Z
 DTEND:20261229T030000Z
 SUMMARY:City Council Meeting (City of Fruitland)
@@ -52,7 +52,7 @@ URL:https://www.fruitland.org/council-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:81441aeaed5c@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270105T003000Z
 DTEND:20270105T013000Z
 SUMMARY:City Council Meeting (City of Payette)
@@ -61,7 +61,7 @@ URL:https://cityofpayette.com/government
 END:VEVENT
 BEGIN:VEVENT
 UID:f973f00acb06@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:City Council Meeting (City of Fruitland)
@@ -70,7 +70,7 @@ URL:https://www.fruitland.org/council-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:150c481a39ff@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270113T000000Z
 DTEND:20270113T010000Z
 SUMMARY:Library Board of Trustees (Payette Public Library)
@@ -79,7 +79,7 @@ URL:https://payette.lili.org/about-us/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:4547645d59d8@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Planning and Zoning Commission (City of Fruitland)
@@ -88,7 +88,7 @@ URL:https://www.fruitland.org/pz-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:67c6de8ab7f7@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270126T020000Z
 DTEND:20270126T030000Z
 SUMMARY:City Council Meeting (City of Fruitland)
@@ -97,11 +97,20 @@ URL:https://www.fruitland.org/council-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:ddee774b2e2f@civicsid
-DTSTAMP:20261210T013151Z
+DTSTAMP:20261211T042640Z
 DTSTART:20270202T003000Z
 DTEND:20270202T013000Z
 SUMMARY:City Council Meeting (City of Payette)
 LOCATION:Payette City Hall\, 700 Center Avenue
 URL:https://cityofpayette.com/government
+END:VEVENT
+BEGIN:VEVENT
+UID:5ef1cdba1256@civicsid
+DTSTAMP:20261211T042640Z
+DTSTART:20270209T020000Z
+DTEND:20270209T030000Z
+SUMMARY:City Council Meeting (City of Fruitland)
+LOCATION:Fruitland City Hall\, 200 S. Whitley Drive
+URL:https://www.fruitland.org/council-agendas
 END:VEVENT
 END:VCALENDAR

@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:5e38e11b16d9:new</id>
+    <title>New meeting: Caldwell Urban Renewal Agency Meeting (2027-02-08 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://caldwellid.portal.civicclerk.com/event/1044/overview"/>
+    <summary>City of Caldwell · 2027-02-08 18:00 (MT) · Caldwell City Hall Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f8bc056dbfcb:agenda</id>
+    <title>Agenda posted: Caldwell Urban Renewal Agency Meeting (2026-12-14 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://caldwellid.portal.civicclerk.com/event/1042/files"/>
+    <summary>City of Caldwell · 2026-12-14 18:00 (MT) · Caldwell City Hall Council Chambers · On the agenda: URA Executive Director report; URA Treasurer Report; Action Item: Approve amendment to the Schedule of Performance for the TS Development, LLC project at 510 Arthur Street known as The Commons…</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:026a5d98b632:new</id>
     <title>New meeting: Regular Board of Trustees Meeting (2026-12-15 17:15)</title>
@@ -33,13 +47,6 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://caldwellid.portal.civicclerk.com/event/1018/overview"/>
     <summary>City of Caldwell · 2027-02-01 18:00 (MT) · Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:770d4ea59593:new</id>
-    <title>New meeting: Wilder School District Christmas Posada (2026-12-09 17:30)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031881"/>
-    <summary>Wilder School District 133 · 2026-12-09 17:30 (MT)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:92e9e38c4bb2:new</id>

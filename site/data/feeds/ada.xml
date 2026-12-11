@@ -4,49 +4,70 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
-    <id>tag:civicsid.org,2026:3c0f36e4b6c1:new</id>
-    <title>New meeting: Board of County Commissioners: Parks and Waterways Quarterly Staff Meeting CANCELLED (2026-12-09 15:30)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
+    <id>tag:civicsid.org,2026:7ca8446b8da2:new</id>
+    <title>New meeting: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2026-12-15 09:15)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-09 15:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <summary>Ada County · 2026-12-15 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:3c0f36e4b6c1:cancelled</id>
-    <title>Cancelled: Board of County Commissioners: Parks and Waterways Quarterly Staff Meeting CANCELLED (2026-12-09 15:30)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
+    <id>tag:civicsid.org,2026:1f741180bf72:new</id>
+    <title>New meeting: Board of County Commissioners: Open Business Meeting (2026-12-15 09:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-09 15:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <summary>Ada County · 2026-12-15 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:418e7c9e3285:new</id>
-    <title>New meeting: Board of County Commissioners: Operations Quarterly Staff Meeting CANCELLED (2026-12-09 14:30)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-09 14:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <id>tag:civicsid.org,2026:fc8f3c3c209c:new</id>
+    <title>New meeting: Board of Trustees: Regular Board Meeting (2026-12-14 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.boiseschools.org/boardmeetingnotice"/>
+    <summary>Boise School District · 2026-12-14 18:00 (MT) · District Service Center 8169 W Victory Rd Boise, Idaho</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:418e7c9e3285:cancelled</id>
-    <title>Cancelled: Board of County Commissioners: Operations Quarterly Staff Meeting CANCELLED (2026-12-09 14:30)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-09 14:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <id>tag:civicsid.org,2026:fc8f3c3c209c:agenda</id>
+    <title>Agenda posted: Board of Trustees: Regular Board Meeting (2026-12-14 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36030877&amp;MID=7144"/>
+    <summary>Boise School District · 2026-12-14 18:00 (MT) · District Service Center 8169 W Victory Rd Boise, Idaho</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:d7edeeeaa9d3:new</id>
-    <title>New meeting: Board of County Commissioners: Juvenile Services Quarterly Staff Meeting CANCELLED (2026-12-09 13:30)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
+    <id>tag:civicsid.org,2026:3069f1f215a1:new</id>
+    <title>New meeting: Board of County Commissioners: Central District Health Open House Regarding Rat Mitigation - BoiseREMOVED (2026-12-10 18:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-09 13:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <summary>Ada County · 2026-12-10 18:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:d7edeeeaa9d3:cancelled</id>
-    <title>Cancelled: Board of County Commissioners: Juvenile Services Quarterly Staff Meeting CANCELLED (2026-12-09 13:30)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
+    <id>tag:civicsid.org,2026:4e567357181b:new</id>
+    <title>New meeting: Board of County Commissioners: Weed, Pest and Mosquito Quarterly Staff Meeting CANCELLED (2026-12-10 14:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-09 13:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <summary>Ada County · 2026-12-10 14:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4e567357181b:cancelled</id>
+    <title>Cancelled: Board of County Commissioners: Weed, Pest and Mosquito Quarterly Staff Meeting CANCELLED (2026-12-10 14:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-10 14:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:732331dc0377:new</id>
+    <title>New meeting: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-10 10:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-10 10:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:732331dc0377:cancelled</id>
+    <title>Cancelled: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-10 10:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-10 10:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:7900001e3bab:cancelled</id>
@@ -208,41 +229,6 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/"/>
     <summary>City of Boise · 2027-02-01 15:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:0cdbd7db89eb:agenda</id>
-    <title>Agenda posted: Board of County Commissioners: Public Hearing (2026-12-09 18:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-09-26_Public_Hearing_with_Staff_Links.pdf&amp;puid=null"/>
-    <summary>Ada County · 2026-12-09 18:00 (MT) · 1st Floor Public Hearing Room, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: An Accessory Use application to convert the existing single -family dwelling into a secondary dwelling/accessory structure in order to…; The Vacation of the southern 5-foot half of a 10-foot-wide public utilities, property drainage, and pressurized irrigation easement for Lot…; A Variance application to exceed the maximum 20 percent lot coverage allowed for a Rural Residence in the Rural Urban Transition (RUT)…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:02948dd49dcb:agenda</id>
-    <title>Agenda posted: Library Board of Trustees (2026-12-09 11:30)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=0e72c3b1-86d0-4eb7-b491-d97cab4151e4&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-09 11:30 (MT) · Library! at Hillcrest - Butte Room, 5246 W. Overland Rd · On the agenda: Payment of Bills and Payroll; Financial Reports; Friends of the Boise Public Library</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:0cdbd7db89eb:new</id>
-    <title>New meeting: Board of County Commissioners: Public Hearing (2026-12-09 18:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-09-26_Public_Hearing_with_Staff_Links.pdf&amp;puid=null"/>
-    <summary>Ada County · 2026-12-09 18:00 (MT) · 1st Floor Public Hearing Room, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: An Accessory Use application to convert the existing single -family dwelling into a secondary dwelling/accessory structure in order to…; The Vacation of the southern 5-foot half of a 10-foot-wide public utilities, property drainage, and pressurized irrigation easement for Lot…; A Variance application to exceed the maximum 20 percent lot coverage allowed for a Rural Residence in the Rural Urban Transition (RUT)…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:88ddbb36e971:agenda</id>
-    <title>Agenda posted: Design Review Commission (2026-12-09 18:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=f07cbb52-39b9-4bd8-b93d-b89802bf8983&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-09 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:48bef26b9e88:agenda</id>
-    <title>Agenda posted: Design Review Commission Work Session (2026-12-09 17:45)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=9722f064-35f4-4195-ab17-59dd4d7d874c&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-09 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:7271b1197296:new</id>

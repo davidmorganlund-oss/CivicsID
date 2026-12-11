@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:3a2396c17422:new</id>
+    <title>New meeting: General Services/ Public Works (2027-02-08 12:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://cdalibrary.libcal.com/event/17666911"/>
+    <summary>City of Coeur d'Alene · 2027-02-08 12:00 (PT) · Community Room (Room 116)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:2565dfd8aec7:agenda</id>
+    <title>Agenda posted: BOCC: Human Resources (2026-12-17 10:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12172026-6201"/>
+    <summary>Kootenai County · 2026-12-17 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:2565dfd8aec7:cancelled</id>
+    <title>Cancelled: BOCC: Human Resources (2026-12-17 10:00)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=4971"/>
+    <summary>Kootenai County · 2026-12-17 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:4f7b373fea72:new</id>
     <title>New meeting: Public Safety Commission (2026-12-15 13:30)</title>
@@ -19,13 +40,6 @@
     <updated>2026-12-09T12:00:00Z</updated>
     <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=779869"/>
     <summary>City of Hayden · 2026-12-10 11:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Government Way Properties - Review Photos</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:45ae975830ea:new</id>
-    <title>New meeting: Executive Session of the LJSD Board of Trustees (2026-12-09 18:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/2129?meeting=781444"/>
-    <summary>Lakeland Joint School District 272 · 2026-12-09 18:00 (PT) · Administrative Offices, 15506 N. Washington St.</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:3da13e3d3288:new</id>
@@ -105,32 +119,11 @@
     <summary>City of Hayden · 2026-12-10 16:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Veterans Day Ceremony After Action Review; Friday Night Frights Report; Memorial Day Ceremony Planning</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:e3631b8e103b:new</id>
-    <title>New meeting: Arts Commission Meeting (2026-12-09 15:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=775546"/>
-    <summary>City of Hayden · 2026-12-09 15:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Arts Commission Banner; Schedule; Northern Journey's Article</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:728d0b344148:agenda</id>
-    <title>Agenda posted: BOE: Board of Equalization (2026-12-09 11:10)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5198"/>
-    <summary>Kootenai County · 2026-12-09 11:10 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:4ae104a48012:agenda</id>
     <title>Agenda posted: Parks &amp; Waterways Advisory Board (2026-12-10 09:00)</title>
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12102026-6188"/>
     <summary>Kootenai County · 2026-12-10 09:00 (PT) · Search &amp; Rescue Building, 10865 N Ramsey Rd · On the agenda: IDAHO STATE PARKS WATERWAYS IMPROVEMENT FUND GRANT APPLICATION PRESENTATIONS; BUREAU OF LAND MANAGEMENT-BLACKWELL ISLAND CHANNEL MARKER REPLACEMENT-JONATHAN STEIN; KOOTENAI COUNTY PARKS &amp; WATERWAYS-UPPER TWIN BOAT LAUNCH RENOVATION-NICK SNYDER</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:91ce7249a186:agenda</id>
-    <title>Agenda posted: Airport Advisory Board Meeting (2026-12-09 17:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12092026-6187"/>
-    <summary>Kootenai County · 2026-12-09 17:00 (PT) · CDA Airport - 10375 Sensor Ave · On the agenda: Request by Fighter Town LLC to modify the Minimum Standards to include a new section permitting Limited FBO facilities; Call for Conflicts of Interest; Staff Reports/Updates</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:d6f5a0c6f260:new</id>

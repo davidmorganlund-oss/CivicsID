@@ -4,7 +4,20 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-09T18:31:51-07:00</updated>
+  <updated>2026-12-10T21:26:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicsid.org,2026:623b39fb6a92:new</id>
+    <title>New meeting: Clark County BOCC December Agenda (2026-12-14)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.clark-co.id.gov/AgendaCenter"/>
+    <summary>Clark County · 2026-12-14 (MT) · Commissioners' Chambers, 224 W. Main Street, Dubois</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:623b39fb6a92:agenda</id>
+    <title>Agenda posted: Clark County BOCC December Agenda (2026-12-14)</title>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <link href="https://www.clark-co.id.gov/AgendaCenter/ViewFile/Agenda/_12142026-34"/>
+    <summary>Clark County · 2026-12-14 (MT) · Commissioners' Chambers, 224 W. Main Street, Dubois</summary>
+  </entry>
 </feed>
