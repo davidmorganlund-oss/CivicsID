@@ -4,7 +4,7 @@ PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Shoshone County
 BEGIN:VEVENT
 UID:65084176153e@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261216T173000Z
 DTEND:20261216T183000Z
 SUMMARY:Commissioners Regular Business Meeting (Shoshone County)
@@ -13,7 +13,7 @@ URL:https://shoshonecounty.id.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:88f1e53d2e5e@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261223T013000Z
 DTEND:20261223T023000Z
 SUMMARY:Planning and Zoning Commission (City of Osburn)
@@ -22,7 +22,7 @@ URL:https://www.cityofosburn.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:539f339efa04@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261223T173000Z
 DTEND:20261223T183000Z
 SUMMARY:Commissioners Regular Business Meeting (Shoshone County)
@@ -31,7 +31,7 @@ URL:https://shoshonecounty.id.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:6d2f23a34c2f@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261230T173000Z
 DTEND:20261230T183000Z
 SUMMARY:Commissioners Regular Business Meeting (Shoshone County)
@@ -40,7 +40,7 @@ URL:https://shoshonecounty.id.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:70ee12f7af63@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270106T173000Z
 DTEND:20270106T183000Z
 SUMMARY:Commissioners Regular Business Meeting (Shoshone County)
@@ -49,7 +49,7 @@ URL:https://shoshonecounty.id.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d49a40c50ba@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Library Board of Trustees (Kellogg Public Library)
 LOCATION:Kellogg Public Library
@@ -57,7 +57,7 @@ URL:https://kellogg.lili.org/board-meeting-schedule-2026-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:b8e615d6ad6f@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270113T013000Z
 DTEND:20270113T023000Z
 SUMMARY:City Council Meeting (City of Osburn)
@@ -66,7 +66,7 @@ URL:https://www.cityofosburn.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:d608e7a9fa21@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270113T173000Z
 DTEND:20270113T183000Z
 SUMMARY:Commissioners Regular Business Meeting (Shoshone County)
@@ -75,7 +75,7 @@ URL:https://shoshonecounty.id.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:8898f7940718@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270120T173000Z
 DTEND:20270120T183000Z
 SUMMARY:Commissioners Regular Business Meeting (Shoshone County)
@@ -84,7 +84,7 @@ URL:https://shoshonecounty.id.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:2db608f764a9@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270127T013000Z
 DTEND:20270127T023000Z
 SUMMARY:Planning and Zoning Commission (City of Osburn)
@@ -93,7 +93,7 @@ URL:https://www.cityofosburn.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:28b33ecd17bf@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270127T173000Z
 DTEND:20270127T183000Z
 SUMMARY:Commissioners Regular Business Meeting (Shoshone County)
@@ -102,11 +102,28 @@ URL:https://shoshonecounty.id.gov/commissioners/
 END:VEVENT
 BEGIN:VEVENT
 UID:fd99d8a1501c@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270203T173000Z
 DTEND:20270203T183000Z
 SUMMARY:Commissioners Regular Business Meeting (Shoshone County)
 LOCATION:Commissioners Conference Room\, 700 Bank Street\, Wallace
 URL:https://shoshonecounty.id.gov/commissioners/
+END:VEVENT
+BEGIN:VEVENT
+UID:2cc9bf0ea96b@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART;VALUE=DATE:20270209
+SUMMARY:Library Board of Trustees (Kellogg Public Library)
+LOCATION:Kellogg Public Library
+URL:https://kellogg.lili.org/board-meeting-schedule-2026-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:e6acd1fc1303@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20270210T013000Z
+DTEND:20270210T023000Z
+SUMMARY:City Council Meeting (City of Osburn)
+LOCATION:Osburn City Hall
+URL:https://www.cityofosburn.org/
 END:VEVENT
 END:VCALENDAR

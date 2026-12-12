@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-10T21:26:40-07:00</updated>
+  <updated>2026-12-11T21:13:44-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:727c225987b5:new</id>
+    <title>New meeting: Planning Commission (2027-02-09 17:30)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://cdalibrary.libcal.com/event/17667325"/>
+    <summary>City of Coeur d'Alene · 2027-02-09 17:30 (PT) · Community Room (Room 116)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f1821dbe900f:new</id>
+    <title>New meeting: Planning &amp; Zoning Commission Meeting (2027-02-09 17:30)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.postfalls.gov/Calendar.aspx?EID=796"/>
+    <summary>City of Post Falls · 2027-02-09 17:30 (PT) · City Council Chambers, 408 N. Spokane Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:30733be2e0f6:new</id>
+    <title>New meeting: North Idaho Fair Advisory Board Meeting (2027-02-09 17:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5561"/>
+    <summary>Kootenai County · 2027-02-09 17:00 (PT) · Kootenai County Fairgrounds, Stampede Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:fbaae4d1c454:new</id>
+    <title>New meeting: BOCC: Business Meeting (2027-02-09 14:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5288"/>
+    <summary>Kootenai County · 2027-02-09 14:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:220c6cc2bcf7:new</id>
+    <title>New meeting: BOCC: Status Update (2027-02-09 10:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5340"/>
+    <summary>Kootenai County · 2027-02-09 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:9ca935420138:agenda</id>
+    <title>Agenda posted: BOCC: Hardship Hearing (2026-12-15 15:30)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12152026-6203"/>
+    <summary>Kootenai County · 2026-12-15 15:30 (PT) · 451 N Government Way · On the agenda: Hardship Hearing 2026-01; Decisions / Direction (Open Meeting - Action); Swearing in of Participants in Attendance</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ea0267ee13ed:agenda</id>
+    <title>Agenda posted: BOCC: Business Meeting (2026-12-15 14:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12152026-6202"/>
+    <summary>Kootenai County · 2026-12-15 14:00 (PT) · 451 Government Way · On the agenda: Board Approval Request: Kootenai County Regional Forensic Signage / Coroner; Solid Waste Account Assignment for Collection / Chapman Financial Services / Solid Waste; Board Approval Request</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:3a2396c17422:new</id>
     <title>New meeting: General Services/ Public Works (2027-02-08 12:00)</title>
@@ -35,13 +84,6 @@
     <summary>City of Hayden · 2026-12-15 13:30 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Update on Fiscal Year 2027 Law Enforcement Contract with Kootenai County Sheriff; Approval of the 2027 Public Safety Commission Meeting Calendar; Election of Chair and Vice-Chair</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:4b6c594a7fa7:new</id>
-    <title>New meeting: Historic Preservation Commission Meeting (2026-12-10 11:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=779869"/>
-    <summary>City of Hayden · 2026-12-10 11:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Government Way Properties - Review Photos</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:3da13e3d3288:new</id>
     <title>New meeting: BOCC: Business Meeting (2026-12-30 14:00)</title>
     <updated>2026-12-07T12:00:00Z</updated>
@@ -60,7 +102,7 @@
     <title>New meeting: BOCC: Hardship Hearing (2026-12-15 15:30)</title>
     <updated>2026-12-07T12:00:00Z</updated>
     <link href="https://www.kcgov.us/Calendar.aspx?EID=5643"/>
-    <summary>Kootenai County · 2026-12-15 15:30 (PT) · 451 N Government Way</summary>
+    <summary>Kootenai County · 2026-12-15 15:30 (PT) · 451 N Government Way · On the agenda: Hardship Hearing 2026-01; Decisions / Direction (Open Meeting - Action); Swearing in of Participants in Attendance</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:01714e905145:new</id>
@@ -110,20 +152,6 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.kcgov.us/Calendar.aspx?EID=5339"/>
     <summary>Kootenai County · 2027-02-02 10:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:dde191f10727:new</id>
-    <title>New meeting: Veterans Commission Meeting (2026-12-10 16:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=781175"/>
-    <summary>City of Hayden · 2026-12-10 16:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Veterans Day Ceremony After Action Review; Friday Night Frights Report; Memorial Day Ceremony Planning</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:4ae104a48012:agenda</id>
-    <title>Agenda posted: Parks &amp; Waterways Advisory Board (2026-12-10 09:00)</title>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12102026-6188"/>
-    <summary>Kootenai County · 2026-12-10 09:00 (PT) · Search &amp; Rescue Building, 10865 N Ramsey Rd · On the agenda: IDAHO STATE PARKS WATERWAYS IMPROVEMENT FUND GRANT APPLICATION PRESENTATIONS; BUREAU OF LAND MANAGEMENT-BLACKWELL ISLAND CHANNEL MARKER REPLACEMENT-JONATHAN STEIN; KOOTENAI COUNTY PARKS &amp; WATERWAYS-UPPER TWIN BOAT LAUNCH RENOVATION-NICK SNYDER</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:d6f5a0c6f260:new</id>
@@ -194,13 +222,6 @@
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://cdalibrary.libcal.com/event/17666995"/>
     <summary>City of Coeur d'Alene · 2027-01-25 12:00 (PT) · Community Room (Room 116)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:5a942a94baa7:agenda</id>
-    <title>Agenda posted: Planning &amp; Zoning Commission - Public Hearing (2026-12-10 18:00)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12102026-6180"/>
-    <summary>Kootenai County · 2026-12-10 18:00 (PT) · 451 Government Way</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:9858faee498b:new</id>

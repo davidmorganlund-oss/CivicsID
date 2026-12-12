@@ -3,17 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Twin Falls County
 BEGIN:VEVENT
-UID:ff2abb967641@civicsid
-DTSTAMP:20261211T042640Z
-DTSTART:20261211T000000Z
-DTEND:20261211T010000Z
-SUMMARY:Library Board of Trustees (Twin Falls Public Library)
-LOCATION:Twin Falls Public Library
-URL:https://www.twinfallspubliclibrary.org/libraryboard/
-END:VEVENT
-BEGIN:VEVENT
 UID:5178f0493b7b@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:Board of County Commissioners (Twin Falls County)
 LOCATION:Twin Falls County Commissioners\, 630 Addison Ave W.\, Twin Falls
@@ -21,7 +12,7 @@ URL:https://twinfallscounty.org/commissioners/agenda/
 END:VEVENT
 BEGIN:VEVENT
 UID:8d02311391a3@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261214T210000Z
 DTEND:20261214T220000Z
 SUMMARY:Historic Preservation Commission - Special Meeting (City of Twin Fa
@@ -31,7 +22,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/7055/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a3dd94910d0b@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261215T000000Z
 DTEND:20261215T010000Z
 SUMMARY:City Council Meeting (City of Twin Falls)
@@ -40,7 +31,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6198/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:3841975cba18@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261215T013000Z
 DTEND:20261215T023000Z
 SUMMARY:City Council Meeting (City of Buhl)
@@ -49,7 +40,7 @@ URL:https://www.cityofbuhl.us/council-meeting-documents.html
 END:VEVENT
 BEGIN:VEVENT
 UID:5c41a04caf76@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:Board of Trustees Regular Meeting (Twin Falls School District 411)
@@ -58,7 +49,7 @@ URL:https://www.tfsd.org/page/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:1645d2467549@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261215T160000Z
 DTEND:20261215T170000Z
 SUMMARY:Board of County Commissioners (Twin Falls County)
@@ -67,7 +58,7 @@ URL:https://twinfallscounty.org/commissioners/agenda/
 END:VEVENT
 BEGIN:VEVENT
 UID:0e841bdb7b9e@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261216T010000Z
 DTEND:20261216T020000Z
 SUMMARY:Planning and Zoning Commission Meeting (City of Twin Falls)
@@ -76,7 +67,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6057/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5c5e8eba7390@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:Planning and Zoning Commission (City of Buhl)
 LOCATION:Buhl Council Chambers\, 203 Broadway Ave. N.
@@ -84,7 +75,7 @@ URL:https://www.cityofbuhl.us/planning--zoning-commission-meetings.html
 END:VEVENT
 BEGIN:VEVENT
 UID:9b105d6f48ae@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261216T223000Z
 DTEND:20261216T233000Z
 SUMMARY:Health Plan Trustee (City of Twin Falls)
@@ -93,7 +84,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6949/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:07c005929462@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20261221
 SUMMARY:City Council Meeting (City of Hollister)
 LOCATION:Hollister City Hall
@@ -101,7 +92,7 @@ URL:https://hollisteridaho.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:66ab44e8f558@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261221T190000Z
 DTEND:20261221T200000Z
 SUMMARY:Urban Renewal Agency (City of Twin Falls)
@@ -110,7 +101,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6156/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9516de7d2614@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261222T000000Z
 DTEND:20261222T010000Z
 SUMMARY:City Council Meeting (City of Twin Falls)
@@ -119,7 +110,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6770/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:14770262f637@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261223T010000Z
 DTEND:20261223T020000Z
 SUMMARY:City Council Meeting (City of Kimberly)
@@ -128,7 +119,7 @@ URL:https://www.cityofkimberly.org/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:3c145af2ff5b@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261229T000000Z
 DTEND:20261229T010000Z
 SUMMARY:City Council Meeting (City of Twin Falls)
@@ -137,7 +128,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6408/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:afbc860c0a94@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261229T013000Z
 DTEND:20261229T023000Z
 SUMMARY:City Council Work Session (City of Buhl)
@@ -146,7 +137,7 @@ URL:https://www.cityofbuhl.us/council-meeting-documents.html
 END:VEVENT
 BEGIN:VEVENT
 UID:c32a90903729@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:City Council Meeting (City of Hollister)
 LOCATION:Hollister City Hall
@@ -154,7 +145,7 @@ URL:https://hollisteridaho.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:06f9df460355@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270105T000000Z
 DTEND:20270105T010000Z
 SUMMARY:City Council Meeting (City of Twin Falls)
@@ -163,7 +154,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6772/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6701172897c9@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:Library Board of Trustees (Hansen Community Library)
@@ -172,7 +163,7 @@ URL:https://hansen.lili.org/about-us/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:a1aa39bf1c57@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270105T190000Z
 DTEND:20270105T200000Z
 SUMMARY:Public Art Commission (City of Twin Falls)
@@ -181,7 +172,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6959/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:540c99a1545e@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270112T000000Z
 DTEND:20270112T010000Z
 SUMMARY:City Council Meeting (City of Twin Falls)
@@ -190,7 +181,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6773/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c4019044da7b@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270112T013000Z
 DTEND:20270112T023000Z
 SUMMARY:City Council Meeting (City of Buhl)
@@ -199,7 +190,7 @@ URL:https://www.cityofbuhl.us/council-meeting-documents.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fb5149bb01e8@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Board of Trustees Organizational/Annual Meeting (Twin Falls School 
@@ -209,7 +200,7 @@ URL:https://www.tfsd.org/page/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:aeabcd32f702@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270112T183000Z
 DTEND:20270112T193000Z
 SUMMARY:Parks and Recreation Commission Meeting (City of Twin Falls)
@@ -218,7 +209,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6971/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:33d5e1002991@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:City Council Meeting (City of Kimberly)
@@ -227,7 +218,7 @@ URL:https://www.cityofkimberly.org/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:1945c93fcdd3@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Council Meeting (City of Castleford)
@@ -236,7 +227,7 @@ URL:https://www.cityofcastleford.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:25caa6751f1d@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270115T000000Z
 DTEND:20270115T010000Z
 SUMMARY:Library Board of Trustees (Twin Falls Public Library)
@@ -244,17 +235,17 @@ LOCATION:Twin Falls Public Library
 URL:https://www.twinfallspubliclibrary.org/libraryboard/
 END:VEVENT
 BEGIN:VEVENT
-UID:b58dd2333216@civicsid
-DTSTAMP:20261211T042640Z
+UID:66d8b08c331e@civicsid
+DTSTAMP:20261212T041344Z
 DTSTART:20270119T190000Z
 DTEND:20270119T200000Z
 SUMMARY:Urban Renewal Agency (City of Twin Falls)
-LOCATION:
-URL:https://twinfallsid.portal.civicclerk.com/event/6157/overview
+LOCATION:203 Main Ave E \, Council Chambers\, Twin Falls
+URL:https://twinfallsid.portal.civicclerk.com/event/7148/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f08b067c8f2f@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:Planning and Zoning Commission (City of Buhl)
 LOCATION:Buhl Council Chambers\, 203 Broadway Ave. N.
@@ -262,7 +253,7 @@ URL:https://www.cityofbuhl.us/planning--zoning-commission-meetings.html
 END:VEVENT
 BEGIN:VEVENT
 UID:969df521484b@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270120T223000Z
 DTEND:20270120T233000Z
 SUMMARY:Health Plan Trustee (City of Twin Falls)
@@ -271,7 +262,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/7042/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:56e48bc12af0@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270126T000000Z
 DTEND:20270126T010000Z
 SUMMARY:City Council Meeting (City of Twin Falls)
@@ -280,7 +271,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6204/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:58a3c997ee62@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
 SUMMARY:City Council Work Session (City of Buhl)
@@ -289,7 +280,7 @@ URL:https://www.cityofbuhl.us/council-meeting-documents.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8736a8903a84@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270127T010000Z
 DTEND:20270127T020000Z
 SUMMARY:City Council Meeting (City of Kimberly)
@@ -298,7 +289,7 @@ URL:https://www.cityofkimberly.org/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:04a0045720db@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270128T000000Z
 DTEND:20270128T010000Z
 SUMMARY:Board of Trustees Work Session (Twin Falls School District 411)
@@ -307,7 +298,7 @@ URL:https://www.tfsd.org/page/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:37ec82c841dc@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:City Council Meeting (City of Hollister)
 LOCATION:Hollister City Hall
@@ -315,7 +306,7 @@ URL:https://hollisteridaho.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:3206ac92807b@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270202T000000Z
 DTEND:20270202T010000Z
 SUMMARY:City Council Meeting (City of Twin Falls)
@@ -324,7 +315,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/7056/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b958528df1d8@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:Library Board of Trustees (Hansen Community Library)
@@ -333,7 +324,7 @@ URL:https://hansen.lili.org/about-us/board-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:939961218995@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270202T183000Z
 DTEND:20270202T193000Z
 SUMMARY:Airport Advisory Board (City of Twin Falls)
@@ -342,7 +333,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/7135/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:08ebe31c1dbc@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270202T183000Z
 DTEND:20270202T193000Z
 SUMMARY:February 2\, 2027 Airport Advisory Board (City of Twin Falls)
@@ -351,7 +342,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/7125/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:344fc7168afc@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270202T190000Z
 DTEND:20270202T200000Z
 SUMMARY:Public Art Commission (City of Twin Falls)
@@ -360,7 +351,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/6960/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:2f8cb8e90aad@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270202T214000Z
 DTEND:20270202T224000Z
 SUMMARY:Test (City of Twin Falls)
@@ -369,7 +360,7 @@ URL:https://twinfallsid.portal.civicclerk.com/event/7124/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:37e410a7affa@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270209T000000Z
 DTEND:20270209T010000Z
 SUMMARY:City Council Meeting (City of Twin Falls)
@@ -378,11 +369,38 @@ URL:https://twinfallsid.portal.civicclerk.com/event/7057/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:bc0316c8776b@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270209T013000Z
 DTEND:20270209T023000Z
 SUMMARY:City Council Meeting (City of Buhl)
 LOCATION:Buhl City Hall\, 203 Broadway Ave. N.
 URL:https://www.cityofbuhl.us/council-meeting-documents.html
+END:VEVENT
+BEGIN:VEVENT
+UID:7417b93f990b@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20270209T183000Z
+DTEND:20270209T193000Z
+SUMMARY:Parks and Recreation Commission Meeting (City of Twin Falls)
+LOCATION:
+URL:https://twinfallsid.portal.civicclerk.com/event/6972/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd6c954e084@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20270210T010000Z
+DTEND:20270210T020000Z
+SUMMARY:City Council Meeting (City of Kimberly)
+LOCATION:Kimberly City Hall\, 242 Highway 30 E.
+URL:https://www.cityofkimberly.org/AgendaCenter
+END:VEVENT
+BEGIN:VEVENT
+UID:72cc5ed57264@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20270210T020000Z
+DTEND:20270210T030000Z
+SUMMARY:City Council Meeting (City of Castleford)
+LOCATION:Castleford City Hall\, 300 Main Street
+URL:https://www.cityofcastleford.com/
 END:VEVENT
 END:VCALENDAR

@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-10T21:26:40-07:00</updated>
+  <updated>2026-12-11T21:13:44-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:fd2116ac07d6:agenda</id>
+    <title>Agenda posted: County Commissioner Meeting (2026-12-14 09:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.jcgov.us/AgendaCenter/ViewFile/Agenda/_12142026-536"/>
+    <summary>Jefferson County · 2026-12-14 09:00 (MT) · Annex Meeting Room, 210 Courthouse Way, Suite 240 · On the agenda: Approve purchase of unit heater for main shop; Discuss and consider authorizing the County Surveyor to survey the county-owned parcel at 2470 E 2100 N, Hamer Townsite; Update Weekly discussion with the Planning &amp; Zoning Administrator to receive updates on the upcoming Planning &amp; Zoning Commission schedule…</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:3b96776f3f1b:new</id>
     <title>New meeting: County Commissioner Meeting (2027-02-08 09:00)</title>

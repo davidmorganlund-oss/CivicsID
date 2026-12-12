@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-10T21:26:40-07:00</updated>
+  <updated>2026-12-11T21:13:44-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:be047e9fd056:new</id>
+    <title>New meeting: Weed Advisory Board Meeting (2027-02-09 19:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/Calendar.aspx?EID=1605"/>
+    <summary>Washington County · 2027-02-09 19:00 (MT) · 1118 E. Court Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:67892d877179:new</id>
     <title>New meeting: Washington County Commissioners (2027-02-08 08:45)</title>

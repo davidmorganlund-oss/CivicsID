@@ -3,28 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Teton County
 BEGIN:VEVENT
-UID:54ebb136085a@civicsid
-DTSTAMP:20261211T042640Z
-DTSTART:20261210T220000Z
-DTEND:20261211T000000Z
-SUMMARY:Waterways Recreation Committee (Teton County)
-LOCATION:Commissioner's Meeting Room\, 150 Courthouse Dr\, 1st Floor\, Drig
- gs ID
-URL:https://www.tetoncountyidaho.gov/government/boards/waterways_recreation
- _advisory_committee/agendas_minutes.php
-END:VEVENT
-BEGIN:VEVENT
-UID:9a1ebe1ae2d6@civicsid
-DTSTAMP:20261211T042640Z
-DTSTART:20261211T190000Z
-DTEND:20261211T210000Z
-SUMMARY:Special Board of County Commissioners Meeting (Teton County)
-LOCATION:150 Courthouse Dr\, Driggs ID
-URL:https://pub-tetoncounty.escribemeetings.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:e5a9b40e2d67@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261214T160000Z
 DTEND:20261214T170000Z
 SUMMARY:Board of County Commissioners (Teton County)
@@ -34,7 +14,7 @@ URL:https://pub-tetoncounty.escribemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:404541ef63ca@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:City Council Meeting (City of Driggs)
 LOCATION:Driggs City Council Chambers\, 60 South Main Street
@@ -42,7 +22,7 @@ URL:https://driggsidaho.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ed14bf8f12c9@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261222T160000Z
 DTEND:20261222T170000Z
 SUMMARY:Board of County Commissioners (Teton County)
@@ -52,7 +32,7 @@ URL:https://pub-tetoncounty.escribemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:fde17f12149d@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261224T010000Z
 DTEND:20261224T020000Z
 SUMMARY:City Council Meeting (City of Victor)
@@ -61,7 +41,7 @@ URL:https://victoridaho.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:11efaadea556@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261228T160000Z
 DTEND:20261228T170000Z
 SUMMARY:Board of County Commissioners (Teton County)
@@ -71,7 +51,7 @@ URL:https://pub-tetoncounty.escribemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:295959006d0e@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:City Council Meeting (City of Driggs)
 LOCATION:Driggs City Council Chambers\, 60 South Main Street
@@ -79,7 +59,7 @@ URL:https://driggsidaho.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:e6138682cb85@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270111T160000Z
 DTEND:20270111T170000Z
 SUMMARY:Board of County Commissioners (Teton County)
@@ -89,7 +69,7 @@ URL:https://pub-tetoncounty.escribemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:638353bc8cc0@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:City Council Meeting (City of Tetonia)
 LOCATION:Tetonia City Offices
@@ -97,7 +77,7 @@ URL:https://www.tetoniaidaho.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:53084a457c9f@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270114T010000Z
 DTEND:20270114T020000Z
 SUMMARY:City Council Meeting (City of Victor)
@@ -106,7 +86,7 @@ URL:https://victoridaho.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:0c04a3b2d327@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:City Council Meeting (City of Driggs)
 LOCATION:Driggs City Council Chambers\, 60 South Main Street
@@ -114,7 +94,7 @@ URL:https://driggsidaho.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:8b95d2f5c888@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270125T160000Z
 DTEND:20270125T170000Z
 SUMMARY:Board of County Commissioners (Teton County)
@@ -124,7 +104,7 @@ URL:https://pub-tetoncounty.escribemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:33c53d36a8e9@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270126T160000Z
 DTEND:20270126T170000Z
 SUMMARY:Board of County Commissioners (Teton County)
@@ -134,7 +114,7 @@ URL:https://pub-tetoncounty.escribemeetings.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:4da46f010d10@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270128T010000Z
 DTEND:20270128T020000Z
 SUMMARY:City Council Meeting (City of Victor)
@@ -143,7 +123,7 @@ URL:https://victoridaho.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:69c4a39a95af@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:City Council Meeting (City of Driggs)
 LOCATION:Driggs City Council Chambers\, 60 South Main Street
@@ -151,12 +131,20 @@ URL:https://driggsidaho.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ffbac035421d@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270208T160000Z
 DTEND:20270208T170000Z
 SUMMARY:Board of County Commissioners (Teton County)
 LOCATION:Commissioners' meeting room\, first floor of the Courthouse\, 150 
  Courthouse Drive\, Driggs
 URL:https://pub-tetoncounty.escribemeetings.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:65de73a6f892@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART;VALUE=DATE:20270209
+SUMMARY:City Council Meeting (City of Tetonia)
+LOCATION:Tetonia City Offices
+URL:https://www.tetoniaidaho.com/
 END:VEVENT
 END:VCALENDAR

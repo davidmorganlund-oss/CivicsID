@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-10T21:26:40-07:00</updated>
+  <updated>2026-12-11T21:13:44-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:7417b93f990b:new</id>
+    <title>New meeting: Parks and Recreation Commission Meeting (2027-02-09 11:30)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6972/overview"/>
+    <summary>City of Twin Falls · 2027-02-09 11:30 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:0e841bdb7b9e:agenda</id>
+    <title>Agenda posted: Planning and Zoning Commission Meeting (2026-12-15 18:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6057/files"/>
+    <summary>City of Twin Falls · 2026-12-15 18:00 (MT) · 203 Main Ave East, Twin Falls · On the agenda: Request to approve a Preliminary Plat for R2M Investments LLC Subdvision, consisting of thirteen (13) residential lots on 3 (+/-) acres…; January 6, 2027 - Work Session</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:8d02311391a3:agenda</id>
+    <title>Agenda posted: Historic Preservation Commission - Special Meeting (2026-12-14 14:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/7055/files"/>
+    <summary>City of Twin Falls · 2026-12-14 14:00 (MT) · 203 Main Ave East, Twin Falls · On the agenda: Request for a Certificate of Appropriateness for new construction of an office/warehouse building on property located at 217 Wall Ave c/o…; Time Capsule Discussion; 2027 Calendar for meetings</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:37e410a7affa:new</id>
     <title>New meeting: City Council Meeting (2027-02-08 17:00)</title>
@@ -95,7 +116,7 @@
     <title>New meeting: Historic Preservation Commission - Special Meeting (2026-12-14 14:00)</title>
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://twinfallsid.portal.civicclerk.com/event/7055/overview"/>
-    <summary>City of Twin Falls · 2026-12-14 14:00 (MT) · 203 Main Ave East, Twin Falls</summary>
+    <summary>City of Twin Falls · 2026-12-14 14:00 (MT) · 203 Main Ave East, Twin Falls · On the agenda: Request for a Certificate of Appropriateness for new construction of an office/warehouse building on property located at 217 Wall Ave c/o…; Time Capsule Discussion; 2027 Calendar for meetings</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:969df521484b:new</id>
@@ -105,10 +126,10 @@
     <summary>City of Twin Falls · 2027-01-20 15:30 (MT) · 203 Main Ave E, Room 303, Twin Falls</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:b58dd2333216:new</id>
+    <id>tag:civicsid.org,2026:66d8b08c331e:new</id>
     <title>New meeting: Urban Renewal Agency (2027-01-19 12:00)</title>
     <updated>2026-11-20T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/6157/overview"/>
-    <summary>City of Twin Falls · 2027-01-19 12:00 (MT)</summary>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/7148/overview"/>
+    <summary>City of Twin Falls · 2027-01-19 12:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
   </entry>
 </feed>

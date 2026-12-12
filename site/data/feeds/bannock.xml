@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-10T21:26:40-07:00</updated>
+  <updated>2026-12-11T21:13:44-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:af3ee33bd45a:new</id>
+    <title>New meeting: Pocatello Regional Airport Commission Meeting (2027-02-09 11:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.pocatello.gov/Calendar.aspx?EID=9536"/>
+    <summary>City of Pocatello · 2027-02-09 11:00 (MT) · Airport Conference Room, 1950 Airport Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:1d79e3ba8098:agenda</id>
+    <title>Agenda posted: City Council Clarification Meeting (2026-12-17 17:30)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.pocatello.gov/AgendaCenter/ViewFile/Agenda/_12172026-1980"/>
+    <summary>City of Pocatello · 2026-12-17 17:30 (MT) · Council Chambers, 911 N 7th Ave · On the agenda: business days’ advance notice at sbeebe@pocatello.gov; 208.234.6248; or 5815 South 5th Avenue, Pocatello, Idaho. Advance notification…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:636de132fd23:new</id>
+    <title>New meeting: Special City Council Meeting (2026-12-17 16:00)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://www.pocatello.gov/Calendar.aspx?EID=11147"/>
+    <summary>City of Pocatello · 2026-12-17 16:00 (MT) · Paradice Conference Room, 911 N 7th Ave</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:9e9ebc021a2f:new</id>
+    <title>New meeting: Regular Board Meeting (2026-12-15 17:30)</title>
+    <updated>2026-12-11T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031884"/>
+    <summary>Pocatello/Chubbuck School District 25 · 2026-12-15 17:30 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:2546315ff784:new</id>
     <title>New meeting: Human Relations Advisory Committee Meeting (2027-02-08 17:30)</title>
@@ -38,7 +66,7 @@
     <id>tag:civicsid.org,2026:d48b1aedf6dd:new</id>
     <title>New meeting: Bannock County Commissioners’ – Meeting (2026-12-15 10:00)</title>
     <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://www.bannockcounty.gov/event/bannock-county-commissioners-meeting-action-items-5/"/>
+    <link href="https://www.bannockcounty.gov/event/meeting-15dec-2026/"/>
     <summary>Bannock County · 2026-12-15 10:00 (MT) · Bannock County Courthouse, room 119</summary>
   </entry>
   <entry>
@@ -98,13 +126,6 @@
     <summary>City of Pocatello · 2027-02-02 18:30 (MT) · Council Chambers, 911 N 7th Ave</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:f344bb1cdc07:agenda</id>
-    <title>Agenda posted: City Council Work Session (2026-12-10 09:00)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://www.pocatello.gov/AgendaCenter/ViewFile/Agenda/_12102026-1977?html=true"/>
-    <summary>City of Pocatello · 2026-12-10 09:00 (MT) · Council Chambers, 911 N 7th Ave</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:d23ecd4a8486:new</id>
     <title>New meeting: Animal Shelter Advisory Board Meeting (2027-01-27 12:00)</title>
     <updated>2026-11-28T12:00:00Z</updated>
@@ -159,13 +180,6 @@
     <updated>2026-11-21T12:00:00Z</updated>
     <link href="https://www.bannockcounty.gov/event/bannock-county-commissioners-work-session-and-claims-meeting-action-items-4/"/>
     <summary>Bannock County · 2026-12-17 09:00 (MT) · Bannock County Courthouse, room 119</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:98b48e8478e0:new</id>
-    <title>New meeting: Bannock County Commissioners’ Work Session and Claims Meeting (2026-12-10 09:00)</title>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <link href="https://www.bannockcounty.gov/event/work-session-10dec-2026/"/>
-    <summary>Bannock County · 2026-12-10 09:00 (MT) · Bannock County Courthouse, room 119</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:8034f5033d95:new</id>

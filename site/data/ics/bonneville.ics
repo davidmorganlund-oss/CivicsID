@@ -3,55 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Bonneville County
 BEGIN:VEVENT
-UID:58627592ea0f@civicsid
-DTSTAMP:20261211T042640Z
-DTSTART:20261210T160000Z
-DTEND:20261210T170000Z
-SUMMARY:Board of Commissioners Regular Meeting (Bonneville County)
-LOCATION:Commissioners Hearing Room\, Bonneville County Courthouse
-URL:https://www.bonnevillecountyidaho.gov/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:74ab748f354d@civicsid
-DTSTAMP:20261211T042640Z
-DTSTART:20261210T213000Z
-DTEND:20261210T220000Z
-SUMMARY:Information and Technology Services Meeting with BOCC for Administr
- ative Business (Bonneville County)
-LOCATION:Commissioners Hearing Room\, Bonneville County Courthouse
-URL:https://www.bonnevillecountyidaho.gov/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:e15d01b1f355@civicsid
-DTSTAMP:20261211T042640Z
-DTSTART:20261210T233000Z
-DTEND:20261211T003000Z
-SUMMARY:City Council Work Session (City of Ammon)
-LOCATION:Ammon City Hall
-URL:https://cityofammon.us/government/meetings/
-END:VEVENT
-BEGIN:VEVENT
-UID:4a9952412aba@civicsid
-DTSTAMP:20261211T042640Z
-DTSTART:20261211T013000Z
-DTEND:20261211T033000Z
-SUMMARY:Urban Renewal Plan for the Skyline Broadway Urban Renewal Project (
- Bonneville County)
-LOCATION:TBD
-URL:https://www.bonnevillecountyidaho.gov/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:e66e75df2a8f@civicsid
-DTSTAMP:20261211T042640Z
-DTSTART:20261211T013000Z
-DTEND:20261211T023000Z
-SUMMARY:City Council Meeting (City of Idaho Falls)
-LOCATION:Council Chambers
-URL:https://www.idahofallsidaho.gov/Calendar.aspx?EID=4103
-END:VEVENT
-BEGIN:VEVENT
 UID:8f28a05a4a29@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261211T170000Z
 DTEND:20261211T180000Z
 SUMMARY:BOCC Quarterly Meeting with Board of Guardians (Bonneville County)
@@ -60,7 +13,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3f8170f251d4@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261214T220000Z
 DTEND:20261214T230000Z
 SUMMARY:City Council Work Session (City of Idaho Falls)
@@ -69,7 +22,7 @@ URL:https://www.idahofallsidaho.gov/Calendar.aspx?EID=4082
 END:VEVENT
 BEGIN:VEVENT
 UID:d672cb7d0fe0@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261215T160000Z
 DTEND:20261215T170000Z
 SUMMARY:Board of Commissioners Regular Meeting (Bonneville County)
@@ -78,7 +31,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:aee81078f3d5@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261215T170000Z
 DTEND:20261215T183000Z
 SUMMARY:Board of Commissioner Public Works Meeting (Bonneville County)
@@ -86,8 +39,27 @@ LOCATION:Commissioners Hearing Room\, Bonneville County Courthouse
 URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
+UID:4be8d8ea8682@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20261215T230000Z
+DTEND:20261216T000000Z
+SUMMARY:Special Board Meeting (Idaho Falls School District 91)
+LOCATION:
+URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
+ =36032118
+END:VEVENT
+BEGIN:VEVENT
+UID:a4cbb5dffb90@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20261216T160000Z
+DTEND:20261216T170000Z
+SUMMARY:Board of Commissioners Regular Meeting (Bonneville County)
+LOCATION:Commissioners Hearing Room\, Bonneville County Courthouse
+URL:https://www.bonnevillecountyidaho.gov/calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:c5e442b5a66b@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261216T170000Z
 DTEND:20261216T173000Z
 SUMMARY:Board of Commissioners - Assessor's Office Reporting (Bonneville Co
@@ -97,7 +69,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:90bb6e9f52d9@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261216T173000Z
 DTEND:20261216T183000Z
 SUMMARY:Sheriff Office Update for BOCC (Bonneville County)
@@ -106,7 +78,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:9e054a82c2f4@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261216T203000Z
 DTEND:20261216T223000Z
 SUMMARY:Board of Commissioners Planning & Zoning Meeting (Bonneville County
@@ -116,7 +88,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:6fa207246b1e@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261217T170000Z
 DTEND:20261217T173000Z
 SUMMARY:Board of Commissioners - Treasurer's Office Reporting (Bonneville C
@@ -126,7 +98,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:ce35e71aa307@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261217T173000Z
 DTEND:20261217T180000Z
 SUMMARY:CIO Update for BOCC (Bonneville County)
@@ -135,7 +107,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:39e2ee704997@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261217T203000Z
 DTEND:20261217T223000Z
 SUMMARY:County Conversations with a Commissioner (Bonneville County)
@@ -144,7 +116,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:5fd766cdcd33@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261218T010000Z
 DTEND:20261218T020000Z
 SUMMARY:City Council Meeting (City of Ammon)
@@ -153,7 +125,7 @@ URL:https://cityofammon.us/government/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:2859b3e03d95@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261218T013000Z
 DTEND:20261218T023000Z
 SUMMARY:City Council Meeting (City of Idaho Falls)
@@ -162,7 +134,7 @@ URL:https://www.idahofallsidaho.gov/Calendar.aspx?EID=4104
 END:VEVENT
 BEGIN:VEVENT
 UID:11c790457a3e@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261222T170000Z
 DTEND:20261222T183000Z
 SUMMARY:Board of Commissioner Public Works Meeting (Bonneville County)
@@ -171,7 +143,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:90dfd0726d9d@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270105T170000Z
 DTEND:20270105T183000Z
 SUMMARY:Board of Commissioner Regular Meeting with Public Works (Bonneville
@@ -181,7 +153,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:4a1f8ee4d288@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:Planning Commission (City of Ammon)
@@ -190,7 +162,7 @@ URL:https://cityofammon.us/government/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:42ca76197119@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270107T173000Z
 DTEND:20270107T180000Z
 SUMMARY:CIO Update for BOCC (Bonneville County)
@@ -199,7 +171,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:3472ee688716@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270108T010000Z
 DTEND:20270108T020000Z
 SUMMARY:City Council Meeting (City of Ammon)
@@ -208,7 +180,7 @@ URL:https://cityofammon.us/government/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:cc1ed86ba6bc@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270111T190000Z
 DTEND:20270111T200000Z
 SUMMARY:Oath of Office for Bonneville County Elected Officials (Bonneville 
@@ -218,7 +190,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:105cc6e91a26@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270112T170000Z
 DTEND:20270112T183000Z
 SUMMARY:Board of Commissioner Regular Meeting with Public Works (Bonneville
@@ -228,7 +200,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:629dbf9b75b6@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270114T203000Z
 DTEND:20270114T223000Z
 SUMMARY:County Conversations with a Commissioner (Bonneville County)
@@ -237,7 +209,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:1e066687b429@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270114T233000Z
 DTEND:20270115T003000Z
 SUMMARY:City Council Work Session (City of Ammon)
@@ -246,7 +218,7 @@ URL:https://cityofammon.us/government/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:c08da582f930@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270119T170000Z
 DTEND:20270119T183000Z
 SUMMARY:Board of Commissioner Regular Meeting with Public Works (Bonneville
@@ -256,7 +228,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:016cf7a885c7@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270121T173000Z
 DTEND:20270121T180000Z
 SUMMARY:CIO Update for BOCC (Bonneville County)
@@ -265,7 +237,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:b42fc7668e7d@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270121T203000Z
 DTEND:20270121T223000Z
 SUMMARY:County Conversations with a Commissioner (Bonneville County)
@@ -274,7 +246,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:074deae4591c@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270122T010000Z
 DTEND:20270122T020000Z
 SUMMARY:City Council Meeting (City of Ammon)
@@ -283,7 +255,7 @@ URL:https://cityofammon.us/government/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:c02e4a9c3afc@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270202T170000Z
 DTEND:20270202T183000Z
 SUMMARY:Board of Commissioner Regular Meeting with Public Works (Bonneville
@@ -293,7 +265,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:7c1fe7bc3a80@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270204T020000Z
 DTEND:20270204T030000Z
 SUMMARY:Planning Commission (City of Ammon)
@@ -302,7 +274,7 @@ URL:https://cityofammon.us/government/meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:a7b5d06bce8d@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270204T173000Z
 DTEND:20270204T180000Z
 SUMMARY:CIO Update for BOCC (Bonneville County)
@@ -311,7 +283,7 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:adca098202b8@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270204T203000Z
 DTEND:20270204T223000Z
 SUMMARY:County Conversations with a Commissioner (Bonneville County)
@@ -320,11 +292,21 @@ URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:460fe293a64c@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270205T010000Z
 DTEND:20270205T020000Z
 SUMMARY:City Council Meeting (City of Ammon)
 LOCATION:Council Chambers\, Ammon City Hall
 URL:https://cityofammon.us/government/meetings/
+END:VEVENT
+BEGIN:VEVENT
+UID:af6ac7a21813@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20270209T170000Z
+DTEND:20270209T183000Z
+SUMMARY:Board of Commissioner Regular Meeting with Public Works (Bonneville
+  County)
+LOCATION:Commissioners Hearing Room\, Bonneville County Courthouse
+URL:https://www.bonnevillecountyidaho.gov/calendar
 END:VEVENT
 END:VCALENDAR

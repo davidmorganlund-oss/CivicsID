@@ -3,8 +3,19 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Gem County
 BEGIN:VEVENT
+UID:71efa984e367@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20261214T153000Z
+DTEND:20261214T163000Z
+SUMMARY:Board of County Commissioners (Gem County)
+LOCATION:Commissioners Meeting Room\, Gem County Courthouse\, 415 E. Main S
+ t\, Emmett
+URL:https://www.gemcounty.org/12-14%20%26%2015-26%20Commissioner%20Agenda.p
+ df
+END:VEVENT
+BEGIN:VEVENT
 UID:896a673325e6@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261215T010000Z
 DTEND:20261215T020000Z
 SUMMARY:Regular Board Meeting (Emmett Independent School District 221)
@@ -13,8 +24,19 @@ URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
  =36030867
 END:VEVENT
 BEGIN:VEVENT
+UID:53dea4e434c2@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20261215T153000Z
+DTEND:20261215T163000Z
+SUMMARY:Board of County Commissioners (Gem County)
+LOCATION:Commissioners Meeting Room\, Gem County Courthouse\, 415 E. Main S
+ t\, Emmett
+URL:https://www.gemcounty.org/12-14%20%26%2015-26%20Commissioner%20Agenda.p
+ df
+END:VEVENT
+BEGIN:VEVENT
 UID:1d0d61e59902@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20261223T003000Z
 DTEND:20261223T013000Z
 SUMMARY:City Council Regular Meeting (City of Emmett)
@@ -23,7 +45,7 @@ URL:https://www.cityofemmett.org/meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:b7815c6f9dff@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270113T003000Z
 DTEND:20270113T013000Z
 SUMMARY:City Council Regular Meeting (City of Emmett)
@@ -32,9 +54,18 @@ URL:https://www.cityofemmett.org/meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:1da25f2b89f8@civicsid
-DTSTAMP:20261211T042640Z
+DTSTAMP:20261212T041344Z
 DTSTART:20270127T003000Z
 DTEND:20270127T013000Z
+SUMMARY:City Council Regular Meeting (City of Emmett)
+LOCATION:City Council Room\, 501 E. Main Street\, Emmett
+URL:https://www.cityofemmett.org/meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:4b85cbb4164e@civicsid
+DTSTAMP:20261212T041344Z
+DTSTART:20270210T003000Z
+DTEND:20270210T013000Z
 SUMMARY:City Council Regular Meeting (City of Emmett)
 LOCATION:City Council Room\, 501 E. Main Street\, Emmett
 URL:https://www.cityofemmett.org/meeting
