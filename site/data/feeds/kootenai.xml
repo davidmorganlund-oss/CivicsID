@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-11T21:13:44-07:00</updated>
+  <updated>2026-12-12T19:57:52-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:d08ae7206f69:new</id>
+    <title>New meeting: Airport Advisory Board Meeting (2027-02-10 17:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5485"/>
+    <summary>Kootenai County · 2027-02-10 17:00 (PT) · CDA Airport - 10375 Sensor Ave</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:9222938da661:new</id>
+    <title>New meeting: BOE: Board of Equalization (2027-02-10 11:10)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5461"/>
+    <summary>Kootenai County · 2027-02-10 11:10 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a3c37b24366b:new</id>
+    <title>New meeting: BOCC: Request for Cancellation of Taxes (2027-02-10 11:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5429"/>
+    <summary>Kootenai County · 2027-02-10 11:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a3c37b24366b:cancelled</id>
+    <title>Cancelled: BOCC: Request for Cancellation of Taxes (2027-02-10 11:00)</title>
+    <updated>2026-12-12T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5429"/>
+    <summary>Kootenai County · 2027-02-10 11:00 (PT) · 451 N Government Way</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:727c225987b5:new</id>
     <title>New meeting: Planning Commission (2027-02-09 17:30)</title>
