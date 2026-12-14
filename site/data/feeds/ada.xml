@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-12T19:57:52-07:00</updated>
+  <updated>2026-12-13T19:29:37-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:12f6671433fc:new</id>
+    <title>New meeting: Design Review Commission (2027-02-10 18:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-02-10 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3253c2442858:new</id>
+    <title>New meeting: Design Review Commission Work Session (2027-02-10 17:45)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-02-10 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:57a66db837de:new</id>
+    <title>New meeting: Development Impact Fee Advisory Committee (2027-02-10 12:00)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-02-10 12:00 (MT) · Boise Depot Meeting Station, 2603 W. Eastover Terrace</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:83b2083ebcf9:new</id>
+    <title>New meeting: Library Board of Trustees (2027-02-10 11:30)</title>
+    <updated>2026-12-13T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-02-10 11:30 (MT) · Library! at Cole and Ustick - Sagebrush Room, 7557 W. Ustick Rd</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:90c5ad962d15:new</id>
     <title>New meeting: City Council Regular Evening Meeting (2027-02-09 18:00)</title>
