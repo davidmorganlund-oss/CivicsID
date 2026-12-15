@@ -2,14 +2,4 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Lewis County
-BEGIN:VEVENT
-UID:7aebbf3a096b@civicsid
-DTSTAMP:20261214T022937Z
-DTSTART;VALUE=DATE:20261214
-SUMMARY:Board of Lewis County Commissioners (Regular Business Meeting) (Lew
- is County)
-LOCATION:Lewis County Courthouse\, 510 Oak St\, Nezperce
-URL:http://www.lewiscountyid.us/Elected-Officials/Commissioners/Meeting-Age
- ndas
-END:VEVENT
 END:VCALENDAR

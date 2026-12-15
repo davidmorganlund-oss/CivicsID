@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-13T19:29:37-07:00</updated>
+  <updated>2026-12-15T01:41:39-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:14996b2662b2:new</id>
+    <title>New meeting: COSSA Regular Board Meeting (2026-12-16 17:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2093?meeting=782980"/>
+    <summary>Canyon-Owyhee School Service Agency · 2026-12-16 17:00 (MT) · Agency Board Room, 109 Penny Lane · On the agenda: Possible Board Action Pending Superintendent Report (Action Item)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:dc6279cce405:new</id>
     <title>New meeting: Nampa Library Board of Trustees Monthly Meeting (2027-02-10 16:00)</title>
@@ -28,34 +35,6 @@
     <summary>Canyon County · 2026-12-15 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items; Public hearing to Consider Repealing and Replacing Chapter 11, Article 2, Section 21 Wilder Rural Fire Protection District Impact Fee of…; Meeting to Consider Matters Related to County Assistance</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:7e40b048f802:new</id>
-    <title>New meeting: Regular Meeting of the Board of Trustees and Executive Session (2026-12-14 19:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031513"/>
-    <summary>Caldwell School District 132 · 2026-12-14 19:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:cdbc6f6765a6:new</id>
-    <title>New meeting: Notus Board of Trustees Regular Meeting (2026-12-14 18:15)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36032032"/>
-    <summary>Notus School District 135 · 2026-12-14 18:15 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:9cc791f9c5ce:new</id>
-    <title>New meeting: Regular Board Meeting (2026-12-14 18:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36030890"/>
-    <summary>Middleton School District 134 · 2026-12-14 18:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:409518a728fe:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-14 12:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-14"/>
-    <summary>Canyon County · 2026-12-14 12:00 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Commissioners attending the COMPASS/VRT Luncheon and Board Meeting</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:5e38e11b16d9:new</id>
     <title>New meeting: Caldwell Urban Renewal Agency Meeting (2027-02-08 18:00)</title>
     <updated>2026-12-10T12:00:00Z</updated>
@@ -63,25 +42,11 @@
     <summary>City of Caldwell · 2027-02-08 18:00 (MT) · Caldwell City Hall Council Chambers</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:f8bc056dbfcb:agenda</id>
-    <title>Agenda posted: Caldwell Urban Renewal Agency Meeting (2026-12-14 18:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://caldwellid.portal.civicclerk.com/event/1042/files"/>
-    <summary>City of Caldwell · 2026-12-14 18:00 (MT) · Caldwell City Hall Council Chambers · On the agenda: URA Executive Director report; URA Treasurer Report; Action Item: Approve amendment to the Schedule of Performance for the TS Development, LLC project at 510 Arthur Street known as The Commons…</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:026a5d98b632:new</id>
     <title>New meeting: Regular Board of Trustees Meeting (2026-12-15 17:15)</title>
     <updated>2026-12-09T12:00:00Z</updated>
     <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031905"/>
     <summary>Nampa School District · 2026-12-15 17:15 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:daa0b8e58498:new</id>
-    <title>New meeting: Regular Meeting of the Board of Trustees (2026-12-14 18:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031881"/>
-    <summary>Wilder School District 133 · 2026-12-14 18:00 (MT)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:2ed8f44e44ac:new</id>

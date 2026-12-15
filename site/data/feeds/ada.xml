@@ -4,8 +4,85 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-13T19:29:37-07:00</updated>
+  <updated>2026-12-15T01:41:39-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:5d0bbf35227a:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-09 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/296/overview"/>
+    <summary>City of Meridian · 2027-02-09 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:eca3b2e1e7e6:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-02 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/295/overview"/>
+    <summary>City of Meridian · 2027-02-02 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:e81ddcd61843:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-26 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/294/overview"/>
+    <summary>City of Meridian · 2027-01-26 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:34e74a448074:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-19 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/293/overview"/>
+    <summary>City of Meridian · 2027-01-19 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4ddf81a92a0c:new</id>
+    <title>New meeting: Kuna Library District Board Meeting (2027-01-19 13:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://kunalibrary.libcal.com/event/18252732"/>
+    <summary>Kuna Library District · 2027-01-19 13:00 (MT) · Kuna Library District, Bald Eagle AND Golden Eagle Meeting Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:6d45cce8b331:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-12 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/292/overview"/>
+    <summary>City of Meridian · 2027-01-12 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ee5a13d236ce:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-05 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/291/overview"/>
+    <summary>City of Meridian · 2027-01-05 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:bd83d9cd1523:new</id>
+    <title>New meeting: City Council Regular Meeting (2026-12-29 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/290/overview"/>
+    <summary>City of Meridian · 2026-12-29 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a686347387e8:new</id>
+    <title>New meeting: City Council Regular Meeting (2026-12-22 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/289/overview"/>
+    <summary>City of Meridian · 2026-12-22 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:53fad0f6b864:new</id>
+    <title>New meeting: City Council Regular Meeting (2026-12-15 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/288/overview"/>
+    <summary>City of Meridian · 2026-12-15 15:00 (MT) · 33 E. Broadway Ave., Meridian · On the agenda: This is a test ordinance</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:53fad0f6b864:agenda</id>
+    <title>Agenda posted: City Council Regular Meeting (2026-12-15 15:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/288/files"/>
+    <summary>City of Meridian · 2026-12-15 15:00 (MT) · 33 E. Broadway Ave., Meridian · On the agenda: This is a test ordinance</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:12f6671433fc:new</id>
     <title>New meeting: Design Review Commission (2027-02-10 18:00)</title>
@@ -112,13 +189,6 @@
     <summary>Ada County · 2026-12-15 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Procurement; Final Ranking and Approval of the Pre-Approved List for Engineering and Environmental; RFQ 27005, Ada County Landfill Pre-Approved List for Professional Engineering and Environmental Consulting Services (Tabled from 11/17/2026)</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:fca1f26c95d3:new</id>
-    <title>New meeting: Regular Board Meeting (2026-12-14 18:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031062"/>
-    <summary>West Ada School District · 2026-12-14 18:00 (MT)</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:7ca8446b8da2:new</id>
     <title>New meeting: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2026-12-15 09:15)</title>
     <updated>2026-12-10T12:00:00Z</updated>
@@ -133,39 +203,11 @@
     <summary>Ada County · 2026-12-15 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Procurement; Final Ranking and Approval of the Pre-Approved List for Engineering and Environmental; RFQ 27005, Ada County Landfill Pre-Approved List for Professional Engineering and Environmental Consulting Services (Tabled from 11/17/2026)</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:fc8f3c3c209c:new</id>
-    <title>New meeting: Board of Trustees: Regular Board Meeting (2026-12-14 18:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.boiseschools.org/boardmeetingnotice"/>
-    <summary>Boise School District · 2026-12-14 18:00 (MT) · District Service Center 8169 W Victory Rd Boise, Idaho</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:fc8f3c3c209c:agenda</id>
-    <title>Agenda posted: Board of Trustees: Regular Board Meeting (2026-12-14 18:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/ViewMeeting.aspx?S=36030877&amp;MID=7144"/>
-    <summary>Boise School District · 2026-12-14 18:00 (MT) · District Service Center 8169 W Victory Rd Boise, Idaho</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:7900001e3bab:cancelled</id>
     <title>Cancelled: City Council Strategic Planning Session (2026-12-15 08:30)</title>
     <updated>2026-12-08T12:00:00Z</updated>
     <link href="https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5485"/>
     <summary>City of Boise · 2026-12-15 08:30 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:98e0355b6398:agenda</id>
-    <title>Agenda posted: Planning and Zoning Commission (2026-12-14 18:00)</title>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=eee31cf9-e9d2-4529-a295-682f31e65ba5&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-14 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:cc48a53b5c6e:agenda</id>
-    <title>Agenda posted: Planning and Zoning Commission Work Session (2026-12-14 17:45)</title>
-    <updated>2026-12-08T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=048d5edb-db4f-48d2-98ed-abd35a487938&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-14 17:45 (MT) · City Hall - 3rd Floor Tablerock Room, 150 N. Capitol Blvd</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:8d018c0fa718:new</id>

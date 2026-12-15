@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-13T19:29:37-07:00</updated>
+  <updated>2026-12-15T01:41:39-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:48a29421bb88:new</id>
+    <title>New meeting: Regular School Board Meeting of the LJSD Board of Trustees (2026-12-16 18:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2129?meeting=782361"/>
+    <summary>Lakeland Joint School District 272 · 2026-12-16 18:00 (PT) · Administrative Offices, 15506 N. Washington St. · On the agenda: D.1. Lakeland High School - FFA District Winner - Creed Speaking; G.2.a. HR Memo; G.2.b. Resignations</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:d0766843cb7c:new</id>
     <title>New meeting: BOCC: Community Development PM (2027-02-11 18:00)</title>

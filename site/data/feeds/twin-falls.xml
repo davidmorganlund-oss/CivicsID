@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-13T19:29:37-07:00</updated>
+  <updated>2026-12-15T01:41:39-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:3c145af2ff5b:cancelled</id>
+    <title>Cancelled: City Council Meeting (2026-12-28 17:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6408/overview"/>
+    <summary>City of Twin Falls · 2026-12-28 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:67dff924169b:new</id>
+    <title>New meeting: Board of County Commissioners (2026-12-17)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
+    <summary>Twin Falls County · 2026-12-17 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; 2. Consideration of the November accounts payables; Report; 4. Consideration of the First Amendment to the CHIF Grant Agreement</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:67dff924169b:agenda</id>
+    <title>Agenda posted: Board of County Commissioners (2026-12-17)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/wp-content/uploads/Thursday-12.17.26.pdf"/>
+    <summary>Twin Falls County · 2026-12-17 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; 2. Consideration of the November accounts payables; Report; 4. Consideration of the First Amendment to the CHIF Grant Agreement</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:9b105d6f48ae:agenda</id>
+    <title>Agenda posted: Health Plan Trustee (2026-12-16 15:30)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6949/files"/>
+    <summary>City of Twin Falls · 2026-12-16 15:30 (MT) · 203 Main Ave E, Twin Falls · On the agenda: Receive and review the Health Plan Trust’s October &amp; November 2026 financial statements and financial condition; Prelimary Audit to submit to the State; Premium Tax approval payment required by the DOI that needs approved by the Trust before payment</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:7417b93f990b:new</id>
     <title>New meeting: Parks and Recreation Commission Meeting (2027-02-09 11:30)</title>
@@ -19,13 +47,6 @@
     <updated>2026-12-11T12:00:00Z</updated>
     <link href="https://twinfallsid.portal.civicclerk.com/event/6057/files"/>
     <summary>City of Twin Falls · 2026-12-15 18:00 (MT) · 203 Main Ave East, Twin Falls · On the agenda: Request to approve a Preliminary Plat for R2M Investments LLC Subdvision, consisting of thirteen (13) residential lots on 3 (+/-) acres…; January 6, 2027 - Work Session</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:8d02311391a3:agenda</id>
-    <title>Agenda posted: Historic Preservation Commission - Special Meeting (2026-12-14 14:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/7055/files"/>
-    <summary>City of Twin Falls · 2026-12-14 14:00 (MT) · 203 Main Ave East, Twin Falls · On the agenda: Request for a Certificate of Appropriateness for new construction of an office/warehouse building on property located at 217 Wall Ave c/o…; Time Capsule Discussion; 2027 Calendar for meetings</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:37e410a7affa:new</id>
@@ -54,27 +75,6 @@
     <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://twinfallscounty.org/wp-content/uploads/Tuesday-12.15.26.pdf"/>
     <summary>Twin Falls County · 2026-12-15 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; minutes; Guardians; 3. Consideration of the appointment of Jess Baithavong to the P&amp;Z Commission</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a3dd94910d0b:agenda</id>
-    <title>Agenda posted: City Council Meeting (2026-12-14 17:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/6198/files"/>
-    <summary>City of Twin Falls · 2026-12-14 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls · On the agenda: A request to reappoint Lindsay Earls as a Library Board Trustee; The 2026 City of Twin Falls Wastewater Treatment Plant Facility Plan will serve as the City’s long-range planning document for wastewater…; Request approval of the yearly contract amendment to the 2024 agreement between the City of Twin Falls and OMI (Jacobs) for operations of…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:5178f0493b7b:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-14)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
-    <summary>Twin Falls County · 2026-12-14 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; Health Initiatives Trust Board; 3. Consideration of proposed Surplus Property Resolution #2026-008; 4. Consideration of proposed Surplus Vehicle Resolution #2026-009</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:5178f0493b7b:agenda</id>
-    <title>Agenda posted: Board of County Commissioners (2026-12-14)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/wp-content/uploads/Monday-12.14.26.pdf"/>
-    <summary>Twin Falls County · 2026-12-14 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; Health Initiatives Trust Board; 3. Consideration of proposed Surplus Property Resolution #2026-008; 4. Consideration of proposed Surplus Vehicle Resolution #2026-009</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:2f8cb8e90aad:new</id>
@@ -110,13 +110,6 @@
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://twinfallsid.portal.civicclerk.com/event/6204/overview"/>
     <summary>City of Twin Falls · 2027-01-25 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:8d02311391a3:new</id>
-    <title>New meeting: Historic Preservation Commission - Special Meeting (2026-12-14 14:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/7055/overview"/>
-    <summary>City of Twin Falls · 2026-12-14 14:00 (MT) · 203 Main Ave East, Twin Falls · On the agenda: Request for a Certificate of Appropriateness for new construction of an office/warehouse building on property located at 217 Wall Ave c/o…; Time Capsule Discussion; 2027 Calendar for meetings</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:969df521484b:new</id>

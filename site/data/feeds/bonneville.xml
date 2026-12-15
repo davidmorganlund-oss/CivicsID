@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-13T19:29:37-07:00</updated>
+  <updated>2026-12-15T01:41:39-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:c1a14b0c2698:new</id>
+    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-17 09:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
+    <summary>Bonneville County · 2026-12-17 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; Tax Charge Corrections; Monies Transfer (ACTION ITEM); Review/Decision on JustFOIA Annual Recurring Services Payment Portal Contract (ACTION ITEM)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:ab754fb55974:new</id>
     <title>New meeting: County Conversations with a Commissioner (2027-02-11 13:30)</title>
@@ -33,13 +40,6 @@
     <updated>2026-12-11T12:00:00Z</updated>
     <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36032118"/>
     <summary>Idaho Falls School District 91 · 2026-12-15 16:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:3f8170f251d4:agenda</id>
-    <title>Agenda posted: City Council Work Session (2026-12-14 15:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://www.idahofallsidaho.gov/AgendaCenter/ViewFile/Agenda/_12142026-2213"/>
-    <summary>City of Idaho Falls · 2026-12-14 15:00 (MT) · Council Chambers · On the agenda: C all to Order &amp; Roll Call; Agenda; Office of the Mayor</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:d672cb7d0fe0:new</id>
@@ -116,7 +116,7 @@
     <title>New meeting: Board of Commissioners Planning &amp; Zoning Meeting (2026-12-16 13:30)</title>
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-16 13:30 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
+    <summary>Bonneville County · 2026-12-16 13:30 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Project 26-2119: Western States Equipment Co. Rezone from C-1 Limited Commercial to the I&amp;M-1 Industrial &amp; Manufacturing Zone; Decision regarding Reasoned Statement of Relevant Criteria and Standards for Zone Map Amendment (rezone) for Western States Equipment Co. from C-1 to I&amp;M-1 Zone (ACTION ITEM); Decision regarding Reasoned Statement of Relevant Criteria and Standards for Zone Map Amendment for Walker Land &amp; Cattle, LLC from A-1 to C-2 Zone (ACTION ITEM); Decision regarding Reasoned Statement of Relevant Criteria and Standards for Zone map Amendment for GP Development from G-1 to RA-1 Zone (ACTION ITEM)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:c08da582f930:new</id>
