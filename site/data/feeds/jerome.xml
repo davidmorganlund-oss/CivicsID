@@ -4,29 +4,8 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-15T22:03:14-07:00</updated>
+  <updated>2026-12-16T13:18:56-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-  <entry>
-    <id>tag:civicsid.org,2026:8776302f36e8:agenda</id>
-    <title>Agenda posted: City Council Meeting (2026-12-15 17:30)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://www.ci.jerome.id.us/AgendaCenter/ViewFile/Agenda/_12152026-803"/>
-    <summary>City of Jerome · 2026-12-15 17:30 (MT) · Jerome Council Chambers, 100 E Avenue A · On the agenda: To consider an Ordinance of the Mayor and City Council of Jerome, Idaho, amending Title 16 of the Jerome Municipal Code, subdivision…; Ordinance 1258, Bill 743 Title 16 Amendments, Introduction – Action Item Consent Agenda – Action item The consent calendar consists of…</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2d3df1ebdf75:new</id>
-    <title>New meeting: Commissioners Meeting (2026-12-15)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.jeromecountyid.us/AgendaCenter"/>
-    <summary>Jerome County · 2026-12-15 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2d3df1ebdf75:agenda</id>
-    <title>Agenda posted: Commissioners Meeting (2026-12-15)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.jeromecountyid.us/AgendaCenter/ViewFile/Agenda/_12152026-1738"/>
-    <summary>Jerome County · 2026-12-15 (MT)</summary>
-  </entry>
   <entry>
     <id>tag:civicsid.org,2026:190fbf1084a9:new</id>
     <title>New meeting: Urban Renewal Agency Meeting (2027-02-04 15:00)</title>
@@ -61,12 +40,5 @@
     <updated>2026-11-17T12:00:00Z</updated>
     <link href="https://www.ci.jerome.id.us/Calendar.aspx?EID=747"/>
     <summary>City of Jerome · 2027-01-05 17:30 (MT) · Jerome Council Chambers, 100 E Avenue A</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:8776302f36e8:new</id>
-    <title>New meeting: City Council Meeting (2026-12-15 17:30)</title>
-    <updated>2026-11-17T12:00:00Z</updated>
-    <link href="https://www.ci.jerome.id.us/Calendar.aspx?EID=794"/>
-    <summary>City of Jerome · 2026-12-15 17:30 (MT) · Jerome Council Chambers, 100 E Avenue A · On the agenda: To consider an Ordinance of the Mayor and City Council of Jerome, Idaho, amending Title 16 of the Jerome Municipal Code, subdivision…; Ordinance 1258, Bill 743 Title 16 Amendments, Introduction – Action Item Consent Agenda – Action item The consent calendar consists of…</summary>
   </entry>
 </feed>

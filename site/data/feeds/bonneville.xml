@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-15T22:03:14-07:00</updated>
+  <updated>2026-12-16T13:18:56-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:c1a14b0c2698:new</id>
@@ -33,20 +33,6 @@
     <updated>2026-12-11T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2026-12-16 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; Tax Charge Corrections; Approve Revisions to Policy 316 Health, Vision, and Dental Insurance (ACTION ITEM); Review/Decision on Equitable Sharing Agreement and Certification (ACTION ITEM)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:4be8d8ea8682:new</id>
-    <title>New meeting: Special Board Meeting (2026-12-15 16:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36032118"/>
-    <summary>Idaho Falls School District 91 · 2026-12-15 16:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:d672cb7d0fe0:new</id>
-    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-15 09:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-15 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; Tax Charge Corrections; Accept Minutes for November 02, 2026 through November 30, 2026; Fair Board Re-Appointment for Sherry Click</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:adca098202b8:new</id>
@@ -173,12 +159,5 @@
     <updated>2026-11-18T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2026-12-16 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:aee81078f3d5:new</id>
-    <title>New meeting: Board of Commissioner Public Works Meeting (2026-12-15 10:00)</title>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-15 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Scotty's Drive In - Scott Lynch - RPA0420013017A; Decision on Authorization of Cancellation of Landfill Fees for RPA0420013017A (ACTION ITEM); Dutch Acres Final Plat and Development Agreement (ACTION ITEM); Discussion and Decision on Seasonal Permit for Vehicles on Winter Closure Roads (ACTION ITEM)</summary>
   </entry>
 </feed>

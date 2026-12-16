@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-15T22:03:14-07:00</updated>
+  <updated>2026-12-16T13:18:56-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:f599d06d1d8c:new</id>
+    <title>New meeting: Board of County Commissioners (2027-01-05 11:00)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2027-01-05"/>
+    <summary>Canyon County · 2027-01-05 11:00 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Public hearing to consider a request from Canyon County Development Services Department for a conditional rezone, Case No. RZ2021-0061…</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:3fdd71dd128d:new</id>
     <title>New meeting: City Council Meeting (2027-01-19 18:00)</title>
@@ -35,25 +42,11 @@
     <summary>Canyon County · 2026-12-17 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items; Meeting with DSD for General Business and to Consider Action Items; Action Item: Consider a Resolution Granting a Property Tax Exemption Pursuant to Idaho Code § 63-602NN</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:a4c3e2569558:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-15 09:30)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-15"/>
-    <summary>Canyon County · 2026-12-15 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items; Public hearing to Consider Repealing and Replacing Chapter 11, Article 2, Section 21 Wilder Rural Fire Protection District Impact Fee of…; Meeting to Consider Matters Related to County Assistance</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:5e38e11b16d9:new</id>
     <title>New meeting: Caldwell Urban Renewal Agency Meeting (2027-02-08 18:00)</title>
     <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://caldwellid.portal.civicclerk.com/event/1044/overview"/>
     <summary>City of Caldwell · 2027-02-08 18:00 (MT) · Caldwell City Hall Council Chambers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:026a5d98b632:new</id>
-    <title>New meeting: Regular Board of Trustees Meeting (2026-12-15 17:15)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031905"/>
-    <summary>Nampa School District · 2026-12-15 17:15 (MT)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:2ed8f44e44ac:new</id>

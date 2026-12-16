@@ -4,21 +4,63 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-15T22:03:14-07:00</updated>
+  <updated>2026-12-16T13:18:56-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
-    <id>tag:civicsid.org,2026:2e00538d36a8:new</id>
-    <title>New meeting: P&amp;Z Work Session (2027-01-14 15:00)</title>
-    <updated>2026-12-15T12:00:00Z</updated>
-    <link href="https://www.valleycountyid.gov/events/18805/"/>
-    <summary>Valley County · 2027-01-14 15:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade</summary>
+    <id>tag:civicsid.org,2026:d85d0ee83525:new</id>
+    <title>New meeting: Regular City Council Meeting (2027-02-11 17:30)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2400"/>
+    <summary>City of McCall · 2027-02-11 17:30 (MT) · Community Room, 218 Park Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:96e52c4d9d7a:new</id>
-    <title>New meeting: P&amp;Z Meeting (2027-01-14 15:00)</title>
-    <updated>2026-12-15T12:00:00Z</updated>
+    <id>tag:civicsid.org,2026:e614c3da5f88:new</id>
+    <title>New meeting: Regular City Council Meeting (2027-02-04 17:30)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2399"/>
+    <summary>City of McCall · 2027-02-04 17:30 (MT) · Community Room, 218 Park Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:90478106e9b1:new</id>
+    <title>New meeting: Regular City Council Meeting (2027-01-21 17:30)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2398"/>
+    <summary>City of McCall · 2027-01-21 17:30 (MT) · Community Room, 218 Park Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d8f7bba1a074:new</id>
+    <title>New meeting: Regular City Council Meeting (2027-01-14 17:30)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2397"/>
+    <summary>City of McCall · 2027-01-14 17:30 (MT) · Community Room, 218 Park Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:670577827238:new</id>
+    <title>New meeting: P&amp;Z Commissioner Meeting (2027-01-14 16:00)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
     <link href="https://www.valleycountyid.gov/events/18804/"/>
-    <summary>Valley County · 2027-01-14 15:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade</summary>
+    <summary>Valley County · 2027-01-14 16:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:670577827238:agenda</id>
+    <title>Agenda posted: P&amp;Z Commissioner Meeting (2027-01-14 16:00)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/meetingfiles/18804/agendas/ff67d24b8508424d9cb4a4ec4bbba739.pdf"/>
+    <summary>Valley County · 2027-01-14 16:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:baec65828cee:new</id>
+    <title>New meeting: P&amp;Z Work Session (2027-01-14 16:00)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/events/18805/"/>
+    <summary>Valley County · 2027-01-14 16:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ca55a959902f:new</id>
+    <title>New meeting: Regular City Council Meeting (2027-01-07 17:30)</title>
+    <updated>2026-12-16T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2396"/>
+    <summary>City of McCall · 2027-01-07 17:30 (MT) · Community Room, 218 Park Street</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:0dffdcbca998:new</id>
