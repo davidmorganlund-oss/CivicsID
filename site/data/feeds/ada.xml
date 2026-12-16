@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-15T01:41:39-07:00</updated>
+  <updated>2026-12-15T22:03:14-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:5d0bbf35227a:new</id>
@@ -12,6 +12,13 @@
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://meridianid.portal.civicclerk.com/event/296/overview"/>
     <summary>City of Meridian · 2027-02-09 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:6c980b07f806:new</id>
+    <title>New meeting: PZC 2 (2027-02-04 18:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/367/overview"/>
+    <summary>City of Meridian · 2027-02-04 18:00 (MT) · Meridian City Hall</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:eca3b2e1e7e6:new</id>
@@ -26,6 +33,13 @@
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://meridianid.portal.civicclerk.com/event/294/overview"/>
     <summary>City of Meridian · 2027-01-26 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4667880487b2:new</id>
+    <title>New meeting: Planning and Zoning Commission Meeting (2027-01-21 18:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/379/overview"/>
+    <summary>City of Meridian · 2027-01-21 18:00 (MT) · Meridian City Hall</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:34e74a448074:new</id>
@@ -47,6 +61,13 @@
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://meridianid.portal.civicclerk.com/event/292/overview"/>
     <summary>City of Meridian · 2027-01-12 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:9e51287b6991:new</id>
+    <title>New meeting: PZC 2 (2027-01-07 18:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/366/overview"/>
+    <summary>City of Meridian · 2027-01-07 18:00 (MT) · Meridian City Hall</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:ee5a13d236ce:new</id>
@@ -82,6 +103,34 @@
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://meridianid.portal.civicclerk.com/event/288/files"/>
     <summary>City of Meridian · 2026-12-15 15:00 (MT) · 33 E. Broadway Ave., Meridian · On the agenda: This is a test ordinance</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:817459e87e36:new</id>
+    <title>New meeting: Board of County Commissioners: Public Defense UpdateCANCELLED (2026-12-15 13:30)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-15 13:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:817459e87e36:cancelled</id>
+    <title>Cancelled: Board of County Commissioners: Public Defense UpdateCANCELLED (2026-12-15 13:30)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-15 13:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:58bbf9f82df2:new</id>
+    <title>New meeting: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-15 09:30)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-15 09:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:58bbf9f82df2:cancelled</id>
+    <title>Cancelled: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-15 09:30)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-15 09:30 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:12f6671433fc:new</id>
@@ -418,13 +467,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/"/>
     <summary>City of Boise · 2027-01-13 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:8dcd7f0e4963:new</id>
-    <title>New meeting: Kuna Library District Board Meeting (2026-12-15 13:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://kunalibrary.libcal.com/event/16734854"/>
-    <summary>Kuna Library District · 2026-12-15 13:00 (MT) · Bald Eagle AND Golden Eagle Meeting Room</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:e4ae20f39006:new</id>

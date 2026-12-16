@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T01:41:39-07:00",
+ "generated": "2026-12-15T22:03:14-07:00",
  "events": [
   {
    "id": "8499ffb83c35",
@@ -363,6 +363,24 @@
    "agenda_read": 3
   },
   {
+   "id": "58bbf9f82df2",
+   "title": "Board of County Commissioners: Legal Staff/Executive Session (Idaho Code \u00a7 74-206 (1))CANCELLED",
+   "host": "Ada County",
+   "source": "ada-county",
+   "area": "countywide",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-15T09:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise",
+   "url": "https://adacounty.id.gov/commissioners/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "a4c3e2569558",
    "title": "Board of County Commissioners",
    "host": "Canyon County",
@@ -468,24 +486,6 @@
    "cancelled": false
   },
   {
-   "id": "d6f5a0c6f260",
-   "title": "Dennis Grant from Streets Retirement Party",
-   "host": "City of Coeur d'Alene",
-   "source": "coeur-dalene-boards",
-   "area": "Coeur d'Alene",
-   "county": "Kootenai",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-15T11:30:00-08:00",
-   "end": "2026-12-15T15:30:00-08:00",
-   "all_day": false,
-   "location": "Community Room (Room 116)",
-   "url": "https://cdalibrary.libcal.com/event/18118506",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "30743a9fb2ac",
    "title": "City Council Regular Day Meeting",
    "host": "City of Boise",
@@ -500,24 +500,6 @@
    "location": "City Hall - Maryanne Jordan City Council Chambers, 150 Capitol Blvd, Boise, ID 83702",
    "url": "https://boisecityid.iqm2.com/Citizens/Detail_Meeting.aspx?ID=5486",
    "agenda_url": "https://boisecityid.iqm2.com/Citizens/FileOpen.aspx?Type=14&ID=6062&Inline=True",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "8dcd7f0e4963",
-   "title": "Kuna Library District Board Meeting",
-   "host": "Kuna Library District",
-   "source": "kuna-library",
-   "area": "Kuna",
-   "county": "Ada",
-   "tz": "MT",
-   "category": "council",
-   "start": "2026-12-15T13:00:00-07:00",
-   "end": "2026-12-15T14:00:00-07:00",
-   "all_day": false,
-   "location": "Bald Eagle AND Golden Eagle Meeting Room",
-   "url": "https://kunalibrary.libcal.com/event/16734854",
-   "agenda_url": "",
    "note": "",
    "cancelled": false
   },
@@ -543,6 +525,24 @@
    ],
    "highlights_more": 0,
    "agenda_read": 3
+  },
+  {
+   "id": "817459e87e36",
+   "title": "Board of County Commissioners: Public Defense UpdateCANCELLED",
+   "host": "Ada County",
+   "source": "ada-county",
+   "area": "countywide",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-15T13:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise",
+   "url": "https://adacounty.id.gov/commissioners/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
   },
   {
    "id": "4f7b373fea72",
@@ -616,6 +616,24 @@
     "This is a test ordinance"
    ],
    "highlights_more": 0
+  },
+  {
+   "id": "df2c62b44f53",
+   "title": "Planning & Zoning Commission Interviews with Executive Session",
+   "host": "Bonner County",
+   "source": "bonner-county",
+   "area": "countywide",
+   "county": "Bonner",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-15T15:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Bonner County Administrative Building, 1500 US-2, Sandpoint",
+   "url": "https://www.bonnercountyid.gov/events/103593/",
+   "agenda_url": "",
+   "note": "Livestream: This meeting will stream live on Zoom and YouTube. To watch on YouTube, use this link: Bonner County Planning YouTube Channel . The video link will be added to this event after the meeting concludes. For Those Electronically Participating: Use of Zoom/YouTube is not intended as a substitute for in person, or written participation in the proceedings of County business. It is possible to have technology issues with the Zoom/YouTube to include, but not limited to, difficulty hearing and being heard. If you have information to communicate to the County, please come in person or send your information in writing. The County cannot assure that the information will be received via Zoom/YouTube. Use of Zoom/YouTube is at the risk of the user. Technology failure will not result in Bonner County re-agendizing and/or accepting post-deadline information on any given item or issue. In person attendance is recommended. Webinar ID: 883 1349 2428 Weblink: https://bonnercounty.zoom.us/j/88313492428",
+   "cancelled": false
   },
   {
    "id": "9ca935420138",
@@ -1675,6 +1693,31 @@
    "cancelled": false
   },
   {
+   "id": "a1b7789beaa0",
+   "title": "Regular Meeting",
+   "host": "Preston Joint School District 201",
+   "source": "preston-schools",
+   "area": "Preston",
+   "county": "Franklin",
+   "tz": "MT",
+   "category": "school",
+   "start": "2026-12-16T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "District Office, 105 East 2nd South",
+   "url": "https://meetings.boardbook.org/Public/Agenda/2607?meeting=780228",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Health Insurance",
+    "Pioneer Elementary Math",
+    "Superintendent Report"
+   ],
+   "highlights_more": 4,
+   "agenda_text": "Health Insurance \u00b7 Pioneer Elementary Math \u00b7 Superintendent Report \u00b7 Set Date for January Executive Session to Review Superintendent Applications \u00b7 Policy 1st Reading \u00b7 Policy 2nd Reading \u00b7 Rescind Policies"
+  },
+  {
    "id": "8e8fbd47ae5a",
    "title": "Board of Trustees Regular Meeting",
    "host": "Shelley Joint School District 60",
@@ -2260,6 +2303,24 @@
    "regular": true
   },
   {
+   "id": "ccfcac716476",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-17T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1134",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "0904329db80a",
    "title": "Regular City Council Meeting",
    "host": "City of McCall",
@@ -2615,9 +2676,10 @@
    "all_day": false,
    "location": "",
    "url": "https://www.co.washington.id.us/Calendar.aspx?EID=1508",
-   "agenda_url": "",
+   "agenda_url": "https://www.co.washington.id.us/AgendaCenter/ViewFile/Agenda/_12212026-1460",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 3
   },
   {
    "id": "7cad235efea2",
@@ -2693,24 +2755,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "2c891d4cd50c",
-   "title": "Commissioners Meeting",
-   "host": "Payette County",
-   "source": "payette-county",
-   "area": "countywide",
-   "county": "Payette",
-   "tz": "MT",
-   "category": "council",
-   "start": "2026-12-21T09:00:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "",
-   "url": "https://www.payettecounty.org/calendar/eventdetail/14058/-/commissioners-meeting",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "45540c3af2f5",
@@ -2800,9 +2844,10 @@
    "all_day": false,
    "location": "256 E. Court Street",
    "url": "https://www.co.washington.id.us/Calendar.aspx?EID=1466",
-   "agenda_url": "",
+   "agenda_url": "https://www.co.washington.id.us/AgendaCenter/ViewFile/Agenda/_12212026-1461",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 3
   },
   {
    "id": "323537346187",
@@ -4939,6 +4984,24 @@
    "regular": true
   },
   {
+   "id": "b7a8abc04f87",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-31T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1117",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "c32a90903729",
    "title": "City Council Meeting",
    "host": "City of Hollister",
@@ -6512,7 +6575,7 @@
    "cancelled": false
   },
   {
-   "id": "66433ea71dff",
+   "id": "f6c7478c71cd",
    "title": "City Council",
    "host": "City of Ketchum",
    "source": "ketchum",
@@ -6524,7 +6587,7 @@
    "end": null,
    "all_day": false,
    "location": "191 5th Street",
-   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=847",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1217",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -6565,6 +6628,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "9e51287b6991",
+   "title": "PZC 2",
+   "host": "City of Meridian",
+   "source": "meridian",
+   "area": "Meridian",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "other",
+   "start": "2027-01-07T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Meridian City Hall",
+   "url": "https://meridianid.portal.civicclerk.com/event/366/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "8437d7a1c6f1",
@@ -6882,6 +6963,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "d0088194c167",
+   "title": "Commissioner's Meeting",
+   "host": "Madison County",
+   "source": "madison-county",
+   "area": "countywide",
+   "county": "Madison",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-11T08:30:00-07:00",
+   "end": "2027-01-11T13:30:00-07:00",
+   "all_day": false,
+   "location": "Commissioners Meeting Room",
+   "url": "https://www.madisoncountyid.gov/calendar.php",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "8e3142c1c2b6",
@@ -7304,6 +7403,24 @@
    "all_day": false,
    "location": "Council Chambers, 911 N 7th Ave",
    "url": "https://www.pocatello.gov/Calendar.aspx?EID=10283",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "97ce53ceb080",
+   "title": "January 11, 2027 - NOTICE OF ANNUAL MEETING",
+   "host": "Weiser School District 431",
+   "source": "weiser-schools",
+   "area": "Weiser",
+   "county": "Washington",
+   "tz": "MT",
+   "category": "school",
+   "start": "2027-01-11T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031399",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -9278,6 +9395,24 @@
    "regular": true
   },
   {
+   "id": "5675570502f6",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-14T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1166",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "ffe52bc0bbe4",
    "title": "Hearing Examiner",
    "host": "City of Pocatello",
@@ -9495,24 +9630,6 @@
    "all_day": false,
    "location": "Annex Meeting Room, 210 Courthouse Way, Suite 240",
    "url": "https://www.jcgov.us/Calendar.aspx?EID=5583",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "e1107f95e627",
-   "title": "City Council Meeting",
-   "host": "City of Caldwell",
-   "source": "caldwell",
-   "area": "Caldwell",
-   "county": "Canyon",
-   "tz": "MT",
-   "category": "council",
-   "start": "2027-01-18T18:00:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell",
-   "url": "https://caldwellid.portal.civicclerk.com/event/1030/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -10183,6 +10300,24 @@
    "cancelled": false
   },
   {
+   "id": "3fdd71dd128d",
+   "title": "City Council Meeting",
+   "host": "City of Caldwell",
+   "source": "caldwell",
+   "area": "Caldwell",
+   "county": "Canyon",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-19T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell",
+   "url": "https://caldwellid.portal.civicclerk.com/event/1030/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "80c377858b6f",
    "title": "Kuna City Regular Council Meeting",
    "host": "City of Kuna",
@@ -10274,6 +10409,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "0b27eab9d310",
+   "title": "One Time Event",
+   "host": "City of Carey",
+   "source": "carey",
+   "area": "Carey",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "other",
+   "start": "2027-01-19T19:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "20482 N Main Street, Carey",
+   "url": "https://careyid.portal.civicclerk.com/event/1037/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "2d9e265873c3",
@@ -10858,6 +11011,24 @@
    "regular": true
   },
   {
+   "id": "a554d84de419",
+   "title": "Commissioner's Meeting",
+   "host": "Madison County",
+   "source": "madison-county",
+   "area": "countywide",
+   "county": "Madison",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-21T08:30:00-07:00",
+   "end": "2027-01-21T13:30:00-07:00",
+   "all_day": false,
+   "location": "Commissioners Meeting Room",
+   "url": "https://www.madisoncountyid.gov/calendar.php",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "bb816a93a6f1",
    "title": "Traffic Authority",
    "host": "City of Ketchum",
@@ -11058,7 +11229,7 @@
    "regular": true
   },
   {
-   "id": "1b93a4ba8441",
+   "id": "47448c68f147",
    "title": "City Council",
    "host": "City of Ketchum",
    "source": "ketchum",
@@ -11070,7 +11241,7 @@
    "end": null,
    "all_day": false,
    "location": "191 5th Street",
-   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=834",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1259",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -11129,6 +11300,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "4667880487b2",
+   "title": "Planning and Zoning Commission Meeting",
+   "host": "City of Meridian",
+   "source": "meridian",
+   "area": "Meridian",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-21T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Meridian City Hall",
+   "url": "https://meridianid.portal.civicclerk.com/event/379/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "c513f2584e5b",
@@ -12692,6 +12881,24 @@
    "url": "https://moscowid.portal.civicclerk.com/event/4063/overview",
    "agenda_url": "",
    "note": "Fourth Thursday of the month at 5:15 PM",
+   "cancelled": false
+  },
+  {
+   "id": "25d28ced52d2",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-01-28T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1116",
+   "agenda_url": "",
+   "note": "",
    "cancelled": false
   },
   {
@@ -14398,7 +14605,7 @@
    "cancelled": false
   },
   {
-   "id": "fb702f64ff95",
+   "id": "2b69bbcc2208",
    "title": "City Council",
    "host": "City of Ketchum",
    "source": "ketchum",
@@ -14410,7 +14617,7 @@
    "end": null,
    "all_day": false,
    "location": "191 5th Street",
-   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=879",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1218",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -14451,6 +14658,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "6c980b07f806",
+   "title": "PZC 2",
+   "host": "City of Meridian",
+   "source": "meridian",
+   "area": "Meridian",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "other",
+   "start": "2027-02-04T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Meridian City Hall",
+   "url": "https://meridianid.portal.civicclerk.com/event/367/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "8d018c0fa718",
@@ -14769,6 +14994,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "d913d0034c77",
+   "title": "Commissioner's Meeting",
+   "host": "Madison County",
+   "source": "madison-county",
+   "area": "countywide",
+   "county": "Madison",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-08T08:30:00-07:00",
+   "end": "2027-02-08T13:30:00-07:00",
+   "all_day": false,
+   "location": "Commissioners Meeting Room",
+   "url": "https://www.madisoncountyid.gov/calendar.php",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "67892d877179",
@@ -16926,6 +17169,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "a8c248249242",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-11T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1113",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "e4ed96b9b720",

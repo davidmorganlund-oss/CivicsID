@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-15T01:41:39-07:00</updated>
+  <updated>2026-12-15T22:03:14-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:97ce53ceb080:new</id>
+    <title>New meeting: January 11, 2027 - NOTICE OF ANNUAL MEETING (2027-01-11 17:30)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031399"/>
+    <summary>Weiser School District 431 · 2027-01-11 17:30 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:5f663849179f:agenda</id>
+    <title>Agenda posted: Weiser Ambulance District Meeting (2026-12-21 10:00)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/AgendaCenter/ViewFile/Agenda/_12212026-1461"/>
+    <summary>Washington County · 2026-12-21 10:00 (MT) · 256 E. Court Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:239c2fcab8eb:agenda</id>
+    <title>Agenda posted: Washington County Commissioners (2026-12-21 08:45)</title>
+    <updated>2026-12-15T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/AgendaCenter/ViewFile/Agenda/_12212026-1460"/>
+    <summary>Washington County · 2026-12-21 08:45 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:be047e9fd056:new</id>
     <title>New meeting: Weed Advisory Board Meeting (2027-02-09 19:00)</title>
