@@ -1000,18 +1000,10 @@ sources:
     area: countywide
     homepage: https://www.gemcounty.org/government/county_commissioners/agendas_and_minutes.php
 
-  # Lewis County's https certificate fails, but the same site over http names
-  # the next commissioners' meeting.
-  - id: lewis-county
-    name: Lewis County
-    type: next_meeting
-    page: http://www.lewiscountyid.us/Elected-Officials/Commissioners/Meeting-Agendas
-    meeting_title: Board of Lewis County Commissioners
-    default_location: Lewis County Courthouse, 510 Oak St, Nezperce
-    county: Lewis
-    area: countywide
-    timezone: America/Los_Angeles
-    homepage: http://www.lewiscountyid.us/Elected-Officials/Commissioners/Meeting-Agendas
+  # Lewis County (removed Dec 2026): since Dec 10, 2026 lewiscountyid.us
+  # refuses automated readers (403), and its agendas page publishes no regular
+  # meeting schedule to list instead. Add it back as a schedule if the county
+  # posts one, or as a reader if the site opens up again.
 
   # Ada County posts a daily commissioners' agenda (PDF) in its file browser.
   # Only items the agenda marks as public, streamed meetings (*) are listed.
