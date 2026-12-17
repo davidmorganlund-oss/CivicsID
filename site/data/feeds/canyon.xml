@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-16T13:18:56-07:00</updated>
+  <updated>2026-12-17T10:13:57-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:2fd1d4436405:new</id>
+    <title>New meeting: Board of County Commissioners (2027-01-06 13:30)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2027-01-06"/>
+    <summary>Canyon County · 2027-01-06 13:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Public hearing to consider a request by Jose Tapia, represented by Silvestre Castaneda, for a Conditional Rezone of approximately 20.12…; Public hearing to consider a preliminary plat for Tillman Ridge Subdivision; Case no. SD2026-0001</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:f599d06d1d8c:new</id>
     <title>New meeting: Board of County Commissioners (2027-01-05 11:00)</title>
@@ -19,13 +26,6 @@
     <updated>2026-12-15T12:00:00Z</updated>
     <link href="https://caldwellid.portal.civicclerk.com/event/1030/overview"/>
     <summary>City of Caldwell · 2027-01-19 18:00 (MT) · Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:14996b2662b2:new</id>
-    <title>New meeting: COSSA Regular Board Meeting (2026-12-16 17:00)</title>
-    <updated>2026-12-15T12:00:00Z</updated>
-    <link href="https://meetings.boardbook.org/Public/Agenda/2093?meeting=782980"/>
-    <summary>Canyon-Owyhee School Service Agency · 2026-12-16 17:00 (MT) · Agency Board Room, 109 Penny Lane · On the agenda: Possible Board Action Pending Superintendent Report (Action Item)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:dc6279cce405:new</id>

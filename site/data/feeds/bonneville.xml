@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-16T13:18:56-07:00</updated>
+  <updated>2026-12-17T10:13:57-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:c1a14b0c2698:new</id>
@@ -26,13 +26,6 @@
     <updated>2026-12-11T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2027-02-09 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a4cbb5dffb90:new</id>
-    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-16 09:00)</title>
-    <updated>2026-12-11T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-16 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; Tax Charge Corrections; Approve Revisions to Policy 316 Health, Vision, and Dental Insurance (ACTION ITEM); Review/Decision on Equitable Sharing Agreement and Certification (ACTION ITEM)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:adca098202b8:new</id>
@@ -98,13 +91,6 @@
     <summary>Bonneville County · 2027-01-14 13:30 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:9e054a82c2f4:new</id>
-    <title>New meeting: Board of Commissioners Planning &amp; Zoning Meeting (2026-12-16 13:30)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-16 13:30 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Project 26-2119: Western States Equipment Co. Rezone from C-1 Limited Commercial to the I&amp;M-1 Industrial &amp; Manufacturing Zone; Decision regarding Reasoned Statement of Relevant Criteria and Standards for Zone Map Amendment (rezone) for Western States Equipment Co. from C-1 to I&amp;M-1 Zone (ACTION ITEM); Decision regarding Reasoned Statement of Relevant Criteria and Standards for Zone Map Amendment for Walker Land &amp; Cattle, LLC from A-1 to C-2 Zone (ACTION ITEM); Decision regarding Reasoned Statement of Relevant Criteria and Standards for Zone map Amendment for GP Development from G-1 to RA-1 Zone (ACTION ITEM)</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:c08da582f930:new</id>
     <title>New meeting: Board of Commissioner Regular Meeting with Public Works (2027-01-19 10:00)</title>
     <updated>2026-11-20T12:00:00Z</updated>
@@ -145,19 +131,5 @@
     <updated>2026-11-18T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2026-12-17 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:90bb6e9f52d9:new</id>
-    <title>New meeting: Sheriff Office Update for BOCC (2026-12-16 10:30)</title>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-16 10:30 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:c5e442b5a66b:new</id>
-    <title>New meeting: Board of Commissioners - Assessor's Office Reporting (2026-12-16 10:00)</title>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-16 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
   </entry>
 </feed>

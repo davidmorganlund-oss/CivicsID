@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-16T13:18:56-07:00</updated>
+  <updated>2026-12-17T10:13:57-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:0b398ed11c96:new</id>
+    <title>New meeting: Bannock County Commissioners’ – Work Session (2027-01-21 09:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://www.bannockcounty.gov/event/bannock-county-commissioners-work-session-action-items-3/"/>
+    <summary>Bannock County · 2027-01-21 09:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:87ce4668f7bb:new</id>
+    <title>New meeting: Bannock County Commissioners’ – Meeting (2027-01-19 09:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://www.bannockcounty.gov/event/bannock-county-commissioners-meeting-action-items-9/"/>
+    <summary>Bannock County · 2027-01-19 09:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3eb55f3d6876:new</id>
+    <title>New meeting: Bannock County Commissioners’ – Work Session (2027-01-14 09:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://www.bannockcounty.gov/event/sale-of-bannock-county-real-property-action-item/"/>
+    <summary>Bannock County · 2027-01-14 09:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:6cb089240833:new</id>
+    <title>New meeting: Board of Equalization Occupancy and Subroll Assessed Values (2027-01-12 10:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://www.bannockcounty.gov/event/bannock-county-commissioners-meeting-action-items-8/"/>
+    <summary>Bannock County · 2027-01-12 10:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:95d9c3318521:new</id>
+    <title>New meeting: Bannock County Commissioners’ – Meeting (2027-01-12 09:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://www.bannockcounty.gov/event/bannock-county-commissioners-meeting-action-item-2/"/>
+    <summary>Bannock County · 2027-01-12 09:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:0ac8f9af62a9:new</id>
+    <title>New meeting: Bannock County Commissioners’ – Work Session (2027-01-07 09:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://www.bannockcounty.gov/event/bannock-county-commissioners-work-session-action-items-2/"/>
+    <summary>Bannock County · 2027-01-07 09:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:5ab8462bf27a:new</id>
+    <title>New meeting: Bannock County Commissioners’ – Meeting (2027-01-05 09:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://www.bannockcounty.gov/event/bannock-county-commissioners-meeting-action-items-5/"/>
+    <summary>Bannock County · 2027-01-05 09:00 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:e4ed96b9b720:new</id>
     <title>New meeting: Hearing Examiner (2027-02-11 17:30)</title>
@@ -75,13 +124,6 @@
     <updated>2026-12-09T12:00:00Z</updated>
     <link href="https://www.bannockcounty.gov/event/public-hearing-transfer-of-rights-of-development-application-mitchell/"/>
     <summary>Bannock County · 2026-12-29 11:00 (MT) · Bannock County Courthouse, room 119</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:8ef4be8be0e8:new</id>
-    <title>New meeting: City Council Meeting (2026-12-16 18:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://cityofchubbuck.us/event/city-council-meeting-115/"/>
-    <summary>City of Chubbuck · 2026-12-16 18:00 (MT)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:942eb2f991e4:new</id>
