@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://geocoding.geo.census.gov; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://geocoding.geo.census.gov; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LX7ZHY36PL"></script>
+<script src="../analytics.js"></script>
 <title>Acerca de CivicsID | CivicsID</title>
 <meta name="description" content="Quién administra CivicsID, de dónde vienen las reuniones, qué tan actualizadas están, cómo reportar un error y nuestra declaración de accesibilidad.">
 <meta property="og:site_name" content="CivicsID">
@@ -70,7 +72,7 @@
   <p class="muted">Escriba a admin@barnoneinc.org. Díganos qué está mal y dónde, e incluya un enlace a la información correcta si lo tiene. Puede escribir en español.</p>
 
   <h2>Privacidad</h2>
-  <p>CivicsID no tiene cuentas, anuncios, cookies ni rastreo. El condado y la ciudad que elige se guardan solo en su propio navegador. <a href="privacy.html">Lea la página de privacidad</a>.</p>
+  <p>CivicsID no tiene cuentas ni anuncios, y usa Google Analytics para contar las visitas. El condado y la ciudad que elige se guardan solo en su propio navegador. <a href="privacy.html">Lea la página de privacidad</a>.</p>
 
   <h2 id="accesibilidad">Accesibilidad</h2>
   <p>Buscamos cumplir con las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, nivel AA. Las páginas funcionan con teclado y con lectores de pantalla, el texto cumple con los estándares de contraste y el sitio funciona en teléfonos. Si algo le impide usar el sitio, por favor <a href="mailto:admin@barnoneinc.org?subject=CivicsID%3A%20accesibilidad">díganoslo</a> y lo corregiremos.</p>

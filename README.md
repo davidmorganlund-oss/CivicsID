@@ -15,7 +15,7 @@ government agency. Sister site to CivicsWA (civicswa.org).
   members of Congress) for the lookup page.
 - `.github/workflows/refresh.yml` runs both every night, saves the result and
   publishes the site with GitHub Pages.
-- `site/` is a plain static site that reads those files. No accounts, no tracking.
+- `site/` is a plain static site that reads those files. No accounts. Uses Google Analytics to count visits (see `site/privacy.html`).
 
 ## Two time zones
 

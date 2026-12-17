@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://geocoding.geo.census.gov; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://geocoding.geo.census.gov; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LX7ZHY36PL"></script>
+<script src="analytics.js"></script>
 <title>Privacy | CivicsID</title>
-<meta name="description" content="CivicsID has no accounts, no ads, no cookies and no tracking.">
+<meta name="description" content="CivicsID has no accounts or ads, and it uses Google Analytics to count visits.">
 <meta property="og:site_name" content="CivicsID">
 <meta property="og:title" content="Privacy">
-<meta property="og:description" content="CivicsID has no accounts, no ads, no cookies and no tracking.">
+<meta property="og:description" content="CivicsID has no accounts or ads, and it uses Google Analytics to count visits.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://civicsid.org/share.png">
 <meta property="og:image:width" content="1200">
@@ -55,7 +57,14 @@
   <h1>Privacy</h1>
 
   <h2>The short version</h2>
-  <p>CivicsID has no accounts, no ads, no cookies and no tracking or analytics. We don't collect your name, email or address.</p>
+  <p>CivicsID has no accounts and no ads, and we don't sell or share information about visitors. We don't ask for your name, email or address. We use Google Analytics to count visits and see which pages people use, so we can improve the site and reach more people.</p>
+  <h2>What we measure</h2>
+  <ul>
+    <li><strong>Google Analytics.</strong> When you visit, Google Analytics records the pages you view, how you got here (for example a search, a link or one of our ads), your general area (city or region), your type of device and browser, and clicks on downloads and on links to other sites. It uses cookies on this site to tell a returning visitor from a new one. Google Analytics does not log or store your IP address.</li>
+    <li><strong>What it doesn't get.</strong> It doesn't receive the address you type to look up your representatives. The county, city and search words you pick on the calendar appear in the page address, so Google Analytics does see those.</li>
+    <li><strong>How we set it up.</strong> We turned off Google's options to share this data with other Google products, and we don't use it to build ad profiles or to follow you to other websites. We see totals, not individual people.</li>
+    <li><strong>Opting out.</strong> Block cookies for this site in your browser settings, or install Google's <a href="https://tools.google.com/dlpage/gaoptout">opt-out add-on</a>. The site works the same either way.</li>
+  </ul>
   <h2>What stays on your device</h2>
   <ul>
     <li><strong>Your county and city.</strong> When you pick them, your browser remembers them so the calendar opens there next time. That choice is stored only in your browser. Clearing your browser data removes it.</li>
@@ -64,11 +73,12 @@
   <h2>What leaves your device</h2>
   <ul>
     <li><strong>Address lookups.</strong> When you look up your representatives, your browser sends the address straight to the U.S. Census Bureau's public geocoder to find your districts. Your browser then sends only the map point the Census Bureau returns, not the address, to the Idaho State Tax Commission's public map service to find fire, library and other special districts. Neither passes through us, and we never see or store them.</li>
+    <li><strong>Visit statistics.</strong> The measurements described above go to Google, which runs Google Analytics. <a href="https://policies.google.com/technologies/partner-sites">Google's privacy page</a> explains how it handles them.</li>
     <li><strong>Hosting.</strong> The site is hosted on GitHub Pages. Like any web host, GitHub keeps standard server logs, such as IP addresses, for security. We don't get or use those logs.</li>
     <li><strong>Links you follow.</strong> Meeting details, agendas and guide sources open on government and other websites, which have their own privacy policies.</li>
     <li><strong>Problem reports.</strong> If you email us a correction, it goes to BarNone's inbox (admin@barnoneinc.org). We use it only to fix the site.</li>
   </ul>
-  <p class="muted">Updated November 2026. Questions: admin@barnoneinc.org.</p>
+  <p class="muted">Updated December 2026. Questions: admin@barnoneinc.org.</p>
 
 </main>
 <footer><div class="wrap">
