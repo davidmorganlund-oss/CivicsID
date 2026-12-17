@@ -597,14 +597,9 @@ print("Spanish pages written:", len(guides_es.G) + 2)
 # ---------- Privacy (English and Spanish) ----------
 PRIV_EN = """
   <h2>The short version</h2>
-  <p>CivicsID has no accounts and no ads, and we don't sell or share information about visitors. We don't ask for your name, email or address. We use Google Analytics to count visits and see which pages people use, so we can improve the site and reach more people.</p>
-  <h2>What we measure</h2>
-  <ul>
-    <li><strong>Google Analytics.</strong> When you visit, Google Analytics records the pages you view, how you got here (for example a search, a link or one of our ads), your general area (city or region), your type of device and browser, and clicks on downloads and on links to other sites. It uses cookies on this site to tell a returning visitor from a new one. Google Analytics does not log or store your IP address.</li>
-    <li><strong>What it doesn't get.</strong> It doesn't receive the address you type to look up your representatives. The county, city and search words you pick on the calendar appear in the page address, so Google Analytics does see those.</li>
-    <li><strong>How we set it up.</strong> We turned off Google's options to share this data with other Google products, and we don't use it to build ad profiles or to follow you to other websites. We see totals, not individual people.</li>
-    <li><strong>Opting out.</strong> Block cookies for this site in your browser settings, or install Google's <a href="https://tools.google.com/dlpage/gaoptout">opt-out add-on</a>. The site works the same either way.</li>
-  </ul>
+  <p>CivicsID has no accounts and no ads, and we don't sell or share information about visitors. We don't ask for your name, email or address.</p>
+  <h2>Analytics</h2>
+  <p>We use Google Analytics to count visits and see which pages people use. It uses cookies and doesn't store your IP address. We don't share the data or use it to target ads. To opt out, block cookies or use Google's <a href="https://tools.google.com/dlpage/gaoptout">opt-out add-on</a>.</p>
   <h2>What stays on your device</h2>
   <ul>
     <li><strong>Your county and city.</strong> When you pick them, your browser remembers them so the calendar opens there next time. That choice is stored only in your browser. Clearing your browser data removes it.</li>
@@ -613,7 +608,6 @@ PRIV_EN = """
   <h2>What leaves your device</h2>
   <ul>
     <li><strong>Address lookups.</strong> When you look up your representatives, your browser sends the address straight to the U.S. Census Bureau's public geocoder to find your districts. Your browser then sends only the map point the Census Bureau returns, not the address, to the Idaho State Tax Commission's public map service to find fire, library and other special districts. Neither passes through us, and we never see or store them.</li>
-    <li><strong>Visit statistics.</strong> The measurements described above go to Google, which runs Google Analytics. <a href="https://policies.google.com/technologies/partner-sites">Google's privacy page</a> explains how it handles them.</li>
     <li><strong>Hosting.</strong> The site is hosted on GitHub Pages. Like any web host, GitHub keeps standard server logs, such as IP addresses, for security. We don't get or use those logs.</li>
     <li><strong>Links you follow.</strong> Meeting details, agendas and guide sources open on government and other websites, which have their own privacy policies.</li>
     <li><strong>Problem reports.</strong> If you email us a correction, it goes to BarNone's inbox ({REPORT}). We use it only to fix the site.</li>
@@ -622,14 +616,9 @@ PRIV_EN = """
 """
 PRIV_ES = """
   <h2>En resumen</h2>
-  <p>CivicsID no tiene cuentas ni anuncios, y no vendemos ni compartimos información sobre sus visitantes. No le pedimos su nombre, correo ni dirección. Usamos Google Analytics para contar las visitas y ver qué páginas se usan, para mejorar el sitio y llegar a más personas.</p>
-  <h2>Lo que medimos</h2>
-  <ul>
-    <li><strong>Google Analytics.</strong> Cuando visita el sitio, Google Analytics registra las páginas que ve, cómo llegó (por ejemplo, desde una búsqueda, un enlace o uno de nuestros anuncios), su zona general (ciudad o región), el tipo de dispositivo y navegador, y los clics en descargas y en enlaces a otros sitios. Usa cookies en este sitio para distinguir a quien regresa de quien visita por primera vez. Google Analytics no registra ni guarda su dirección IP.</li>
-    <li><strong>Lo que no recibe.</strong> No recibe la dirección que escribe para buscar a sus representantes. El condado, la ciudad y las palabras de búsqueda que elige en el calendario aparecen en la dirección de la página, así que Google Analytics sí los ve.</li>
-    <li><strong>Cómo lo configuramos.</strong> Desactivamos las opciones de Google para compartir estos datos con otros productos de Google, y no los usamos para crear perfiles publicitarios ni para seguirle a otros sitios. Vemos totales, no personas.</li>
-    <li><strong>Cómo evitarlo.</strong> Bloquee las cookies de este sitio en la configuración de su navegador, o instale el <a href="https://tools.google.com/dlpage/gaoptout?hl=es">complemento de inhabilitación de Google</a>. El sitio funciona igual de las dos maneras.</li>
-  </ul>
+  <p>CivicsID no tiene cuentas ni anuncios, y no vendemos ni compartimos información sobre sus visitantes. No le pedimos su nombre, correo ni dirección.</p>
+  <h2>Analítica</h2>
+  <p>Usamos Google Analytics para contar las visitas y ver qué páginas se usan. Usa cookies y no guarda su dirección IP. No compartimos los datos ni los usamos para publicidad dirigida. Para evitarlo, bloquee las cookies o use el <a href="https://tools.google.com/dlpage/gaoptout?hl=es">complemento de inhabilitación de Google</a>.</p>
   <h2>Lo que se queda en su dispositivo</h2>
   <ul>
     <li><strong>Su condado y ciudad.</strong> Cuando los elige, su navegador los recuerda para que el calendario abra allí la próxima vez. Esa elección se guarda solo en su navegador. Si borra los datos de su navegador, se borra.</li>
@@ -638,7 +627,6 @@ PRIV_ES = """
   <h2>Lo que sale de su dispositivo</h2>
   <ul>
     <li><strong>Búsqueda por dirección.</strong> Cuando busca a sus representantes, su navegador envía la dirección directamente al servicio público de la Oficina del Censo de EE. UU. Después envía solo el punto en el mapa que devuelve el Censo, no la dirección, al servicio de mapas público de la Comisión de Impuestos del Estado de Idaho para encontrar los distritos especiales, como los de bomberos y bibliotecas. Nada de esto pasa por nosotros y nunca lo vemos ni lo guardamos.</li>
-    <li><strong>Estadísticas de visitas.</strong> Las mediciones descritas arriba van a Google, que opera Google Analytics. La <a href="https://policies.google.com/technologies/partner-sites?hl=es">página de privacidad de Google</a> explica cómo las maneja.</li>
     <li><strong>Alojamiento.</strong> El sitio está en GitHub Pages. Como cualquier servidor web, GitHub guarda registros estándar, como direcciones IP, por seguridad. Nosotros no recibimos ni usamos esos registros.</li>
     <li><strong>Enlaces.</strong> Los detalles de reuniones, agendas y fuentes abren en sitios de gobierno y otros sitios, que tienen sus propias políticas de privacidad.</li>
     <li><strong>Reportes de problemas.</strong> Si nos envía una corrección por correo, llega a la bandeja de BarNone ({REPORT}). Solo la usamos para corregir el sitio.</li>
