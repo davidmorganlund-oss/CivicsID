@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-17T10:13:57-07:00</updated>
+  <updated>2026-12-17T13:23:25-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:9516de7d2614:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-21 17:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6770/files"/>
+    <summary>City of Twin Falls · 2026-12-21 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls · On the agenda: Request for City Council to accept a grant from the Idaho Department of Juvenile Corrections in the amount of $5,000 and authorize the…; Request for City Council to accept a COPS Hiring grant from US Department of Justice in the amount of $125,000 and authorize the Mayor to…; Request for the City Council to accept a grant from the 2025 State Homeland Security Program in the amount of $10,000 and authorize the…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:66ab44e8f558:agenda</id>
+    <title>Agenda posted: Urban Renewal Agency (2026-12-21 12:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6156/files"/>
+    <summary>City of Twin Falls · 2026-12-21 12:00 (MT) · On the agenda: Request to authorize acceptance of estimates from Asphalt Specialties LLC for parking lot repairs and maintenance at 135 5th Avenue South; Discussion and direction regarding the development of an Old Towne Façade Improvement Program to encourage private reinvestment in existing…; Discussion of future redevelopment strategies in Old Towne-2 Urban Renewal Project Area</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:4fcbbba9c4e8:new</id>
     <title>New meeting: Board of County Commissioners (2026-12-21)</title>

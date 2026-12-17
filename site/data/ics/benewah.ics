@@ -4,7 +4,7 @@ PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Benewah County
 BEGIN:VEVENT
 UID:3b2da97abc97@civicsid
-DTSTAMP:20261217T171357Z
+DTSTAMP:20261217T202325Z
 DTSTART:20261222T013000Z
 DTEND:20261222T023000Z
 SUMMARY:Special Board Meeting - Policies (St. Maries Joint School District 
@@ -15,7 +15,7 @@ URL:https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S
 END:VEVENT
 BEGIN:VEVENT
 UID:33d3f69c6ce5@civicsid
-DTSTAMP:20261217T171357Z
+DTSTAMP:20261217T202325Z
 DTSTART:20261228T160000Z
 DTEND:20261228T170000Z
 SUMMARY:Commissioners Meeting (Benewah County)
@@ -25,7 +25,7 @@ URL:https://benewahcountyid.gov/mc-events/commissioners-meeting/?mc_id=5
 END:VEVENT
 BEGIN:VEVENT
 UID:d3623d209a30@civicsid
-DTSTAMP:20261217T171357Z
+DTSTAMP:20261217T202325Z
 DTSTART:20270106T010000Z
 DTEND:20270106T020000Z
 SUMMARY:Library Board of Trustees (Plummer Public Library)
@@ -34,7 +34,7 @@ URL:https://plummer.lili.org/about-us/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:ae958e4d1841@civicsid
-DTSTAMP:20261217T171357Z
+DTSTAMP:20261217T202325Z
 DTSTART:20270111T160000Z
 DTEND:20270111T170000Z
 SUMMARY:Commissioners Meeting (Benewah County)
@@ -45,7 +45,7 @@ URL:https://benewahcountyid.gov/mc-events/commissioners-meeting-2/?mc_id=24
 END:VEVENT
 BEGIN:VEVENT
 UID:cf5e8f2bba97@civicsid
-DTSTAMP:20261217T171357Z
+DTSTAMP:20261217T202325Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:City Council Meeting (City of Plummer)
 LOCATION:Plummer City Hall
@@ -53,7 +53,7 @@ URL:https://www.cityofplummer.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:dec2e6458abc@civicsid
-DTSTAMP:20261217T171357Z
+DTSTAMP:20261217T202325Z
 DTSTART:20270125T160000Z
 DTEND:20270125T170000Z
 SUMMARY:Commissioners Meeting (Benewah County)
@@ -63,7 +63,7 @@ URL:https://benewahcountyid.gov/mc-events/commissioners-meeting/?mc_id=5
 END:VEVENT
 BEGIN:VEVENT
 UID:857ef8cf3dca@civicsid
-DTSTAMP:20261217T171357Z
+DTSTAMP:20261217T202325Z
 DTSTART:20270203T010000Z
 DTEND:20270203T020000Z
 SUMMARY:Library Board of Trustees (Plummer Public Library)
@@ -72,7 +72,7 @@ URL:https://plummer.lili.org/about-us/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:16131f8457e5@civicsid
-DTSTAMP:20261217T171357Z
+DTSTAMP:20261217T202325Z
 DTSTART:20270208T160000Z
 DTEND:20270208T170000Z
 SUMMARY:Commissioners Meeting (Benewah County)
@@ -83,7 +83,7 @@ URL:https://benewahcountyid.gov/mc-events/commissioners-meeting-2/?mc_id=24
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ea9f2e3c77@civicsid
-DTSTAMP:20261217T171357Z
+DTSTAMP:20261217T202325Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:City Council Meeting (City of Plummer)
 LOCATION:Plummer City Hall
