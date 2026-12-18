@@ -38,6 +38,10 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m pytest -q tests
+      - name: Build the pages
+        # Pages come from tools/pages/gen.py and the shared builder in the
+        # engine, so a change to the engine reaches this site the same night.
+        run: python tools/pages/gen.py
       - name: Build the calendar data
         shell: bash   # with pipefail, so a crash shows up instead of hiding behind tee
         run: python pipeline/build.py | tee "$GITHUB_STEP_SUMMARY"
@@ -55,7 +59,7 @@ jobs:
         run: |
           git config user.name "civicsid-bot"
           git config user.email "civicsid-bot@users.noreply.github.com"
-          git add site/data
+          git add site
           git diff --cached --quiet || git commit -m "Refresh calendar data"
           # If another run saved data meanwhile, keep this run's fresher data.
           git pull --rebase -X theirs origin main

@@ -1,0 +1,32 @@
+:root {
+  /* CivicsID palette, November 2026: garnet (Idaho's state gem) as the accent,
+     on wheat and cream, with tan as a second accent. Garnet is for text, links,
+     buttons and rules; wheat and cream carry the large areas. */
+  --garnet: #7A1F2E; --garnet-dark: #5C1522; --garnet-medium: #9E2B3E; --garnet-light: #F2D7DB;
+  --wheat: #F3E3C8; --wheat-light: #F6EBDA; --tan: #B8874A; --tan-light: #D8BE98; --cream: #FBF6EE;
+
+  --ground: var(--cream); --ink: #2E1D1A; --petrol: var(--garnet); --muted: rgb(74 40 34 / 0.75);
+  --line: rgb(184 135 74 / 0.35); --chip-line: #A87A41; --tint: var(--wheat-light); --card: #FFFFFF;
+  --accent: var(--garnet); --accent-soft: var(--wheat-light); --accent-ink: var(--garnet-dark);
+  --alert-soft: var(--garnet-light); --alert-ink: var(--garnet);
+  --focus: var(--garnet-medium);
+  --hero-bg: var(--wheat); --hero-ink: #2E1D1A; --hero-heading: var(--garnet-dark); --hero-rule: var(--garnet);
+  --hero-accent: #8A5A22; --field-line: var(--tan-light);
+  --btn-bg: var(--garnet); --btn-ink: #FFFFFF;
+  --brand-accent: var(--tan); --brand-badge: #C8102E; --brand-navy: var(--garnet-dark); --notice-focus: var(--wheat);
+  --sans: "Inter", Arial, system-ui, sans-serif;
+  --display: "Source Serif 4", "Times New Roman", Times, serif;
+  --condensed: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+}
+/* Always the light wheat look, whatever the device's dark-mode setting.
+   (A dark palette is kept under data-theme="dark" for later use.) */
+:root { color-scheme: light; }
+:root[data-theme="dark"] {
+  --ground: #1C1311; --ink: #F7EFE5; --petrol: #F2B8C1; --muted: rgb(247 239 229 / 0.76);
+  --line: rgb(216 190 152 / 0.25); --chip-line: rgb(216 190 152 / 0.5); --tint: rgb(216 190 152 / 0.12); --card: #281B18;
+  --accent: #E3C08F; --accent-soft: rgb(227 192 143 / 0.16); --accent-ink: #F3E3C8;
+  --alert-soft: rgb(242 184 193 / 0.16); --alert-ink: #F2B8C1; --focus: #E3C08F;
+  --hero-bg: #2A1A17; --hero-ink: #F7EFE5; --hero-heading: #F3E3C8; --hero-rule: #9E2B3E;
+  --hero-accent: #E3C08F; --field-line: rgb(216 190 152 / 0.5);
+  --btn-bg: #9E2B3E; --btn-ink: #FFFFFF; --brand-accent: #E3C08F; --brand-navy: #3B1219;
+}

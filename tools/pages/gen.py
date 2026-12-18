@@ -6,98 +6,14 @@ sys.path.insert(0, str(Path(__file__).parent))
 import guides_a, guides_b, guides_c, guides_es
 
 SITE = Path(__file__).resolve().parents[2] / "site"
-FONTS = ('<link rel="preload" href="{up}fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
-         '<link rel="preload" href="{up}fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>')
-SITE_URL = "https://civicsid.org/"
+# The shared page builder (head, banner, footer, guide and Engage templates,
+# search tags) lives in the Civics engine, checked out into engine/.
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "engine" / "pages"))
+from framework import Site, REPORT  # noqa: E402
+
+site = Site()
 # The reps page also loads the Idaho State Tax Commission's district map (JSONP).
 REPS_SCRIPTS = " https://services.arcgis.com"
-REPORT = "admin@barnoneinc.org"
-NOTICE = '<aside class="notice" aria-label="About CivicsID">A project of BarNone, a nonprofit. Not affiliated with any government agency.</aside>'
-BY = ('<p class="by-barnone"><a href="https://barnoneinc.org"><img src="{up}barnone-phoenix.png" alt="" width="28" height="28">'
-      '<span>A service of <strong>BarNone, Inc.</strong></span></a> An independent nonprofit. CivicsID is not a government website, '
-      'is not affiliated with any government agency, and does not speak for any public office.</p>')
-
-
-def head(title, up, desc, share=None, lang="en", scripts=""):
-    """scripts: extra hosts this page may load scripts from, for its CSP."""
-    share = share or title.split(" | ")[0]
-    return f'''<!doctype html>
-<html lang="{lang}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://geocoding.geo.census.gov{scripts}; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-LX7ZHY36PL"></script>
-<script src="{up}analytics.js"></script>
-<title>{html.escape(title)}</title>
-<meta name="description" content="{html.escape(desc, quote=True)}">
-<meta property="og:site_name" content="CivicsID">
-<meta property="og:title" content="{html.escape(share, quote=True)}">
-<meta property="og:description" content="{html.escape(desc, quote=True)}">
-<meta property="og:type" content="website">
-<meta property="og:image" content="{SITE_URL}{"share-es.png" if lang == "es" else "share.png"}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{"CivicsID: Participa, Idaho." if lang == "es" else "CivicsID: Get Engaged, Idaho."}">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#7A1F2E">
-<link rel="manifest" href="{up}manifest.webmanifest">
-<link rel="icon" href="{up}favicon.ico" sizes="32x32">
-<link rel="icon" href="{up}icon-192.png" type="image/png">
-<link rel="apple-touch-icon" href="{up}apple-touch-icon.png">
-<meta name="apple-mobile-web-app-title" content="CivicsID">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-{FONTS.format(up=up)}
-<link rel="stylesheet" href="{up}styles.css">
-<script src="{up}app-install.js" defer></script>
-</head>
-<body>'''
-
-
-NAV = {"en": ("Community Calendar", "Calendar", "Engage", "My representatives", "My reps", "Main", "Legislature", "Legislature"),
-       "es": ("Calendario comunitario", "Calendario", "Participe", "Mis representantes", "Mis reps", "Principal", "Legislatura (en inglés)", "Legislatura")}
-
-
-def top(up, current, lang="en", alt=None, reps_up=None):
-    """alt: link to this page in the other language."""
-    cal, cal_s, eng, reps, reps_s, main, leg, leg_s = NAV[lang]
-    notice = NOTICE if lang == "en" else '<aside class="notice" aria-label="Acerca de CivicsID">Un proyecto de BarNone, una organización sin fines de lucro. No está afiliado a ninguna agencia de gobierno.</aside>'
-    switch = (f'\n  <a class="lang-switch" href="{alt}" lang="{"es" if lang == "en" else "en"}" hreflang="{"es" if lang == "en" else "en"}">{"Español" if lang == "en" else "English"}</a>' if alt else "")
-    def a(href, label, key, short=None):
-        cur = ' aria-current="page"' if key == current else ""
-        if href == "index.html":  # link the calendar by its folder address, the one search engines index
-            href = "" if up else "./"
-        if short:  # a shorter label on phones; the full name stays for screen readers
-            return f'    <a href="{up}{href}"{cur} aria-label="{label}"><span class="full">{label}</span><span class="short">{short}</span></a>'
-        return f'    <a href="{up}{href}"{cur}>{label}</a>'
-    reps_href = (reps_up or up) + "reps.html"
-    reps_link = a("reps.html", reps, "reps", reps_s).replace(f'href="{up}reps.html"', f'href="{reps_href}"')
-    # The Legislature page is English only; Spanish pages link to it from /es/.
-    leg_link = a("legislature.html", leg, "legislature", leg_s if leg_s != leg else None)
-    if lang == "es":
-        leg_link = leg_link.replace(f'href="{up}legislature.html"', f'href="{up}../legislature.html" hreflang="en"')
-    return f'''{notice}
-
-<header class="top"><div class="wrap">
-  <a class="brand" href="{up or './'}">Civics<span>ID</span></a>{switch}
-  <nav aria-label="{main}">
-{a("index.html", cal, "calendar", cal_s)}
-{a("engage.html", eng, "engage")}
-{leg_link}
-{reps_link}
-  </nav>
-</div></header>'''
-
-
-def footer(up, first):
-    return f'''<footer><div class="wrap">
-  <p>{first}</p>
-  {BY.format(up=up)}
-  <p class="footer-links"><a href="{up}about.html">About</a> · <a href="{up}privacy.html">Privacy</a> · <a href="{up}about.html#accessibility">Accessibility</a> · <a href="mailto:{REPORT}?subject=CivicsID%3A%20report%20a%20problem">Report a problem or a missing meeting</a></p>
-</div></footer>'''
 
 
 # Search and share descriptions for guides whose lede runs past 160 characters,
@@ -177,30 +93,8 @@ for _k, _v in TITLE_SEO.items():
 # ---------- guides ----------
 ALL = {**guides_a.G, **guides_b.G, **guides_c.G}
 for slug, g in ALL.items():
-    sources = "\n".join(f'    <li><a href="{html.escape(u, quote=True)}" rel="noopener">{html.escape(t)}</a></li>' for u, t in g["sources"])
-    script = '\n<script src="../local.js"></script>' if 'class="near-you"' in g["body"] else ""
-    page = f'''{head(TITLE_SEO.get(slug, g["title"]) + " | CivicsID", "../", DESC.get(slug, g["lede"]), g["title"])}
-<a class="skip" href="#guide">Skip to guide</a>
-{top("../", "engage", alt=("../es/guides/" + slug + ".html") if slug in guides_es.G else "../es/engage.html")}
-
-<main class="wrap narrow guide" id="guide">
-  <p class="eyebrow"><a href="../engage.html">Engage</a> · {g["cat"]}</p>
-  <h1>{html.escape(g["title"])}</h1>
-  <p class="lede">{html.escape(g["lede"])}</p>
-{g["body"].strip(chr(10))}
-
-  <h2>Sources</h2>
-  <ul class="sources-list">
-{sources}
-  </ul>
-  <p class="muted">Last reviewed November 2026. This guide is general information, not legal advice. Rules change, so check the linked sources before you rely on a deadline.</p>
-</main>
-
-{footer("../", "Every guide lists its sources so you can check them yourself.")}{script}
-</body>
-</html>
-'''
-    (SITE / "guides" / f"{slug}.html").write_text(page)
+    site.guide(slug, g, title=TITLE_SEO.get(slug), desc=DESC.get(slug),
+               alt=("../es/guides/" + slug + ".html") if slug in guides_es.G else "../es/engage.html")
 
 # ---------- engage ----------
 SECTIONS = [
@@ -253,9 +147,7 @@ for i, (heading, items) in enumerate(SECTIONS):
         rows.append(f'    <li><a href="{href}">{html.escape(label)}<span>{html.escape(blurb)}</span></a></li>')
     blocks.append(f'  <h2{style}>{heading}</h2>\n  <ul class="guide-links">\n' + "\n".join(rows) + "\n  </ul>")
 assert listed == set(ALL), (listed ^ set(ALL))
-(SITE / "engage.html").write_text(f'''{head("Idaho civics guides: how to take part | CivicsID", "", "Plain-language guides to how government works in Idaho and where you can step in.")}
-<a class="skip" href="#guides">Skip to guides</a>
-{top("", "engage", alt="es/engage.html")}
+site.page("engage.html", body=f'''
 
 <section class="hero plain"><div class="wrap">
   <h1>Engage: how to take part, from your block to Congress.</h1>
@@ -266,15 +158,16 @@ assert listed == set(ALL), (listed ^ set(ALL))
 {chr(10).join(chr(10) + b if i else b for i, b in enumerate(blocks))}
 </main>
 
-{footer("", "Guides are written in plain language, list their sources, and are built to work with screen readers.")}
-</body>
-</html>
-''')
+''',
+          title="Idaho civics guides: how to take part | CivicsID",
+          desc="Plain-language guides to how government works in Idaho and where you can step in.",
+          current="engage",
+          alt="es/engage.html",
+          skip=("#guides", "Skip to guides"),
+          foot="Guides are written in plain language, list their sources, and are built to work with screen readers.")
 
 # ---------- calendar ----------
-(SITE / "index.html").write_text(f'''{head("CivicsID: Idaho public meetings calendar and guides", "", "See what your city council, county commissioners, library board and the Idaho Legislature are deciding this week, and how to make your voice heard.", "Get Engaged, Idaho: what your community is deciding this week")}
-<a class="skip" href="#events">Skip to events</a>
-{top("", "calendar", alt="es/")}
+site.page("index.html", body=f'''
 
 <section class="hero"><div class="wrap">
   <p class="eyebrow light">Community Calendar</p>
@@ -338,17 +231,20 @@ assert listed == set(ALL), (listed ^ set(ALL))
   </aside>
 </div>
 
-{footer("", 'Listings come straight from public agency calendars and are refreshed every night. <span id="updated"></span> Schedules change, so confirm with the host before you go.')}
+''',
+          title="CivicsID: Idaho public meetings calendar and guides",
+          desc="See what your city council, county commissioners, library board and the Idaho Legislature are deciding this week, and how to make your voice heard.",
+          share="Get Engaged, Idaho: what your community is deciding this week",
+          current="calendar",
+          alt="es/",
+          skip=("#events", "Skip to events"),
+          foot='Listings come straight from public agency calendars and are refreshed every night. <span id="updated"></span> Schedules change, so confirm with the host before you go.',
+          tail=f'''
 
-<script src="app.js"></script>
-</body>
-</html>
-''')
+<script src="app.js"></script>''')
 
 # ---------- representatives ----------
-(SITE / "reps.html").write_text(f'''{head("Who represents me in Idaho? Find your district | CivicsID", "", "Enter an Idaho street address to see every district you live in, your state legislators and members of Congress, and where to find city and county officials.", scripts=REPS_SCRIPTS)}
-<a class="skip" href="#results">Skip to results</a>
-{top("", "reps", alt="es/reps.html")}
+site.page("reps.html", body=f'''
 
 <section class="hero"><div class="wrap">
   <h1>Find who represents you.</h1>
@@ -370,19 +266,22 @@ assert listed == set(ALL), (listed ^ set(ALL))
   <p class="muted" style="margin-top: 24px">Not sure what to say once you have a name? Read <a href="guides/contact-your-representatives.html">how to contact the people who represent you</a>.</p>
 </main>
 
-{footer("", "State legislators come from Open States, a public roster built from the Idaho Legislature's member pages, and members of Congress from a public roster. Both are refreshed nightly. County links cover all 44 of Idaho's counties. City links cover 199 cities, using the state's directory of city clerks where a city has no website of its own.")}
+''',
+          title="Who represents me in Idaho? Find your district | CivicsID",
+          desc="Enter an Idaho street address to see every district you live in, your state legislators and members of Congress, and where to find city and county officials.",
+          scripts=REPS_SCRIPTS,
+          current="reps",
+          alt="es/reps.html",
+          skip=("#results", "Skip to results"),
+          foot="State legislators come from Open States, a public roster built from the Idaho Legislature's member pages, and members of Congress from a public roster. Both are refreshed nightly. County links cover all 44 of Idaho's counties. City links cover 199 cities, using the state's directory of city clerks where a city has no website of its own.",
+          tail=f'''
 
 <script src="local.js"></script>
 <script src="districts.js"></script>
-<script src="reps.js"></script>
-</body>
-</html>
-''')
+<script src="reps.js"></script>''')
 print(len(ALL), "guides written")
 
-(SITE / "legislature.html").write_text(f'''{head("Idaho Legislature committee schedule | CivicsID", "", "Every Idaho Legislature committee meeting coming up, with agendas, the bills on them, and how to testify in person or remotely.", "The Idaho Legislature, day by day")}
-<a class="skip" href="#hearings">Skip to hearings</a>
-{top("", "legislature", alt="es/")}
+site.page("legislature.html", body=f'''
 
 <section class="hero"><div class="wrap">
   <p class="eyebrow light">Idaho Legislature</p>
@@ -426,54 +325,24 @@ print(len(ALL), "guides written")
   </aside>
 </div>
 
-{footer("", "Committee meetings, agendas and bill lists come from the Idaho Legislature's own committee agendas, refreshed nightly. Agendas can change; check the committee's page before you go.")}
+''',
+          title="Idaho Legislature committee schedule | CivicsID",
+          desc="Every Idaho Legislature committee meeting coming up, with agendas, the bills on them, and how to testify in person or remotely.",
+          share="The Idaho Legislature, day by day",
+          current="legislature",
+          alt="es/",
+          skip=("#hearings", "Skip to hearings"),
+          foot="Committee meetings, agendas and bill lists come from the Idaho Legislature's own committee agendas, refreshed nightly. Agendas can change; check the committee's page before you go.",
+          tail=f'''
 
-<script src="legislature.js"></script>
-</body>
-</html>
-''')
+<script src="legislature.js"></script>''')
 
 
 # ---------- Spanish (site/es/) ----------
 ES = SITE / "es"
 (ES / "guides").mkdir(parents=True, exist_ok=True)
-FOOT_ES = ('<p class="by-barnone"><a href="https://barnoneinc.org"><img src="{up}barnone-phoenix.png" alt="" width="28" height="28">'
-           '<span>Un servicio de <strong>BarNone, Inc.</strong></span></a> Una organización independiente sin fines de lucro. CivicsID no es un sitio '
-           'de gobierno, no está afiliado a ninguna agencia de gobierno y no habla en nombre de ningún cargo público.</p>')
-
-
-def footer_es(up, first):
-    return f'''<footer><div class="wrap">
-  <p>{first}</p>
-  {FOOT_ES.format(up=up)}
-  <p class="footer-links"><a href="{up}es/about.html">Acerca de CivicsID</a> · <a href="{up}es/privacy.html">Privacidad</a> · <a href="{up}es/about.html#accesibilidad">Accesibilidad</a> · <a href="mailto:{REPORT}?subject=CivicsID%3A%20reportar%20un%20problema">Reportar un problema o una reunión que falta</a></p>
-</div></footer>'''
-
-
 for slug, g in guides_es.G.items():
-    sources = "\n".join(f'    <li><a href="{html.escape(u, quote=True)}" rel="noopener">{html.escape(t)}</a></li>' for u, t in g["sources"])
-    script = '\n<script src="../../local.js"></script>' if 'class="near-you"' in g["body"] else ""
-    (ES / "guides" / f"{slug}.html").write_text(f'''{head(TITLE_ES.get(slug, g["title"]) + " | CivicsID", "../../", DESC_ES.get(slug, g["lede"]), lang="es")}
-<a class="skip" href="#guide">Ir a la guía</a>
-{top("../", "engage", lang="es", alt="../../guides/" + slug + ".html")}
-
-<main class="wrap narrow guide" id="guide">
-  <p class="eyebrow"><a href="../engage.html">Participe</a> · {g["cat"]}</p>
-  <h1>{html.escape(g["title"])}</h1>
-  <p class="lede">{html.escape(g["lede"])}</p>
-{g["body"].strip(chr(10))}
-
-  <h2>Fuentes</h2>
-  <ul class="sources-list">
-{sources}
-  </ul>
-  <p class="muted">Revisado en noviembre de 2026. Esta guía es información general, no asesoría legal. Las reglas cambian, así que revise las fuentes antes de depender de un plazo.</p>
-</main>
-
-{footer_es("../../", "Cada guía cita sus fuentes para que usted pueda verificarlas.")}{script}
-</body>
-</html>
-'''.replace('href="../../styles.css"', 'href="../../styles.css"'))
+    site.guide(slug, g, lang="es", title=TITLE_ES.get(slug), desc=DESC_ES.get(slug), alt="../../guides/" + slug + ".html")
 
 # Same sections and order as the English Engage page.
 ES_SECTIONS = [
@@ -526,9 +395,7 @@ for i, (heading, items) in enumerate(ES_SECTIONS):
         rows.append(f'    <li><a href="{href}">{html.escape(label)}<span>{html.escape(blurb)}</span></a></li>')
     es_blocks.append(f'  <h2{style}>{heading}</h2>\n  <ul class="guide-links">\n' + "\n".join(rows) + "\n  </ul>")
 assert es_listed == set(guides_es.G), (es_listed ^ set(guides_es.G))
-(ES / "engage.html").write_text(f'''{head("Participe | CivicsID", "../", "Guías en lenguaje sencillo sobre cómo funciona el gobierno en Idaho y dónde puede participar.", lang="es")}
-<a class="skip" href="#guides">Ir a las guías</a>
-{top("", "engage", lang="es", alt="../engage.html")}
+site.page("es/engage.html", body=f'''
 
 <section class="hero plain"><div class="wrap">
   <h1>Participe: cómo tomar parte, desde su cuadra hasta el Congreso.</h1>
@@ -539,14 +406,15 @@ assert es_listed == set(guides_es.G), (es_listed ^ set(guides_es.G))
 {chr(10).join(es_blocks)}
 </main>
 
-{footer_es("../", "Las guías están escritas en lenguaje sencillo, citan sus fuentes y funcionan con lectores de pantalla.")}
-</body>
-</html>
-'''.replace('href="styles.css"', 'href="../styles.css"').replace('src="barnone-phoenix.png"', 'src="../barnone-phoenix.png"'))
+''',
+          title="Participe | CivicsID",
+          desc="Guías en lenguaje sencillo sobre cómo funciona el gobierno en Idaho y dónde puede participar.",
+          current="engage",
+          alt="../engage.html",
+          skip=("#guides", "Ir a las guías"),
+          foot="Las guías están escritas en lenguaje sencillo, citan sus fuentes y funcionan con lectores de pantalla.")
 
-(ES / "index.html").write_text(f'''{head("Participe en Idaho | CivicsID", "../", "Vea lo que deciden esta semana su concejo municipal, los comisionados del condado, la junta de la biblioteca y la Legislatura de Idaho, y cómo hacerse escuchar.", "Participe en Idaho: lo que su comunidad decide esta semana", lang="es")}
-<a class="skip" href="#events">Ir a las reuniones</a>
-{top("", "calendar", lang="es", alt="../")}
+site.page("es/index.html", body=f'''
 
 <section class="hero"><div class="wrap">
   <p class="eyebrow light">Calendario comunitario</p>
@@ -610,12 +478,17 @@ assert es_listed == set(guides_es.G), (es_listed ^ set(guides_es.G))
   </aside>
 </div>
 
-{footer_es("../", 'Las reuniones vienen directamente de los calendarios públicos de cada agencia y se actualizan cada noche. <span id="updated"></span> Los horarios cambian, así que confirme con la entidad antes de ir.')}
+''',
+          title="Participe en Idaho | CivicsID",
+          desc="Vea lo que deciden esta semana su concejo municipal, los comisionados del condado, la junta de la biblioteca y la Legislatura de Idaho, y cómo hacerse escuchar.",
+          share="Participe en Idaho: lo que su comunidad decide esta semana",
+          current="calendar",
+          alt="../",
+          skip=("#events", "Ir a las reuniones"),
+          foot='Las reuniones vienen directamente de los calendarios públicos de cada agencia y se actualizan cada noche. <span id="updated"></span> Los horarios cambian, así que confirme con la entidad antes de ir.',
+          tail=f'''
 
-<script src="../app.js"></script>
-</body>
-</html>
-'''.replace('href="styles.css"', 'href="../styles.css"').replace('src="barnone-phoenix.png"', 'src="../barnone-phoenix.png"'))
+<script src="../app.js"></script>''')
 print("Spanish pages written:", len(guides_es.G) + 2)
 
 
@@ -658,33 +531,33 @@ PRIV_ES = """
   </ul>
   <p class="muted">Actualizado en diciembre de 2026. Preguntas: {REPORT}.</p>
 """
-(SITE / "privacy.html").write_text(f'''{head("Privacy | CivicsID", "", "CivicsID has no accounts or ads, and it uses Google Analytics to count visits.")}
-<a class="skip" href="#privacy">Skip to content</a>
-{top("", "", alt="es/privacy.html")}
+site.page("privacy.html", body=f'''
 <main class="wrap narrow guide" id="privacy">
   <h1>Privacy</h1>
 {PRIV_EN.format(REPORT=REPORT)}
 </main>
-{footer("", "CivicsID is free to use and asks nothing of you.")}
-</body>
-</html>
-''')
-(ES / "privacy.html").write_text(f'''{head("Privacidad | CivicsID", "../", "CivicsID no tiene cuentas ni anuncios, y usa Google Analytics para contar las visitas.", lang="es")}
-<a class="skip" href="#privacy">Ir al contenido</a>
-{top("", "", lang="es", alt="../privacy.html")}
+''',
+          title="Privacy | CivicsID",
+          desc="CivicsID has no accounts or ads, and it uses Google Analytics to count visits.",
+          current="",
+          alt="es/privacy.html",
+          skip=("#privacy", "Skip to content"),
+          foot="CivicsID is free to use and asks nothing of you.")
+site.page("es/privacy.html", body=f'''
 <main class="wrap narrow guide" id="privacy">
   <h1>Privacidad</h1>
 {PRIV_ES.format(REPORT=REPORT)}
 </main>
-{footer_es("../", "CivicsID es gratis y no le pide nada.")}
-</body>
-</html>
-'''.replace('href="styles.css"', 'href="../styles.css"').replace('src="barnone-phoenix.png"', 'src="../barnone-phoenix.png"'))
+''',
+          title="Privacidad | CivicsID",
+          desc="CivicsID no tiene cuentas ni anuncios, y usa Google Analytics para contar las visitas.",
+          current="",
+          alt="../privacy.html",
+          skip=("#privacy", "Ir al contenido"),
+          foot="CivicsID es gratis y no le pide nada.")
 print("privacy pages written")
 
-(ES / "reps.html").write_text(f'''{head("Quién le representa | CivicsID", "../", "Escriba una dirección de Idaho para ver sus distritos, sus legisladores estatales y miembros del Congreso, y dónde encontrar a los funcionarios locales.", lang="es", scripts=REPS_SCRIPTS)}
-<a class="skip" href="#results">Ir a los resultados</a>
-{top("", "reps", lang="es", alt="../reps.html")}
+site.page("es/reps.html", body=f'''
 
 <section class="hero"><div class="wrap">
   <h1>Encuentre quién le representa.</h1>
@@ -706,14 +579,19 @@ print("privacy pages written")
   <p class="muted" style="margin-top: 24px">¿No sabe qué decir cuando ya tiene un nombre? Lea <a href="guides/contact-your-representatives.html">cómo comunicarse con quienes le representan</a>.</p>
 </main>
 
-{footer_es("../", "Los legisladores estatales vienen de Open States, una lista pública basada en las páginas de miembros de la Legislatura de Idaho, y los miembros del Congreso de una lista pública. Ambas se actualizan cada noche. Los enlaces de condados cubren los 44 condados de Idaho. Los de ciudades cubren 199 ciudades, con el directorio estatal de secretarios municipales cuando una ciudad no tiene sitio web propio. Los sitios enlazados están en inglés.")}
+''',
+          title="Quién le representa | CivicsID",
+          desc="Escriba una dirección de Idaho para ver sus distritos, sus legisladores estatales y miembros del Congreso, y dónde encontrar a los funcionarios locales.",
+          scripts=REPS_SCRIPTS,
+          current="reps",
+          alt="../reps.html",
+          skip=("#results", "Ir a los resultados"),
+          foot="Los legisladores estatales vienen de Open States, una lista pública basada en las páginas de miembros de la Legislatura de Idaho, y los miembros del Congreso de una lista pública. Ambas se actualizan cada noche. Los enlaces de condados cubren los 44 condados de Idaho. Los de ciudades cubren 199 ciudades, con el directorio estatal de secretarios municipales cuando una ciudad no tiene sitio web propio. Los sitios enlazados están en inglés.",
+          tail=f'''
 
 <script src="../local.js"></script>
 <script src="../districts.js"></script>
-<script src="../reps.js"></script>
-</body>
-</html>
-'''.replace('href="styles.css"', 'href="../styles.css"').replace('src="barnone-phoenix.png"', 'src="../barnone-phoenix.png"'))
+<script src="../reps.js"></script>''')
 print("Spanish reps page written")
 
 
@@ -762,129 +640,33 @@ ABOUT_ES = """
   <h2 id="accesibilidad">Accesibilidad</h2>
   <p>Buscamos cumplir con las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, nivel AA. Las páginas funcionan con teclado y con lectores de pantalla, el texto cumple con los estándares de contraste y el sitio funciona en teléfonos. Si algo le impide usar el sitio, por favor <a href="mailto:{REPORT}?subject=CivicsID%3A%20accesibilidad">díganoslo</a> y lo corregiremos.</p>
 """
-(SITE / "about.html").write_text(f'''{head("About | CivicsID", "", "Who runs CivicsID, where its meeting listings come from, how current they are, how to report a mistake, and our accessibility statement.")}
-<a class="skip" href="#about">Skip to content</a>
-{top("", "", alt="es/about.html")}
+site.page("about.html", body=f'''
 <main class="wrap narrow guide" id="about">
   <h1>About CivicsID</h1>
 {ABOUT_EN.format(REPORT=REPORT, up="")}
 </main>
-{footer("", "CivicsID is free to use and asks nothing of you.")}
-</body>
-</html>
-''')
-(ES / "about.html").write_text(f'''{head("Acerca de CivicsID | CivicsID", "../", "Quién administra CivicsID, de dónde vienen las reuniones, qué tan actualizadas están, cómo reportar un error y nuestra declaración de accesibilidad.", lang="es")}
-<a class="skip" href="#about">Ir al contenido</a>
-{top("", "", lang="es", alt="../about.html")}
+''',
+          title="About | CivicsID",
+          desc="Who runs CivicsID, where its meeting listings come from, how current they are, how to report a mistake, and our accessibility statement.",
+          current="",
+          alt="es/about.html",
+          skip=("#about", "Skip to content"),
+          foot="CivicsID is free to use and asks nothing of you.")
+site.page("es/about.html", body=f'''
 <main class="wrap narrow guide" id="about">
   <h1>Acerca de CivicsID</h1>
 {ABOUT_ES.format(REPORT=REPORT, up="")}
 </main>
-{footer_es("../", "CivicsID es gratis y no le pide nada.")}
-</body>
-</html>
-'''.replace('href="styles.css"', 'href="../styles.css"').replace('src="barnone-phoenix.png"', 'src="../barnone-phoenix.png"'))
+''',
+          title="Acerca de CivicsID | CivicsID",
+          desc="Quién administra CivicsID, de dónde vienen las reuniones, qué tan actualizadas están, cómo reportar un error y nuestra declaración de accesibilidad.",
+          current="",
+          alt="../about.html",
+          skip=("#about", "Ir al contenido"),
+          foot="CivicsID es gratis y no le pide nada.")
 print("about pages written")
 
 
 
 
-# Every page's intro band is a named region, so screen reader users can jump
-# to it and nothing on the page sits outside a landmark.
-for page in SITE.rglob("*.html"):
-    text = page.read_text()
-    label = "Introducción" if '<html lang="es">' in text else "Introduction"
-    fixed = re.sub(r'<section class="hero', f'<section aria-label="{label}" class="hero', text)
-    if fixed != text:
-        page.write_text(fixed)
-
-
-# Search engines: each page names its one true address (canonical), points to
-# its translation (hreflang), and the home pages say who runs the site. Then a
-# sitemap lists every page, and robots.txt points to it.
-def page_url(rel):
-    rel = rel.replace("\\", "/")
-    if rel == "index.html":
-        return SITE_URL
-    if rel.endswith("/index.html"):
-        return SITE_URL + rel[: -len("index.html")]
-    return SITE_URL + rel
-
-
-def twin(rel):
-    """The same page in the other language, or None if it isn't translated."""
-    other = rel[3:] if rel.startswith("es/") else "es/" + rel
-    return other if (SITE / other).exists() else None
-
-
-ORG = {
-    "@context": "https://schema.org",
-    "@graph": [
-        {"@type": "WebSite", "@id": SITE_URL + "#site", "name": "CivicsID", "alternateName": ["Civics ID", "Civics Idaho"], "url": SITE_URL,
-         "inLanguage": ["en", "es"], "publisher": {"@id": "https://barnoneinc.org/#org"},
-         "description": "A free calendar of what Idaho's city councils, county commissions, school and library boards and the Legislature are deciding, with plain-language guides to taking part."},
-        {"@type": "NGO", "@id": "https://barnoneinc.org/#org", "name": "BarNone", "url": "https://barnoneinc.org",
-         "logo": SITE_URL + "barnone-phoenix.png"},
-    ],
-}
-
-pages = sorted(p.relative_to(SITE).as_posix() for p in SITE.rglob("*.html") if p.name != "404.html")
-MARK = "<!-- seo -->"
-for rel in pages:
-    page = SITE / rel
-    text = re.sub(re.escape(MARK) + r".*?" + re.escape(MARK) + "\n", "", page.read_text(), flags=re.S)
-    tags = [f'<link rel="canonical" href="{page_url(rel)}">',
-            f'<meta property="og:url" content="{page_url(rel)}">']
-    other = twin(rel)
-    if other:
-        en, es = (other, rel) if rel.startswith("es/") else (rel, other)
-        tags += [f'<link rel="alternate" hreflang="en" href="{page_url(en)}">',
-                 f'<link rel="alternate" hreflang="es" href="{page_url(es)}">',
-                 f'<link rel="alternate" hreflang="x-default" href="{page_url(en)}">']
-    if rel in ("index.html", "es/index.html"):
-        tags.append('<script type="application/ld+json">' + json.dumps(ORG).replace("</", "<\\/") + "</script>")
-    block = MARK + "\n" + "\n".join(tags) + "\n" + MARK + "\n"
-    page.write_text(text.replace("</head>", block + "</head>", 1))
-
-entries = []
-for rel in pages:
-    links = ""
-    other = twin(rel)
-    if other:
-        en, es = (other, rel) if rel.startswith("es/") else (rel, other)
-        links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{page_url(r)}"/>'
-                        for l, r in (("en", en), ("es", es), ("x-default", en)))
-    entries.append(f"  <url>\n    <loc>{page_url(rel)}</loc>{links}\n  </url>")
-(SITE / "sitemap.xml").write_text(
-    '<?xml version="1.0" encoding="UTF-8"?>\n'
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-    + "\n".join(entries) + "\n</urlset>\n")
-# The per-county feeds and calendar files are for feed readers and calendar apps,
-# not search: many are nearly empty and look alike, so search engines skip them.
-(SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /data/feeds/\nDisallow: /data/ics/\n\nSitemap: {SITE_URL}sitemap.xml\n")
-print(f"search pieces written: {len(pages)} pages in the sitemap")
-
-
-# ---------- page not found ----------
-# GitHub Pages serves 404.html for any address that doesn't exist, at any
-# depth, so every link in it starts from the site root. Written last so it
-# stays out of the sitemap and carries no canonical address.
-(SITE / "404.html").write_text(f'''{head("Page not found | CivicsID", "/", "That page isn't here. Head back to the CivicsID calendar, guides or representatives lookup.").replace("</head>", '<meta name="robots" content="noindex">' + chr(10) + "</head>")}
-<a class="skip" href="#notfound">Skip to content</a>
-{top("/", "", alt="/es/")}
-<main class="wrap narrow guide" id="notfound">
-  <h1>We can't find that page.</h1>
-  <p>The address may be mistyped, or the page may have moved. Here's where most people are headed:</p>
-  <ul>
-    <li><a href="/">Community Calendar</a>: what your city, county, school board and the Legislature are deciding.</li>
-    <li><a href="/engage.html">Engage</a>: plain-language guides to taking part.</li>
-    <li><a href="/reps.html">My representatives</a>: who represents you, by address.</li>
-  </ul>
-  <p lang="es">¿Busca la versión en español? Vaya al <a href="/es/" hreflang="es">calendario en español</a>.</p>
-  <p class="muted">Followed a link on this site to get here? <a href="mailto:{REPORT}?subject=CivicsID%3A%20broken%20link">Tell us</a> and we'll fix it.</p>
-</main>
-{footer("/", "CivicsID is free to use and asks nothing of you.")}
-</body>
-</html>
-''')
-print("404 page written")
+site.finish("A free calendar of what Idaho's city councils, county commissions, school and library boards and the Legislature are deciding, with plain-language guides to taking part.")
