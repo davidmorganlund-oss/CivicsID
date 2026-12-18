@@ -4,14 +4,21 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-17T13:52:17-07:00</updated>
+  <updated>2026-12-17T18:13:26-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:f9b93754108c:new</id>
     <title>New meeting: Code Board of Appeals (2027-01-07 17:30)</title>
     <updated>2026-12-17T12:00:00Z</updated>
     <link href="https://lewistonid.portal.civicclerk.com/event/2098/overview"/>
-    <summary>City of Lewiston · 2027-01-07 17:30 (PT) · 215 D St., Lewiston</summary>
+    <summary>City of Lewiston · 2027-01-07 17:30 (PT) · 215 D St., Lewiston · On the agenda: NOMINATION FOR AND ELECTION OF BOARD CHAIRPERSON FOR THE CALENDAR YEAR 2027; NOMINATION FOR AND ELECTION OF BOARD VICE-CHAIRPERSON FOR THE CALENDAR YEAR 2027</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f9b93754108c:agenda</id>
+    <title>Agenda posted: Code Board of Appeals (2027-01-07 17:30)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://lewistonid.portal.civicclerk.com/event/2098/files"/>
+    <summary>City of Lewiston · 2027-01-07 17:30 (PT) · 215 D St., Lewiston · On the agenda: NOMINATION FOR AND ELECTION OF BOARD CHAIRPERSON FOR THE CALENDAR YEAR 2027; NOMINATION FOR AND ELECTION OF BOARD VICE-CHAIRPERSON FOR THE CALENDAR YEAR 2027</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:0df89e58ee57:agenda</id>

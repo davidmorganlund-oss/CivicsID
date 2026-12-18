@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-17T13:52:17-07:00</updated>
+  <updated>2026-12-17T18:13:26-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:cdd95c18c2b3:new</id>
@@ -12,6 +12,13 @@
     <updated>2026-12-17T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2026-12-22 15:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Two Factor Authentication and Network Security Briefing (G. Adams); Branding and Cohesive Messaging Briefing (E. Martin); 2027 Employee Service Award Ceremony Briefing (R. Taylor); Employee Handbook Revamp Project Briefing (R. Taylor)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d6cbabb686a7:new</id>
+    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-22 09:00)</title>
+    <updated>2026-12-17T12:00:00Z</updated>
+    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
+    <summary>Bonneville County · 2026-12-22 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; Tax Charge Corrections; Appointment of Ethan Martin, Communications &amp; Operations Manager, as County ADA Compliance Coordinator; Review/Decision on Renewal of Worker's Compensation Claims Administrator, Intermountain Claims, for 2027 (ACTION ITEM)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:c1a14b0c2698:new</id>
@@ -123,7 +130,7 @@
     <title>New meeting: Board of Commissioner Public Works Meeting (2026-12-22 10:00)</title>
     <updated>2026-11-18T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-22 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
+    <summary>Bonneville County · 2026-12-22 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Snow Removal Agreement with Caribou County - Continued from 12/08/2026 (ACTION ITEM)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:39e2ee704997:new</id>
