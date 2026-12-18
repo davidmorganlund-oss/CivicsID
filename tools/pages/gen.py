@@ -148,13 +148,38 @@ for _d in (DESC, DESC_ES):
 for _k, _v in TITLE_ES.items():
     assert len(_v + " | CivicsID") <= 60, (_k, len(_v))
 
+# Browser-tab (search result) titles for English guides, worded the way people
+# search, usually with "Idaho" in them. The page heading keeps the full title.
+TITLE_SEO = {
+    "courts": "Idaho court system: how the courts work",
+    "public-records-requests": "Idaho public records: how to request them",
+    "open-meeting-law": "Idaho Open Meeting Law: what it requires",
+    "speak-at-a-public-meeting": "Public comment: how to speak at an Idaho meeting",
+    "boards-and-commissions": "Idaho boards and commissions: how to serve",
+    "campaign-finance": "Idaho campaign finance and Sunshine reports",
+    "state-budgets": "Idaho state budget process and how to weigh in",
+    "federal-budget": "The federal budget process and where you weigh in",
+    "local-government": "How Idaho local government works",
+    "constitution": "The U.S. and Idaho constitutions explained",
+    "state-agencies": "Idaho state agencies: which one does what",
+    "federal-agencies": "Working with federal agencies from Idaho",
+    "running-for-office": "Running for office in Idaho",
+    "state-initiatives": "Idaho initiatives and referendums",
+    "local-ballot-measures": "Idaho local ballot measures: bonds and levies",
+    "volunteer-and-public-service": "Volunteering and public service jobs in Idaho",
+    "contact-your-representatives": "How to contact your Idaho representatives",
+    "weigh-in-on-a-state-bill": "How to testify or weigh in on an Idaho bill",
+}
+for _k, _v in TITLE_SEO.items():
+    assert len(_v + " | CivicsID") <= 60, (_k, len(_v))
+
 
 # ---------- guides ----------
 ALL = {**guides_a.G, **guides_b.G, **guides_c.G}
 for slug, g in ALL.items():
     sources = "\n".join(f'    <li><a href="{html.escape(u, quote=True)}" rel="noopener">{html.escape(t)}</a></li>' for u, t in g["sources"])
     script = '\n<script src="../local.js"></script>' if 'class="near-you"' in g["body"] else ""
-    page = f'''{head(g["title"] + " | CivicsID", "../", DESC.get(slug, g["lede"]))}
+    page = f'''{head(TITLE_SEO.get(slug, g["title"]) + " | CivicsID", "../", DESC.get(slug, g["lede"]), g["title"])}
 <a class="skip" href="#guide">Skip to guide</a>
 {top("../", "engage", alt=("../es/guides/" + slug + ".html") if slug in guides_es.G else "../es/engage.html")}
 
@@ -228,7 +253,7 @@ for i, (heading, items) in enumerate(SECTIONS):
         rows.append(f'    <li><a href="{href}">{html.escape(label)}<span>{html.escape(blurb)}</span></a></li>')
     blocks.append(f'  <h2{style}>{heading}</h2>\n  <ul class="guide-links">\n' + "\n".join(rows) + "\n  </ul>")
 assert listed == set(ALL), (listed ^ set(ALL))
-(SITE / "engage.html").write_text(f'''{head("Engage | CivicsID", "", "Plain-language guides to how government works in Idaho and where you can step in.")}
+(SITE / "engage.html").write_text(f'''{head("Idaho civics guides: how to take part | CivicsID", "", "Plain-language guides to how government works in Idaho and where you can step in.")}
 <a class="skip" href="#guides">Skip to guides</a>
 {top("", "engage", alt="es/engage.html")}
 
@@ -247,7 +272,7 @@ assert listed == set(ALL), (listed ^ set(ALL))
 ''')
 
 # ---------- calendar ----------
-(SITE / "index.html").write_text(f'''{head("Get Engaged, Idaho | CivicsID", "", "See what your city council, county commissioners, library board and the Idaho Legislature are deciding this week, and how to make your voice heard.", "Get Engaged, Idaho: what your community is deciding this week")}
+(SITE / "index.html").write_text(f'''{head("CivicsID: Idaho public meetings calendar and guides", "", "See what your city council, county commissioners, library board and the Idaho Legislature are deciding this week, and how to make your voice heard.", "Get Engaged, Idaho: what your community is deciding this week")}
 <a class="skip" href="#events">Skip to events</a>
 {top("", "calendar", alt="es/")}
 
@@ -258,7 +283,7 @@ assert listed == set(ALL), (listed ^ set(ALL))
   <form class="search" id="search">
     <div class="field">
       <label for="county">County</label>
-      <select id="county"><option value="">All of Idaho</option></select>
+      <select id="county"><option value="">Pick your county</option></select>
     </div>
     <div class="field">
       <label for="city">City</label>
@@ -321,7 +346,7 @@ assert listed == set(ALL), (listed ^ set(ALL))
 ''')
 
 # ---------- representatives ----------
-(SITE / "reps.html").write_text(f'''{head("Who represents you | CivicsID", "", "Enter an Idaho street address to see every district you live in, your state legislators and members of Congress, and where to find city and county officials.", scripts=REPS_SCRIPTS)}
+(SITE / "reps.html").write_text(f'''{head("Who represents me in Idaho? Find your district | CivicsID", "", "Enter an Idaho street address to see every district you live in, your state legislators and members of Congress, and where to find city and county officials.", scripts=REPS_SCRIPTS)}
 <a class="skip" href="#results">Skip to results</a>
 {top("", "reps", alt="es/reps.html")}
 
@@ -355,7 +380,7 @@ assert listed == set(ALL), (listed ^ set(ALL))
 ''')
 print(len(ALL), "guides written")
 
-(SITE / "legislature.html").write_text(f'''{head("The Idaho Legislature, day by day | CivicsID", "", "Every Idaho Legislature committee meeting coming up, with agendas, the bills on them, and how to testify in person or remotely.", "The Idaho Legislature, day by day")}
+(SITE / "legislature.html").write_text(f'''{head("Idaho Legislature committee schedule | CivicsID", "", "Every Idaho Legislature committee meeting coming up, with agendas, the bills on them, and how to testify in person or remotely.", "The Idaho Legislature, day by day")}
 <a class="skip" href="#hearings">Skip to hearings</a>
 {top("", "legislature", alt="es/")}
 
@@ -795,7 +820,7 @@ def twin(rel):
 ORG = {
     "@context": "https://schema.org",
     "@graph": [
-        {"@type": "WebSite", "@id": SITE_URL + "#site", "name": "CivicsID", "url": SITE_URL,
+        {"@type": "WebSite", "@id": SITE_URL + "#site", "name": "CivicsID", "alternateName": ["Civics ID", "Civics Idaho"], "url": SITE_URL,
          "inLanguage": ["en", "es"], "publisher": {"@id": "https://barnoneinc.org/#org"},
          "description": "A free calendar of what Idaho's city councils, county commissions, school and library boards and the Legislature are deciding, with plain-language guides to taking part."},
         {"@type": "NGO", "@id": "https://barnoneinc.org/#org", "name": "BarNone", "url": "https://barnoneinc.org",
