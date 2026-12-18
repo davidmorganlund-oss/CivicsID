@@ -144,28 +144,26 @@ All 44 counties are connected. Hand-entered schedules come only from schedules t
 
 `site/es/` has the calendar, the representatives lookup and all 25 guides in Spanish, listed on `es/engage.html` in the same sections as the English Engage page. The calendar script and the guides' "Near you" box (`local.js`) read `<html lang="es">` and switch their wording; meeting names and agendas stay in English because they come from the hosts. Spanish guides live in `tools/pages/guides_es.py` under the same slugs as the English ones, and every page links to its counterpart. Regenerate pages with `python3 tools/pages/gen.py`.
 
-## Reading only what sites allow
+## Reading public calendars
 
-Every request the pipeline makes checks the site's robots.txt first (`check_robots` in
-`pipeline/build.py`, cached per run, compared without regard to case). A source whose address
-is disallowed fails with a clear message, shows nothing, and is listed in the upkeep issue; if
-robots.txt can't be read at all, nothing is fetched that night and last night's listings stay up.
+Until December 18, 2026 every request checked the site's robots.txt first. On December 18
+David decided CivicsID reads public meeting calendars whether or not robots.txt asks automated
+readers to stay out, as CivicsWA does (BoardBook's robots.txt had just shut out nine school
+boards and Hayden). The setting is `respect_robots: false` in `state.yml`. The reader still
+names itself in its User-Agent, reads one source at a time, and makes only a few requests per
+body each night. It doesn't get past bot checks (CAPTCHA or challenge pages): a source that
+answers with one fails with a clear message and needs another address or a published schedule.
 
-CivicPlus sites have asked all automated readers to stay out of their iCalendar feeds since
-October 2026, so the `civicplus` connector reads each site's public calendar page
-(`Calendar.aspx?CID=...&startDate=...&endDate=...`), which they still allow. Both page layouts
-(list and month grid) are handled, and sites that have moved to CivicPlus's newer calendar
-(`/m/calendar`) are read from the JSON it loads (`/m/calendar/Home/MonthEvents`).
+CivicPlus sites are read from their public calendar page
+(`Calendar.aspx?CID=...&startDate=...&endDate=...`). Both page layouts (list and month grid)
+are handled, and sites that have moved to CivicPlus's newer calendar (`/m/calendar`) are read
+from the JSON it loads (`/m/calendar/Home/MonthEvents`).
 
 ### Diligent and CivicWeb meeting portals
 
-Diligent Community (formerly HighBond/iCompass) and CivicWeb portals publish a robots.txt that
-disallows all automated readers. CivicsID read them from November 30 to December 5, 2026; on
-December 5 David decided to honor their robots.txt like every other site. Bodies that post on
-these portals (Blaine County schools) are listed from their published meeting schedules, and each
-meeting links to the portal, where the agenda and packet are posted. The `civicweb` connector is
-still in `pipeline/build.py`, but a portal that disallows automated readers fails the robots
-check, so don't add one as a source.
+CivicsID read these portals from November 30 to December 5, 2026, then honored their
+robots.txt until December 18. Bodies that post there (Blaine County schools) are still listed
+from their published meeting schedules; the `civicweb` connector can read them again now.
 
 ## Security
 
