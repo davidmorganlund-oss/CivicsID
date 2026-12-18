@@ -1,0 +1,57 @@
+{
+ "generated": "2026-12-18T10:49:19-07:00",
+ "declarations": [
+  {
+   "number": 4917,
+   "id": "DR-4917-ID",
+   "kind": "DR",
+   "title": "Severe Storms, Straight-Line Winds, Flooding, Landslides, and Mudslides",
+   "incident_type": "Severe Storm",
+   "declared": "2026-06-30",
+   "incident_begin": "2026-03-11",
+   "incident_end": "2026-03-15",
+   "ia_deadline": "",
+   "ia_areas": [],
+   "pa_areas": [
+    "Benewah County",
+    "Bonner County",
+    "Clearwater County",
+    "Kootenai County",
+    "Latah County",
+    "Nez Perce County"
+   ],
+   "url": "https://www.fema.gov/disaster/4917",
+   "ia_open": false,
+   "centers": [],
+   "local": []
+  },
+  {
+   "number": 4905,
+   "id": "DR-4905-ID",
+   "kind": "DR",
+   "title": "Straight-Line Winds",
+   "incident_type": "Straight-Line Winds",
+   "declared": "2026-04-07",
+   "incident_begin": "2025-12-16",
+   "incident_end": "2025-12-18",
+   "ia_deadline": "",
+   "ia_areas": [],
+   "pa_areas": [
+    "Benewah County",
+    "Bonner County",
+    "Boundary County",
+    "Clearwater County",
+    "Idaho County",
+    "Kootenai County",
+    "Latah County",
+    "Lewis County",
+    "Nez Perce County",
+    "Shoshone County"
+   ],
+   "url": "https://www.fema.gov/disaster/4905",
+   "ia_open": false,
+   "centers": [],
+   "local": []
+  }
+ ]
+}

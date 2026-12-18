@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:34:13-07:00",
+ "generated": "2026-12-18T10:45:14-07:00",
  "events": [
   {
    "id": "9d2e1b7067ee",
@@ -296,6 +296,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "2c891d4cd50c",
+   "title": "Commissioners Meeting",
+   "host": "Payette County",
+   "source": "payette-county",
+   "area": "countywide",
+   "county": "Payette",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-21T09:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://www.payettecounty.org/calendar/eventdetail/14058/-/commissioners-meeting",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "45540c3af2f5",
