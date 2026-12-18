@@ -19,12 +19,12 @@ var RECENT_MAX = 60;
 var SHELL = [
   '/', '/index.html', '/styles.css', '/app.js', '/engage.html', '/legislature.html', '/legislature.js',
   '/reps.html', '/reps.js', '/districts.js', '/privacy.html', '/about.html', '/coverage.html',
-  '/coverage.js', '/federal.html', '/federal.js', '/disaster.html', '/disaster.js', '/es/legislature.html',
-  '/local.js', '/es/', '/es/index.html', '/es/reps.html', '/es/engage.html', '/es/about.html',
-  '/es/privacy.html', '/fonts/inter-latin-400-normal.woff2', '/fonts/inter-latin-600-normal.woff2',
-  '/fonts/source-serif-4-latin-700-normal.woff2', '/fonts/barlow-condensed-latin-500-normal.woff2',
-  '/icon-192.png', '/barnone-phoenix.png', '/manifest.webmanifest', '/app-install.js', '/icon-512.png',
-  '/apple-touch-icon.png', '/state.js'];
+  '/coverage.js', '/federal.html', '/federal.js', '/disaster.html', '/disaster.js', '/spotlight.js',
+  '/es/legislature.html', '/local.js', '/es/', '/es/index.html', '/es/reps.html', '/es/engage.html',
+  '/es/about.html', '/es/privacy.html', '/fonts/inter-latin-400-normal.woff2',
+  '/fonts/inter-latin-600-normal.woff2', '/fonts/source-serif-4-latin-700-normal.woff2',
+  '/fonts/barlow-condensed-latin-500-normal.woff2', '/icon-192.png', '/barnone-phoenix.png',
+  '/manifest.webmanifest', '/app-install.js', '/icon-512.png', '/apple-touch-icon.png', '/state.js'];
 
 self.addEventListener('install', function (e) {
   // Cache each file on its own, so one missing file can't stop the install.
