@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:19:08-07:00",
+ "generated": "2026-12-18T13:26:03-07:00",
  "events": [
   {
    "id": "9d2e1b7067ee",
@@ -204,6 +204,31 @@
    "regular": true
   },
   {
+   "id": "0b4ab8feff2d",
+   "title": "Board of County Commissioners",
+   "host": "Gem County",
+   "source": "gem-county",
+   "area": "countywide",
+   "county": "Gem",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-21T08:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Commissioners Meeting Room, Gem County Courthouse, 415 E. Main St, Emmett",
+   "url": "https://www.gemcounty.org/12-21%20%26%2022-26%20Commissioner%20Agenda.pdf",
+   "agenda_url": "https://www.gemcounty.org/12-21%20%26%2022-26%20Commissioner%20Agenda.pdf",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Special event applications - insurance coverage requirements",
+    "Development services fee increase continued public hearing",
+    "Development servicess"
+   ],
+   "highlights_more": 2,
+   "agenda_text": "Special event applications - insurance coverage requirements \u00b7 Development services fee increase continued public hearing \u00b7 Development servicess \u00b7 Suncore special use permit #25-009 appeal deliberation & decision \u00b7 2027 alcohol beverage license renewals for lacosta mexican"
+  },
+  {
    "id": "239c2fcab8eb",
    "title": "Washington County Commissioners",
    "host": "Washington County",
@@ -298,24 +323,6 @@
    "regular": true
   },
   {
-   "id": "2c891d4cd50c",
-   "title": "Commissioners Meeting",
-   "host": "Payette County",
-   "source": "payette-county",
-   "area": "countywide",
-   "county": "Payette",
-   "tz": "MT",
-   "category": "council",
-   "start": "2026-12-21T09:00:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "",
-   "url": "https://www.payettecounty.org/calendar/eventdetail/14058/-/commissioners-meeting",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "45540c3af2f5",
    "title": "Board of County Commissioners Meeting",
    "host": "Valley County",
@@ -329,9 +336,10 @@
    "all_day": false,
    "location": "Valley County Courthouse, 219 N. Main St., Cascade",
    "url": "https://www.valleycountyid.gov/events/17588/",
-   "agenda_url": "",
+   "agenda_url": "https://www.valleycountyid.gov/meetingfiles/17588/agendas/4d639d11827942878c4e12502fe3652f.pdf",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 4
   },
   {
    "id": "10307a80f714",
@@ -932,6 +940,28 @@
     "Review/Decision on Dedicated Fund for Sheriff's Office Donations from SAR, IGNITE, K-9, & Kids License Plates (ACTION ITEM)",
     "Monies Transfer (ACTION ITEM) Continued from 12/17/2026"
    ]
+  },
+  {
+   "id": "2ec7058b5eff",
+   "title": "Board of County Commissioners",
+   "host": "Gem County",
+   "source": "gem-county",
+   "area": "countywide",
+   "county": "Gem",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-22T09:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Commissioners Meeting Room, Gem County Courthouse, 415 E. Main St, Emmett",
+   "url": "https://www.gemcounty.org/12-21%20%26%2022-26%20Commissioner%20Agenda.pdf",
+   "agenda_url": "https://www.gemcounty.org/12-21%20%26%2022-26%20Commissioner%20Agenda.pdf",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Quarterly jail inspection"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "ed14bf8f12c9",
