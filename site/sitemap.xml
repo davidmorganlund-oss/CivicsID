@@ -211,6 +211,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/"/>
   </url>
   <url>
+    <loc>https://civicsid.org/es/legislature.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/legislature.html"/>
+  </url>
+  <url>
     <loc>https://civicsid.org/es/privacy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/privacy.html"/>
@@ -386,6 +392,9 @@
   </url>
   <url>
     <loc>https://civicsid.org/legislature.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/legislature.html"/>
   </url>
   <url>
     <loc>https://civicsid.org/privacy.html</loc>

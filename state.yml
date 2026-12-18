@@ -34,7 +34,7 @@ pages:
   share_alt: {en: "CivicsID: Get Engaged, Idaho.", es: "CivicsID: Participa, Idaho."}
   alternate_names: [Civics ID, Civics Idaho]
   nav: [calendar, legislature, federal, engage, reps]
-  spanish: [index.html, engage.html, reps.html, about.html, privacy.html, coverage.html, disaster.html, federal.html]
+  spanish: [index.html, engage.html, reps.html, about.html, privacy.html, coverage.html, disaster.html, federal.html, legislature.html]
   footer: [about, coverage, disaster, privacy]
   # The state's own entries in the disaster page's "More help" card.
   disaster_help:
@@ -46,3 +46,58 @@ pages:
       - "<strong>211 Idaho CareLine</strong>: llame al 2-1-1 o al 1-800-926-2588, envíe su código postal por mensaje de texto al 898211, o visite <a href=\"https://211.idaho.gov/\" rel=\"noopener\" hreflang=\"en\">211.idaho.gov (en inglés)</a> para comida, vivienda y otra ayuda local."
     then_es:
       - "<strong>Preguntas de seguros</strong>: el <a href=\"https://doi.idaho.gov/consumers/home-renters-insurance/disasters/\" rel=\"noopener\" hreflang=\"en\">Departamento de Seguros de Idaho (en inglés)</a> explica los reclamos después de un desastre y ayuda con desacuerdos. Llame al 1-800-721-3272."
+  # The Legislature page (engine pages/framework.py legislature(), site/legislature.js).
+  legislature:
+    capitol: Idaho State Capitol, Boise
+    session_start: "2027-01-11"
+    example: H 101
+    bill_url: "https://legislature.idaho.gov/sessioninfo/{year}/legislation/{prefix}{pad}"
+    vote_word: "\\bvote\\b|action"
+    testify_url: https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/
+    watch_url: https://legislature.idaho.gov/video/
+    watch_home: https://legislature.idaho.gov/video/
+    schedule_url: https://legislature.idaho.gov/sessioninfo/agenda/
+    schedule_label: legislature.idaho.gov
+    en:
+      title: The Idaho Legislature, Day by Day
+      desc: Every Idaho Legislature committee meeting coming up, with agendas, the bills on them, and how to testify in person or remotely.
+      eyebrow: Idaho Legislature
+      h1: What the Legislature is hearing, day by day.
+      lede: "Every committee meeting on the Legislature's calendar, with its agenda and the bills it will take up. Most committees take public testimony, in person at the Capitol or remotely."
+      note: The 2027 session opens Monday, January 11. Until then, these are interim committees, which study issues between sessions.
+      terms:
+        - [Public hearing, "The committee takes public testimony on the bill. This is your chance to speak, in person or remotely, or to send written testimony."]
+        - [Print hearing, "The committee decides whether to introduce a draft as a bill. Usually no public testimony."]
+        - [Interim committee, "Between sessions, these committees study issues and hear from agencies and experts. No bills are passed."]
+      testify_title: How to testify
+      testify_steps:
+        - Find the bill on a committee's agenda below. Agendas usually post a few days ahead.
+        - "Open the committee's page and use its <strong>Testimony Registration</strong> link to sign up to speak in person or remotely, or to submit written testimony."
+        - "Keep it short: who you are, where you live, and how the bill would affect you. Committees often limit each person to a few minutes."
+      testify_link: The Legislature's testimony guide
+      testify_label: How to testify
+      watch_text: Committee meetings and floor sessions stream live, and recordings are kept.
+      watch_link: Watch live
+      watch: Watch live
+      between: The 2027 session opens Monday, January 11, and standing committees meet most weekday mornings after that.
+    es:
+      title: La Legislatura de Idaho, día por día
+      desc: Cada reunión de los comités de la Legislatura de Idaho, con sus agendas, los proyectos de ley que tratan y cómo testificar en persona o a distancia.
+      eyebrow: Legislatura de Idaho
+      h1: Lo que la Legislatura está tratando, día por día.
+      lede: Cada reunión de comité en el calendario de la Legislatura, con su agenda y los proyectos de ley que tratará. La mayoría de los comités reciben testimonio del público, en persona en el Capitolio o a distancia.
+      note: La sesión de 2027 empieza el lunes 11 de enero. Hasta entonces, estos son comités interinos, que estudian temas entre sesiones.
+      terms:
+        - [Audiencia pública (public hearing), "El comité recibe testimonio del público sobre el proyecto de ley. Es su oportunidad de hablar, en persona o a distancia, o de enviar testimonio por escrito."]
+        - [Audiencia de impresión (print hearing), "El comité decide si presenta un borrador como proyecto de ley. Por lo general no hay testimonio del público."]
+        - [Comité interino (interim committee), "Entre sesiones, estos comités estudian temas y escuchan a agencias y expertos. No se aprueban proyectos de ley."]
+      testify_title: Cómo testificar
+      testify_steps:
+        - Busque el proyecto de ley en la agenda de un comité abajo. Las agendas se publican por lo general unos días antes.
+        - "Abra la página del comité y use su enlace <strong>Testimony Registration</strong> para inscribirse y hablar en persona o a distancia, o para enviar testimonio por escrito."
+        - "Sea breve: quién es usted, dónde vive y cómo le afectaría el proyecto de ley. Los comités suelen limitar a cada persona a unos pocos minutos."
+      testify_link: La guía de testimonio de la Legislatura (en inglés)
+      watch_text: Las reuniones de los comités y las sesiones del pleno se transmiten en vivo, y las grabaciones se guardan.
+      watch_link: Ver en vivo (en inglés)
+      watch: Ver en vivo
+      between: La sesión de 2027 empieza el lunes 11 de enero, y después los comités permanentes se reúnen la mayoría de las mañanas entre semana.

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://geocoding.geo.census.gov; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LX7ZHY36PL"></script>
+<script src="../analytics.js"></script>
+<title>La Legislatura de Idaho, día por día | CivicsID</title>
+<meta name="description" content="Cada reunión de los comités de la Legislatura de Idaho, con sus agendas, los proyectos de ley que tratan y cómo testificar en persona o a distancia.">
+<meta property="og:site_name" content="CivicsID">
+<meta property="og:title" content="La Legislatura de Idaho, día por día">
+<meta property="og:description" content="Cada reunión de los comités de la Legislatura de Idaho, con sus agendas, los proyectos de ley que tratan y cómo testificar en persona o a distancia.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://civicsid.org/share-es.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CivicsID: Participa, Idaho.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#7A1F2E">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="CivicsID">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preload" href="../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+<script src="../app-install.js" defer></script>
+<!-- seo -->
+<link rel="canonical" href="https://civicsid.org/es/legislature.html">
+<meta property="og:url" content="https://civicsid.org/es/legislature.html">
+<link rel="alternate" hreflang="en" href="https://civicsid.org/legislature.html">
+<link rel="alternate" hreflang="es" href="https://civicsid.org/es/legislature.html">
+<link rel="alternate" hreflang="x-default" href="https://civicsid.org/legislature.html">
+<!-- seo -->
+</head>
+<body>
+<a class="skip" href="#hearings">Ir a las reuniones</a>
+<aside class="notice" aria-label="Acerca de CivicsID">Un proyecto de BarNone, una organización sin fines de lucro. No está afiliado a ninguna agencia de gobierno.</aside>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="./">Civics<span>ID</span></a>
+  <a class="lang-switch" href="../legislature.html" lang="en" hreflang="en">English</a>
+  <nav aria-label="Principal">
+    <a href="./" aria-label="Calendario comunitario"><span class="full">Calendario comunitario</span><span class="short">Calendario</span></a>
+    <a href="legislature.html" aria-current="page">Legislatura</a>
+    <a href="federal.html">Congreso</a>
+    <a href="engage.html">Participe</a>
+    <a href="reps.html" aria-label="Mis representantes"><span class="full">Mis representantes</span><span class="short">Mis reps</span></a>
+  </nav>
+</div></header>
+<section aria-label="Introducción" class="hero"><div class="wrap">
+  <p class="eyebrow light">Legislatura de Idaho</p>
+  <h1>Lo que la Legislatura está tratando, día por día.</h1>
+  <p class="lede">Cada reunión de comité en el calendario de la Legislatura, con su agenda y los proyectos de ley que tratará. La mayoría de los comités reciben testimonio del público, en persona en el Capitolio o a distancia.</p>
+  <p class="small" id="session-note">La sesión de 2027 empieza el lunes 11 de enero. Hasta entonces, estos son comités interinos, que estudian temas entre sesiones.</p>
+</div></section>
+
+<div class="wrap layout">
+  <main class="main" id="hearings">
+    <div class="heading">
+      <h2 id="day-heading">Reuniones de comités</h2>
+      <span id="day-count"></span>
+    </div>
+    <div class="chips days scroll" role="group" aria-label="Elija un día" id="days"></div>
+    <div class="find">
+      <label for="bill">Busque un proyecto de ley o una palabra</label>
+      <input id="bill" type="search" placeholder="Un número o una palabra en inglés: H 101, sentencing, rent" autocomplete="off">
+    </div>
+    <div class="topics-wrap" id="topics-wrap" hidden>
+      <p class="topics-label" id="topics-label">Siga un tema</p>
+      <div class="chips scroll" role="group" aria-labelledby="topics-label" id="topics"></div>
+    </div>
+    <p class="small muted">Los nombres de los comités, los títulos de los proyectos de ley y las agendas vienen de la Legislatura y están en inglés.</p>
+    <div class="list" id="list" aria-live="polite"><p class="empty js-only">Cargando las reuniones de comités…</p></div>
+    <noscript><p class="empty">Esta lista necesita JavaScript, que está desactivado en su navegador. La Legislatura publica cada reunión de comité en <a href="https://legislature.idaho.gov/sessioninfo/agenda/" hreflang="en">legislature.idaho.gov</a> (en inglés).</p></noscript>
+  </main>
+
+  <aside class="side">
+    <div class="card">
+      <h2>Qué significan las palabras de la agenda</h2>
+      <p><strong>Audiencia pública (public hearing).</strong> El comité recibe testimonio del público sobre el proyecto de ley. Es su oportunidad de hablar, en persona o a distancia, o de enviar testimonio por escrito.</p>
+      <p><strong>Audiencia de impresión (print hearing).</strong> El comité decide si presenta un borrador como proyecto de ley. Por lo general no hay testimonio del público.</p>
+      <p><strong>Comité interino (interim committee).</strong> Entre sesiones, estos comités estudian temas y escuchan a agencias y expertos. No se aprueban proyectos de ley.</p>
+    </div>
+    <div class="card">
+      <h2>Cómo testificar</h2>
+      <ol class="tight">
+        <li>Busque el proyecto de ley en la agenda de un comité abajo. Las agendas se publican por lo general unos días antes.</li>
+        <li>Abra la página del comité y use su enlace <strong>Testimony Registration</strong> para inscribirse y hablar en persona o a distancia, o para enviar testimonio por escrito.</li>
+        <li>Sea breve: quién es usted, dónde vive y cómo le afectaría el proyecto de ley. Los comités suelen limitar a cada persona a unos pocos minutos.</li>
+      </ol>
+      <a class="link" href="https://legislature.idaho.gov/resources/leg-accessibility-pub-testimony/" rel="noopener" hreflang="en">La guía de testimonio de la Legislatura (en inglés)</a>
+      <a class="link" href="guides/weigh-in-on-a-state-bill.html">Cómo opinar sobre un proyecto de ley</a>
+      <a class="link" href="reps.html">Encuentre a sus legisladores</a>
+    </div>
+    <div class="card">
+      <h2>Véalo en vivo</h2>
+      <p>Las reuniones de los comités y las sesiones del pleno se transmiten en vivo, y las grabaciones se guardan.</p>
+      <a class="link" href="https://legislature.idaho.gov/video/" rel="noopener" hreflang="en">Ver en vivo (en inglés)</a>
+    </div>
+    <div class="card">
+      <h2>Téngalo en su teléfono</h2>
+      <p>Suscríbase una vez y cada reunión de comité aparecerá en la aplicación de calendario que ya usa.</p>
+      <a class="link" href="../data/ics/statewide.ics">Suscribirse a las reuniones de comités de la Legislatura</a>
+    </div>
+  </aside>
+</div>
+<footer><div class="wrap">
+  <p>Las reuniones de los comités vienen del propio calendario de la Legislatura y se actualizan cada noche. <span id="updated"></span> Los temas se asignan por palabras clave del nombre del comité y de la descripción de cada proyecto de ley, así que son una guía, no una categoría oficial. Las agendas cambian, así que revise la página de la Legislatura antes de ir.</p>
+  <p class="by-barnone"><a href="https://barnoneinc.org"><img src="../barnone-phoenix.png" alt="" width="28" height="28"><span>Un servicio de <strong>BarNone, Inc.</strong></span></a> Una organización independiente sin fines de lucro. CivicsID no es un sitio de gobierno, no está afiliado a ninguna agencia de gobierno y no habla en nombre de ningún cargo público.</p>
+  <p class="footer-links"><a href="../es/about.html">Acerca de CivicsID</a> · <a href="../es/coverage.html">Cobertura</a> · <a href="../es/disaster.html">Ayuda en desastres</a> · <a href="../es/privacy.html">Privacidad</a> · <a href="../es/about.html#accesibilidad">Accesibilidad</a> · <a href="mailto:admin@barnoneinc.org?subject=CivicsID%3A%20reportar%20un%20problema">Reportar un problema o una reunión que falta</a></p>
+</div></footer>
+<script src="../state.js"></script>
+<script src="../legislature.js"></script>
+</body>
+</html>
