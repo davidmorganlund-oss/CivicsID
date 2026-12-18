@@ -1039,14 +1039,23 @@ sources:
 
   # ---------- School boards ----------
 
+  # The district's notice page moved (Dec 2026) and no longer has Date/Time/Location
+  # blocks, so the board's adopted 2026-27 dates are listed by hand from
+  # https://www.boiseschools.org/meetingdates ("Meetings begin at 6:00 PM").
+  # Update for 2027-28 when the district posts it. Workshop dates there have no time.
   - id: boise-schools
     name: Boise School District
-    type: notice_page
-    page: https://www.boiseschools.org/boardmeetingnotice
-    category: school
+    type: schedule
     county: Ada
     area: Boise
-    homepage: https://www.boiseschools.org/boardmeetingnotice
+    homepage: https://www.boiseschools.org/board-meeting-notice
+    meetings:
+      - title: Board of Trustees Regular Meeting
+        dates: [2027-01-11, 2027-02-08, 2027-03-08, 2027-04-12, 2027-05-10, 2027-06-14, 2027-07-12]
+        time: "18:00"
+        location: District Services Center Boardroom, 8169 W. Victory Rd., Boise
+        category: school
+        url: https://www.boiseschools.org/board-meeting-notice
 
   - id: west-ada-schools
     name: West Ada School District
@@ -1170,11 +1179,11 @@ sources:
   - id: chubbuck
     name: City of Chubbuck
     type: tribe
-    site: https://cityofchubbuck.us
+    site: https://cityofchubbuck.gov   # moved from cityofchubbuck.us (Dec 2026)
     default_category: council
     county: Bannock
     area: Chubbuck
-    homepage: https://cityofchubbuck.us/events/
+    homepage: https://cityofchubbuck.gov/government/meetings-agendas/
 
   - id: mountain-home
     name: City of Mountain Home
