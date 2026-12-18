@@ -49,6 +49,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/engage.html"/>
   </url>
   <url>
+    <loc>https://civicsid.org/es/federal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/federal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/federal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/federal.html"/>
+  </url>
+  <url>
     <loc>https://civicsid.org/es/guides/boards-and-commissions.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/guides/boards-and-commissions.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/guides/boards-and-commissions.html"/>
@@ -215,6 +221,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/reps.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/reps.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/reps.html"/>
+  </url>
+  <url>
+    <loc>https://civicsid.org/federal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/federal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/federal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/federal.html"/>
   </url>
   <url>
     <loc>https://civicsid.org/guides/boards-and-commissions.html</loc>

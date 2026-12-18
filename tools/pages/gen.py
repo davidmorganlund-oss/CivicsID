@@ -671,4 +671,5 @@ print("about pages written")
 
 site.coverage()
 site.disaster()
+site.federal()
 site.finish("A free calendar of what Idaho's city councils, county commissions, school and library boards and the Legislature are deciding, with plain-language guides to taking part.")
