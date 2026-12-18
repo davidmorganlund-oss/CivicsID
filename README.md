@@ -9,6 +9,10 @@ government agency. Sister site to CivicsWA (civicswa.org).
 ## How it works
 
 - `pipeline/sources.yml` lists the public calendars the site reads.
+- The calendar code is shared with the other Civics sites and lives in
+  [civics-engine](https://github.com/davidmorganlund-oss/civics-engine). This
+  site's own settings (name, time zones, holidays, robots.txt policy) are in
+  `state.yml`. To run locally, clone the engine into `engine/` first.
 - `pipeline/build.py` reads each one and writes `site/data/events.json`,
   `site/data/status.json` and the subscribable calendars in `site/data/ics/`.
 - `pipeline/officials.py` writes `site/data/officials.json` (legislators and
