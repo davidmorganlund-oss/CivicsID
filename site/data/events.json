@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:47:36-07:00",
+ "generated": "2026-12-18T09:56:51-07:00",
  "events": [
   {
    "id": "9d2e1b7067ee",
@@ -430,7 +430,7 @@
    "agenda_url": "https://www.bonnercountyid.gov/meetingfiles/103539/agendas/df3aed0cc3dc483cab6e4a40e5b616b5.pdf",
    "note": "BOCC Land Use Hearings: The agenda for this meeting will be posted approximately one week prior to the scheduled date. If the agenda includes action items that reference a file number, additional details regarding that file such as applications, staff reports, and hearing notices are available here: Bonner County Planning \u2013 Current Projects Meeting Minutes: Minutes will be uploaded after they are completed. Livestream: This meeting will stream live on Zoom and YouTube. To watch on YouTube, use this link: Bonner County Planning YouTube Channel . The video link will be added to this event after the meeting concludes. For Those Electronically Participating: Use of Zoom/YouTube is not intended as a substitute for in person, or written participation in the proceedings of County business. It is possible to have technology issues with the Zoom/YouTube to include, but not limited to, difficulty hearing and being heard. If you have information to communicate to the County, please come in person or send your information in writing. The County cannot assure that the information will be received via Zoom/YouTube. Use of Zoom/YouTube is at the risk of the user. Technology failure will not result in Bonner County re-agendizing and/or accepting post-deadline information on any given item or issue. In person attendance is recommended. First and last names are required for full interaction in the meetings. Zoom Participation Details: One-Tap Mobile: +1 669 444 9171,,93866143703# US Dial by Telephone: +1 669 444 9171 US Webinar ID: 938 6614 3703",
    "cancelled": false,
-   "agenda_read": 3
+   "agenda_read": 4
   },
   {
    "id": "66ab44e8f558",
@@ -446,7 +446,7 @@
    "all_day": false,
    "location": "",
    "url": "https://twinfallsid.portal.civicclerk.com/event/6156/overview",
-   "agenda_url": "https://twinfallsid.portal.civicclerk.com/event/6156/files",
+   "agenda_url": "https://twinfallsid.portal.civicclerk.com/event/6156/files/agenda/14668",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -454,8 +454,7 @@
     "Discussion and direction regarding the development of an Old Towne Fa\u00e7ade Improvement Program to encourage private reinvestment in existing\u2026",
     "Discussion of future redevelopment strategies in Old Towne-2 Urban Renewal Project Area"
    ],
-   "highlights_more": 1,
-   "agenda_text": "Request to authorize acceptance of estimates from Asphalt Specialties LLC for parking lot repairs and maintenance at 135 5th Avenue South \u00b7 Discussion and direction regarding the development of an Old Towne Fa\u00e7ade Improvement Program to encourage private reinvestment in existing\u2026 \u00b7 Discussion of future redevelopment strategies in Old Towne-2 Urban Renewal Project Area \u00b7 Tuesday, January 19, 2027 @ 12:00 pm"
+   "highlights_more": 0
   },
   {
    "id": "8202bf43b065",
@@ -527,7 +526,7 @@
    "all_day": false,
    "location": "203 Main Ave E , Council Chambers, Twin Falls",
    "url": "https://twinfallsid.portal.civicclerk.com/event/6770/overview",
-   "agenda_url": "https://twinfallsid.portal.civicclerk.com/event/6770/files",
+   "agenda_url": "https://twinfallsid.portal.civicclerk.com/event/6770/files/agenda/14666",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -589,7 +588,7 @@
    "all_day": false,
    "location": "Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell",
    "url": "https://caldwellid.portal.civicclerk.com/event/1029/overview",
-   "agenda_url": "https://caldwellid.portal.civicclerk.com/event/1029/files",
+   "agenda_url": "https://caldwellid.portal.civicclerk.com/event/1029/files/agenda/6318",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -701,6 +700,31 @@
    "agenda_read": 3
   },
   {
+   "id": "a1acf1d800ce",
+   "title": "City Council",
+   "host": "City of Carey",
+   "source": "carey",
+   "area": "Carey",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-21T19:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "20482 N Main Street, Carey",
+   "url": "https://careyid.portal.civicclerk.com/event/1036/overview",
+   "agenda_url": "https://careyid.portal.civicclerk.com/event/1036/files/agenda/75",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Council meetings will be livestreamed through Zoom. Active online participation during the meeting will be limited to scheduled visitors\u2026",
+    "Mayor and Council Reports",
+    "Veteran Memorial Committee presentation and update"
+   ],
+   "highlights_more": 7,
+   "agenda_text": "Council meetings will be livestreamed through Zoom. Active online participation during the meeting will be limited to scheduled visitors\u2026 \u00b7 Mayor and Council Reports \u00b7 Veteran Memorial Committee presentation and update \u00b7 Administrative Appeal of the Public Nuisance Determination \u00b7 Consideration and Approval of Resolution 2026-23, amending the Fee Schedule to adjust Water Fees \u00b7 Consideration and Approval of Resolution 2026-22, amending the Fee Schedule to adjust Wastewater Fees \u00b7 Consideration and Approval of 2027 City Council meetings \u00b7 Consideration and Approval of Resolution 2026-24, establishing temporary relief measures for water-billing error \u00b7 Consideration and Approval of Resolution 2026-25, certifying Asia Packer as City Clerk and Treasurer \u00b7 Consideration and Approval of Ordinance 2026-12, amending Title 7 (\"streets, sidewalks and other public places\") of the Carey code by\u2026"
+  },
+  {
    "id": "2ba23cbe2d32",
    "title": "City Council Meeting",
    "host": "City of Carey",
@@ -717,31 +741,6 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
-  },
-  {
-   "id": "a1acf1d800ce",
-   "title": "One Time Event",
-   "host": "City of Carey",
-   "source": "carey",
-   "area": "Carey",
-   "county": "Blaine",
-   "tz": "MT",
-   "category": "other",
-   "start": "2026-12-21T19:00:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "20482 N Main Street, Carey",
-   "url": "https://careyid.portal.civicclerk.com/event/1036/overview",
-   "agenda_url": "https://careyid.portal.civicclerk.com/event/1036/files",
-   "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Council meetings will be livestreamed through Zoom. Active online participation during the meeting will be limited to scheduled visitors\u2026",
-    "Mayor and Council Reports",
-    "Veteran Memorial Committee presentation and update"
-   ],
-   "highlights_more": 7,
-   "agenda_text": "Council meetings will be livestreamed through Zoom. Active online participation during the meeting will be limited to scheduled visitors\u2026 \u00b7 Mayor and Council Reports \u00b7 Veteran Memorial Committee presentation and update \u00b7 Administrative Appeal of the Public Nuisance Determination \u00b7 Consideration and Approval of Resolution 2026-23, amending the Fee Schedule to adjust Water Fees \u00b7 Consideration and Approval of Resolution 2026-22, amending the Fee Schedule to adjust Wastewater Fees \u00b7 Consideration and Approval of 2027 City Council meetings \u00b7 Consideration and Approval of Resolution 2026-24, establishing temporary relief measures for water-billing error \u00b7 Consideration and Approval of Resolution 2026-25, certifying Asia Packer as City Clerk and Treasurer \u00b7 Consideration and Approval of Ordinance 2026-12, amending Title 7 (\"streets, sidewalks and other public places\") of the Carey code by\u2026"
   },
   {
    "id": "c48b17cff9d7",
@@ -986,7 +985,7 @@
    ],
    "highlights_more": 19,
    "agenda_text": "Liquor License(s): Hot Nobbie Shabu Shabu, Sagle; Vicki Rae\u2019s Pizza, Priest River; The St Bernard, Sandpoint; Ponderay Sunset Mart\u2026 \u00b7 Financial Report 2026 FAIR \u00b7 Fairgrounds House Asbestos Abatement; $11,538.00 CLERK \u00b7 FY26 Claims Batch #12; Totaling $289,649.65 \u00b7 FY26 Demands Batch #12; Totaling $106,516.22 SHERIFF \u2013 MARINE \u00b7 Proposed Revision of Schedule A \u00b7 Review and Approval of Schedule A PROSECUTOR \u00b7 Court-Appointed Special Advocate Attorney Agreement BOARD OF COUNTY COMMISSIONERS \u00b7 Required Conduct of Bonner County Appointed Board, Committee and Commission Members Policy \u00b7 Jail Roof DISTRICT 1 COMMISSIONER UPDATE \u00b7 Citizen Concerns and Suggestions \u00b7 Current High-Priority Tasks \u00b7 Questions from the Public on District 1 Commissioner Update Bonner County Board of Commissioners' Meeting Agenda \u2013 December 22, 2026 2\u2026 \u00b7 Ongoing Issues/Concerns Updates \u00b7 Litigation \u00b7 Workshops Pending \u00b7 Discussion Regarding Open Board/Commission Positions \u00b7 Internal Auditing \u00b7 Health Insurance \u00b7 Quest",
-   "agenda_read": 3
+   "agenda_read": 4
   },
   {
    "id": "7bb4000a6bad",
@@ -1115,10 +1114,10 @@
    "all_day": false,
    "location": "2901 Railroad St (Water Treatment Plant), 900 7th Ave (Wastewater Treatment Plant), Lewiston",
    "url": "https://lewistonid.portal.civicclerk.com/event/2099/overview",
-   "agenda_url": "https://lewistonid.portal.civicclerk.com/event/2099/files",
+   "agenda_url": "https://lewistonid.portal.civicclerk.com/event/2099/files/agenda/4136",
    "note": "",
    "cancelled": false,
-   "agenda_read": 3,
+   "agenda_read": 4,
    "agenda_src": "https://lewistonid.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4136,plainText=false)"
   },
   {
@@ -1476,7 +1475,7 @@
    "all_day": false,
    "location": "Bell Building - Second Floor Conference Room, 215 D Street, Lewiston",
    "url": "https://lewistonid.portal.civicclerk.com/event/993/overview",
-   "agenda_url": "https://lewistonid.portal.civicclerk.com/event/993/files",
+   "agenda_url": "https://lewistonid.portal.civicclerk.com/event/993/files/agenda/4128",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -1596,7 +1595,7 @@
    "all_day": false,
    "location": "Council Chambers, 206 E Third Street, Moscow",
    "url": "https://moscowid.portal.civicclerk.com/event/3908/overview",
-   "agenda_url": "",
+   "agenda_url": "https://moscowid.portal.civicclerk.com/event/3908/files/agenda/10156",
    "note": "Fourth Wednesday of the month at 7:00 PM",
    "cancelled": true
   },
@@ -1652,7 +1651,7 @@
    "all_day": false,
    "location": "Mayor's Conference Room, 206 E Third Street, Moscow",
    "url": "https://moscowid.portal.civicclerk.com/event/3997/overview",
-   "agenda_url": "",
+   "agenda_url": "https://moscowid.portal.civicclerk.com/event/3997/files/agenda/10157",
    "note": "Fourth Thursday of the month at 4:30 PM",
    "cancelled": true
   },
@@ -2549,24 +2548,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "d7cfba3d6e95",
-   "title": "Drop-in: Vision Boards",
-   "host": "The Community Library (Ketchum)",
-   "source": "community-library-ketchum",
-   "area": "Ketchum",
-   "county": "Blaine",
-   "tz": "MT",
-   "category": "council",
-   "start": "2026-12-29T10:00:00-07:00",
-   "end": "2026-12-29T18:00:00-07:00",
-   "all_day": false,
-   "location": "The Community Library, Children's Library",
-   "url": "https://thecommunitylibrary.libcal.com/event/15784945",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "a125754e0013",
@@ -4564,7 +4545,7 @@
    "all_day": false,
    "location": "215 D St., Lewiston",
    "url": "https://lewistonid.portal.civicclerk.com/event/2098/overview",
-   "agenda_url": "https://lewistonid.portal.civicclerk.com/event/2098/files",
+   "agenda_url": "https://lewistonid.portal.civicclerk.com/event/2098/files/agenda/4133",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -5372,7 +5353,7 @@
   },
   {
    "id": "97ce53ceb080",
-   "title": "January 11, 2027 - NOTICE OF ANNUAL MEETING",
+   "title": "NOTICE OF ANNUAL MEETING",
    "host": "Weiser School District 431",
    "source": "weiser-schools",
    "area": "Weiser",
@@ -7353,7 +7334,7 @@
    "url": "https://www.bonnercountyid.gov/events/103334/",
    "agenda_url": "",
    "note": "Hearing Examiner: The agenda for this meeting will be posted approximately one week prior to the scheduled date. If the agenda includes action items that reference a file number, additional information such as applications, staff reports, and hearing notices can be found here: Bonner County Planning \u2013 Current Projects This meeting has been placed on the calendar as a regularly scheduled meeting of the Hearing Examiner. If the meeting is canceled, the title will be updated to reflect the cancellation. Meeting Minutes: Minutes will be uploaded after they are approved by the Hearing Examiner. Livestream: This meeting will stream live on Zoom and YouTube. To watch on YouTube, use this link: Bonner County Planning YouTube Channel . The video link will be added to this event after the meeting concludes. Zoom Participation Details For Those Electronically Participating: Use of Zoom/YouTube is not intended as a substitute for in person, or written participation in the proceedings of County business. It is possible to have technology issues with the Zoom/YouTube to include, but not limited to, difficulty hearing and being heard. If you have information to communicate to the County, please come in person or send your information in writing. The County cannot assure that the information will be received via Zoom/YouTube. Use of Zoom/YouTube is at the risk of the user. Technology failure will not result in Bonner County re-agendizing and/or accepting post-deadline information on any given item or issue. In person attendance is recommended. First and last names are required for full interaction in the meetings. One-Tap Mobile: +16694449171,,91352582158# US Dial by Telephone: +1 669 444 9171 US Webinar ID: 913 5258 2158",
-   "cancelled": true
+   "cancelled": false
   },
   {
    "id": "629dbf9b75b6",
@@ -8501,13 +8482,13 @@
   },
   {
    "id": "0b27eab9d310",
-   "title": "One Time Event",
+   "title": "City Council",
    "host": "City of Carey",
    "source": "carey",
    "area": "Carey",
    "county": "Blaine",
    "tz": "MT",
-   "category": "other",
+   "category": "council",
    "start": "2027-01-19T19:00:00-07:00",
    "end": null,
    "all_day": false,
@@ -11845,26 +11826,8 @@
    "cancelled": false
   },
   {
-   "id": "939961218995",
-   "title": "Airport Advisory Board",
-   "host": "City of Twin Falls",
-   "source": "twin-falls",
-   "area": "Twin Falls",
-   "county": "Twin Falls",
-   "tz": "MT",
-   "category": "council",
-   "start": "2027-02-02T11:30:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "Snake River Room (Terminal), 492 Airport Loop, Twin Falls",
-   "url": "https://twinfallsid.portal.civicclerk.com/event/7135/overview",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "08ebe31c1dbc",
-   "title": "February 2, 2027 Airport Advisory Board",
+   "title": "Airport Advisory Board",
    "host": "City of Twin Falls",
    "source": "twin-falls",
    "area": "Twin Falls",
@@ -12063,7 +12026,7 @@
   },
   {
    "id": "9cd0c49d9845",
-   "title": "One Time Event",
+   "title": "General",
    "host": "City of Meridian",
    "source": "meridian",
    "area": "Meridian",
@@ -12209,6 +12172,24 @@
    "cancelled": false
   },
   {
+   "id": "3d6ab4a228e7",
+   "title": "City Council",
+   "host": "City of Meridian",
+   "source": "meridian",
+   "area": "Meridian",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-02T18:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "Meridian City Hall",
+   "url": "https://meridianid.portal.civicclerk.com/event/286/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "64b0071e6b83",
    "title": "City Council Regular Meeting",
    "host": "City of Meridian",
@@ -12222,24 +12203,6 @@
    "all_day": false,
    "location": "Meridian City Hall",
    "url": "https://meridianid.portal.civicclerk.com/event/51/overview",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "3d6ab4a228e7",
-   "title": "One Time Event",
-   "host": "City of Meridian",
-   "source": "meridian",
-   "area": "Meridian",
-   "county": "Ada",
-   "tz": "MT",
-   "category": "other",
-   "start": "2027-02-02T18:00:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "Meridian City Hall",
-   "url": "https://meridianid.portal.civicclerk.com/event/286/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false

@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-18T09:47:36-07:00</updated>
+  <updated>2026-12-18T09:56:51-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:f362c34a71f4:new</id>
@@ -12,6 +12,20 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://moscowid.portal.civicclerk.com/event/3898/overview"/>
     <summary>City of Moscow · 2027-02-16 16:00 (PT) · 206 E 3rd St, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:71ac01a28bf0:agenda</id>
+    <title>Agenda posted: Historic Preservation Commission Regular Meeting (2026-12-24 16:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3997/files/agenda/10157"/>
+    <summary>City of Moscow · 2026-12-24 16:30 (PT) · Mayor's Conference Room, 206 E Third Street, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d8ac9387a82f:agenda</id>
+    <title>Agenda posted: Planning &amp; Zoning Commission Regular Meeting (2026-12-23 19:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3908/files/agenda/10156"/>
+    <summary>City of Moscow · 2026-12-23 19:00 (PT) · Council Chambers, 206 E Third Street, Moscow</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:437ee2dc0282:new</id>
