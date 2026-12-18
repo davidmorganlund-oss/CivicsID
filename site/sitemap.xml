@@ -7,6 +7,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/about.html"/>
   </url>
   <url>
+    <loc>https://civicsid.org/coverage.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/coverage.html"/>
+  </url>
+  <url>
+    <loc>https://civicsid.org/disaster.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/disaster.html"/>
+  </url>
+  <url>
     <loc>https://civicsid.org/engage.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/engage.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/engage.html"/>
@@ -17,6 +29,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/about.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/about.html"/>
+  </url>
+  <url>
+    <loc>https://civicsid.org/es/coverage.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/coverage.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/coverage.html"/>
+  </url>
+  <url>
+    <loc>https://civicsid.org/es/disaster.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/disaster.html"/>
   </url>
   <url>
     <loc>https://civicsid.org/es/engage.html</loc>

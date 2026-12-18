@@ -27,4 +27,15 @@ pages:
   share_alt: {en: "CivicsID: Get Engaged, Idaho.", es: "CivicsID: Participa, Idaho."}
   alternate_names: [Civics ID, Civics Idaho]
   nav: [calendar, engage, legislature, reps]
-  footer: [about, privacy]
+  spanish: [index.html, engage.html, reps.html, about.html, privacy.html, coverage.html, disaster.html]
+  footer: [about, coverage, disaster, privacy]
+  # The state's own entries in the disaster page's "More help" card.
+  disaster_help:
+    first:
+      - "<strong>211 Idaho CareLine</strong>: call 2-1-1 or 1-800-926-2588, text your ZIP code to 898211, or visit <a href=\"https://211.idaho.gov/\" rel=\"noopener\">211.idaho.gov</a> for food, housing and other local help."
+    then:
+      - "<strong>Insurance questions</strong>: the <a href=\"https://doi.idaho.gov/consumers/home-renters-insurance/disasters/\" rel=\"noopener\">Idaho Department of Insurance</a> explains claims after a disaster and helps with disputes. Call 1-800-721-3272."
+    first_es:
+      - "<strong>211 Idaho CareLine</strong>: llame al 2-1-1 o al 1-800-926-2588, envíe su código postal por mensaje de texto al 898211, o visite <a href=\"https://211.idaho.gov/\" rel=\"noopener\" hreflang=\"en\">211.idaho.gov (en inglés)</a> para comida, vivienda y otra ayuda local."
+    then_es:
+      - "<strong>Preguntas de seguros</strong>: el <a href=\"https://doi.idaho.gov/consumers/home-renters-insurance/disasters/\" rel=\"noopener\" hreflang=\"en\">Departamento de Seguros de Idaho (en inglés)</a> explica los reclamos después de un desastre y ayuda con desacuerdos. Llame al 1-800-721-3272."
