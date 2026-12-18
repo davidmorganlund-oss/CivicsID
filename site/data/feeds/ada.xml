@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-18T10:55:21-07:00</updated>
+  <updated>2026-12-18T12:04:23-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:94ac1ce2b4f7:new</id>
@@ -49,18 +49,32 @@
     <summary>West Ada School District · 2027-01-11 18:00 (MT)</summary>
   </entry>
   <entry>
+    <id>tag:civicsid.org,2026:44a91b337270:agenda</id>
+    <title>Agenda posted: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2026-12-22 09:15)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-22-26_Open_Business_Mtg.pdf&amp;puid=null"/>
+    <summary>Ada County · 2026-12-22 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Development Services; 202601864-AC-FP-V, GARDNER HOMES; 202602113-V, TODD CAMPBELL CONSTRUCTION INC</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3878be464932:agenda</id>
+    <title>Agenda posted: Board of County Commissioners: Open Business Meeting (2026-12-22 09:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-22-26_Open_Business_Mtg.pdf&amp;puid=null"/>
+    <summary>Ada County · 2026-12-22 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Development Services; 202601864-AC-FP-V, GARDNER HOMES; 202602113-V, TODD CAMPBELL CONSTRUCTION INC</summary>
+  </entry>
+  <entry>
     <id>tag:civicsid.org,2026:44a91b337270:new</id>
     <title>New meeting: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2026-12-22 09:15)</title>
     <updated>2026-12-16T12:00:00Z</updated>
-    <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-22 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-22-26_Open_Business_Mtg.pdf&amp;puid=null"/>
+    <summary>Ada County · 2026-12-22 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Development Services; 202601864-AC-FP-V, GARDNER HOMES; 202602113-V, TODD CAMPBELL CONSTRUCTION INC</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:3878be464932:new</id>
     <title>New meeting: Board of County Commissioners: Open Business Meeting (2026-12-22 09:00)</title>
     <updated>2026-12-16T12:00:00Z</updated>
-    <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-22 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-22-26_Open_Business_Mtg.pdf&amp;puid=null"/>
+    <summary>Ada County · 2026-12-22 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Development Services; 202601864-AC-FP-V, GARDNER HOMES; 202602113-V, TODD CAMPBELL CONSTRUCTION INC</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:5d0bbf35227a:new</id>

@@ -4,7 +4,13 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-18T10:55:21-07:00</updated>
+  <updated>2026-12-18T12:04:23-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicsid.org,2026:10307a80f714:agenda</id>
+    <title>Agenda posted: County Commission Meeting (2026-12-21 09:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.minidoka.id.us/AgendaCenter/ViewFile/Agenda/_12212026-1203"/>
+    <summary>Minidoka County · 2026-12-21 09:30 (MT) · On the agenda: Vehicle title signed for trade-in - action item Lieutenant Cobbley; Time card approval - action item; Commissioner's, Clerk's, &amp; Prosecutor's weekly reports Weekly Update Buildings &amp; Grounds</summary>
+  </entry>
 </feed>

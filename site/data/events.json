@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:55:21-07:00",
+ "generated": "2026-12-18T12:04:23-07:00",
  "events": [
   {
    "id": "9d2e1b7067ee",
@@ -347,9 +347,17 @@
    "all_day": false,
    "location": "",
    "url": "https://www.minidoka.id.us/Calendar.aspx?EID=917",
-   "agenda_url": "",
+   "agenda_url": "https://www.minidoka.id.us/AgendaCenter/ViewFile/Agenda/_12212026-1203",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Vehicle title signed for trade-in - action item Lieutenant Cobbley",
+    "Time card approval - action item",
+    "Commissioner's, Clerk's, & Prosecutor's weekly reports Weekly Update Buildings & Grounds"
+   ],
+   "highlights_more": 5,
+   "agenda_text": "Vehicle title signed for trade-in - action item Lieutenant Cobbley \u00b7 Time card approval - action item \u00b7 Commissioner's, Clerk's, & Prosecutor's weekly reports Weekly Update Buildings & Grounds \u00b7 Windows purchased - action item Procurement Dept \u00b7 Fiber quote - Courthouse to new server room - action item IT Dept. Myers Anderson Architects - action item Matt Frankel Tax cancellation\u2026 \u00b7 Any person needing special accommodations to participate in the above-noticed meeting should contact the Minidoka County Clerk's office one\u2026 \u00b7 Agenda is physically posted \u00b7 The Board of County Commissioners shall meet on each Monday of each month of each year until otherwise repealed, providing for the\u2026",
+   "agenda_read": 4
   },
   {
    "id": "2e1f5b70e2a3",
@@ -849,10 +857,18 @@
    "end": null,
    "all_day": false,
    "location": "Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise",
-   "url": "https://adacounty.id.gov/commissioners/",
-   "agenda_url": "",
+   "url": "https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&doc=%5C2026%5C12+December%5C12-22-26_Open_Business_Mtg.pdf&puid=null",
+   "agenda_url": "https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&doc=%5C2026%5C12+December%5C12-22-26_Open_Business_Mtg.pdf&puid=null",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Development Services",
+    "202601864-AC-FP-V, GARDNER HOMES",
+    "202602113-V, TODD CAMPBELL CONSTRUCTION INC"
+   ],
+   "highlights_more": 10,
+   "agenda_text": "Development Services \u00b7 202601864-AC-FP-V, GARDNER HOMES \u00b7 202602113-V, TODD CAMPBELL CONSTRUCTION INC \u00b7 Procurement \u00b7 Award of Bid 27008, Ada County Sheriff\u2019s Office Restrooms Phase 2 & 3 2027 (Tabled from 12/15/26) \u00b7 Resolution No. 3260 - Resolution for Procurement of Contractor Services on the Open Market for the Ada County Courthouse VRF #3 & 4\u2026 \u00b7 Resolution No. 3261 - Resolution Approving Boundaries of the Treasure Valley Fire District, A Consolidated Fire Protection District\u2026 \u00b7 Review of Proposals Received and Award Recommendation for Goods and Services Less \u00b7 Clerk\u2019s Office \u00b7 Catering Permits (Authorize Chair to Sign the Appropriate Documents) \u00b7 Catering Permit \u00b7 Black Dog Bar & Grill at Barber Park for Jadence Smith Wedding, January 3 rd from 4pm to 10pm \u00b7 Reappointment of Jim Rowley to the Planning and Zoning Commission, Term to Expire 12/22/29",
+   "agenda_read": 4
   },
   {
    "id": "46a595ad7085",
@@ -1056,10 +1072,18 @@
    "end": null,
    "all_day": false,
    "location": "Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise",
-   "url": "https://adacounty.id.gov/commissioners/",
-   "agenda_url": "",
+   "url": "https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&doc=%5C2026%5C12+December%5C12-22-26_Open_Business_Mtg.pdf&puid=null",
+   "agenda_url": "https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&doc=%5C2026%5C12+December%5C12-22-26_Open_Business_Mtg.pdf&puid=null",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Development Services",
+    "202601864-AC-FP-V, GARDNER HOMES",
+    "202602113-V, TODD CAMPBELL CONSTRUCTION INC"
+   ],
+   "highlights_more": 10,
+   "agenda_text": "Development Services \u00b7 202601864-AC-FP-V, GARDNER HOMES \u00b7 202602113-V, TODD CAMPBELL CONSTRUCTION INC \u00b7 Procurement \u00b7 Award of Bid 27008, Ada County Sheriff\u2019s Office Restrooms Phase 2 & 3 2027 (Tabled from 12/15/26) \u00b7 Resolution No. 3260 - Resolution for Procurement of Contractor Services on the Open Market for the Ada County Courthouse VRF #3 & 4\u2026 \u00b7 Resolution No. 3261 - Resolution Approving Boundaries of the Treasure Valley Fire District, A Consolidated Fire Protection District\u2026 \u00b7 Review of Proposals Received and Award Recommendation for Goods and Services Less \u00b7 Clerk\u2019s Office \u00b7 Catering Permits (Authorize Chair to Sign the Appropriate Documents) \u00b7 Catering Permit \u00b7 Black Dog Bar & Grill at Barber Park for Jadence Smith Wedding, January 3 rd from 4pm to 10pm \u00b7 Reappointment of Jim Rowley to the Planning and Zoning Commission, Term to Expire 12/22/29",
+   "agenda_read": 4
   },
   {
    "id": "11c790457a3e",
