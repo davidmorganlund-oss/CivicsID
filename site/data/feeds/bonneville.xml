@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-17T18:13:26-07:00</updated>
+  <updated>2026-12-18T09:47:36-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:60531b8b6d14:new</id>
+    <title>New meeting: Board of Commissioner Regular Meeting with Public Works (2027-02-16 10:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
+    <summary>Bonneville County · 2027-02-16 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:cdd95c18c2b3:new</id>
     <title>New meeting: BOCC &amp; Elected Officials Meeting (2026-12-22 15:00)</title>
@@ -19,13 +26,6 @@
     <updated>2026-12-17T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2026-12-22 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; Tax Charge Corrections; Appointment of Ethan Martin, Communications &amp; Operations Manager, as County ADA Compliance Coordinator; Review/Decision on Renewal of Worker's Compensation Claims Administrator, Intermountain Claims, for 2027 (ACTION ITEM)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:c1a14b0c2698:new</id>
-    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-17 09:00)</title>
-    <updated>2026-12-15T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-17 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; Tax Charge Corrections; Monies Transfer (ACTION ITEM); Review/Decision on JustFOIA Annual Recurring Services Payment Portal Contract (ACTION ITEM)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:ab754fb55974:new</id>
@@ -68,13 +68,6 @@
     <updated>2026-12-06T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2027-01-07 10:30 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:ce35e71aa307:new</id>
-    <title>New meeting: CIO Update for BOCC (2026-12-17 10:30)</title>
-    <updated>2026-12-06T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-17 10:30 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:c02e4a9c3afc:new</id>
@@ -131,19 +124,5 @@
     <updated>2026-11-18T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2026-12-22 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Snow Removal Agreement with Caribou County - Continued from 12/08/2026 (ACTION ITEM)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:39e2ee704997:new</id>
-    <title>New meeting: County Conversations with a Commissioner (2026-12-17 13:30)</title>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-17 13:30 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:6fa207246b1e:new</id>
-    <title>New meeting: Board of Commissioners - Treasurer's Office Reporting (2026-12-17 10:00)</title>
-    <updated>2026-11-18T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-17 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
   </entry>
 </feed>

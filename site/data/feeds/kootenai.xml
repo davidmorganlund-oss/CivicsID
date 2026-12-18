@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-17T18:13:26-07:00</updated>
+  <updated>2026-12-18T09:47:36-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:715056756768:new</id>
+    <title>New meeting: City Council Meeting (2027-02-16 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.postfalls.gov/Calendar.aspx?EID=744"/>
+    <summary>City of Post Falls · 2027-02-16 17:00 (PT) · City Council Chambers, 408 N. Spokane Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:6aa2207eefbb:new</id>
+    <title>New meeting: BOCC: Business Meeting (2027-02-16 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5289"/>
+    <summary>Kootenai County · 2027-02-16 14:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:7f044e3fe6c4:new</id>
+    <title>New meeting: BOCC: Status Update (2027-02-16 10:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5341"/>
+    <summary>Kootenai County · 2027-02-16 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:d0766843cb7c:new</id>
     <title>New meeting: BOCC: Community Development PM (2027-02-11 18:00)</title>
@@ -89,20 +110,6 @@
     <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://cdalibrary.libcal.com/event/17666911"/>
     <summary>City of Coeur d'Alene · 2027-02-08 12:00 (PT) · Community Room (Room 116)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2565dfd8aec7:agenda</id>
-    <title>Agenda posted: BOCC: Human Resources (2026-12-17 10:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12172026-6201"/>
-    <summary>Kootenai County · 2026-12-17 10:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2565dfd8aec7:cancelled</id>
-    <title>Cancelled: BOCC: Human Resources (2026-12-17 10:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=4971"/>
-    <summary>Kootenai County · 2026-12-17 10:00 (PT) · 451 N Government Way</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:3da13e3d3288:new</id>
@@ -250,20 +257,6 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12222026-6147"/>
     <summary>Kootenai County · 2026-12-22 09:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:ce45cdc3b5b1:agenda</id>
-    <title>Agenda posted: Hearing Examiner: Community Development - Public Hearing (2026-12-17 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12172026-6174"/>
-    <summary>Kootenai County · 2026-12-17 18:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:ce45cdc3b5b1:cancelled</id>
-    <title>Cancelled: Hearing Examiner: Community Development - Public Hearing (2026-12-17 18:00)</title>
-    <updated>2026-11-24T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5102"/>
-    <summary>Kootenai County · 2026-12-17 18:00 (PT) · 451 N Government Way</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:ef7361bdbb60:new</id>

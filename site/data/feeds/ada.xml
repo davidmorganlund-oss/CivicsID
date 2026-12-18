@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-17T18:13:26-07:00</updated>
+  <updated>2026-12-18T09:47:36-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:94ac1ce2b4f7:new</id>
+    <title>New meeting: City Council Meeting (2027-02-16 19:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.staridaho.org/Calendar.aspx?EID=395"/>
+    <summary>City of Star · 2027-02-16 19:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:c622af23389f:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-16 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/53/overview"/>
+    <summary>City of Meridian · 2027-02-16 18:00 (MT) · Meridian City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:fdd27f46c466:new</id>
+    <title>New meeting: City Council Work Session (2027-02-16 16:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/106/overview"/>
+    <summary>City of Meridian · 2027-02-16 16:30 (MT) · Meridian City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:99158621b794:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-16 15:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/297/overview"/>
+    <summary>City of Meridian · 2027-02-16 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:cd69fc7fdbce:new</id>
+    <title>New meeting: Kuna Library District Board Meeting (2027-02-16 13:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://kunalibrary.libcal.com/event/18252733"/>
+    <summary>Kuna Library District · 2027-02-16 13:00 (MT) · Kuna Library District, Bald Eagle AND Golden Eagle Meeting Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:61d1bd402b2a:new</id>
+    <title>New meeting: Annual Board Meeting (2027-01-11 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031062"/>
+    <summary>West Ada School District · 2027-01-11 18:00 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:44a91b337270:new</id>
     <title>New meeting: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2026-12-22 09:15)</title>

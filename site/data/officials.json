@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-17T18:17:59-07:00",
+ "generated": "2026-12-18T09:52:22-07:00",
  "legislators": {
+  "26": {
+   "senate": [
+    {
+     "name": "Ron Taylor",
+     "party": "Democrat",
+     "phone": "208-831-1726",
+     "email": "rtaylor@senate.idaho.gov"
+    }
+   ],
+   "house": [
+    {
+     "name": "Anita Janis",
+     "party": "Democrat",
+     "phone": "",
+     "email": "",
+     "seat": "A"
+    },
+    {
+     "name": "Kevin Marsh",
+     "party": "Democrat",
+     "phone": "",
+     "email": "",
+     "seat": "B"
+    }
+   ]
+  },
   "16": {
    "senate": [
     {
@@ -145,7 +171,7 @@
      "name": "Colton Bennett",
      "party": "Republican",
      "phone": "",
-     "email": "",
+     "email": "cbennett@house.idaho.gov",
      "seat": "A"
     },
     {
@@ -168,7 +194,7 @@
    ],
    "house": [
     {
-     "name": "Kimberly Royer",
+     "name": "Kim Royer",
      "party": "Republican",
      "phone": "",
      "email": "",
@@ -205,6 +231,58 @@
      "party": "Republican",
      "phone": "208-332-1063",
      "email": "stanner@house.idaho.gov",
+     "seat": "B"
+    }
+   ]
+  },
+  "24": {
+   "senate": [
+    {
+     "name": "Brent Reinke",
+     "party": "Republican",
+     "phone": "",
+     "email": ""
+    }
+   ],
+   "house": [
+    {
+     "name": "Clint Hostetler",
+     "party": "Republican",
+     "phone": "",
+     "email": "chostetler@house.idaho.gov",
+     "seat": "A"
+    },
+    {
+     "name": "Chance Requa",
+     "party": "Republican",
+     "phone": "",
+     "email": "",
+     "seat": "B"
+    }
+   ]
+  },
+  "8": {
+   "senate": [
+    {
+     "name": "Christy Zito",
+     "party": "Republican",
+     "phone": "208-590-4633",
+     "email": "czito@senate.idaho.gov"
+    }
+   ],
+   "house": [
+    {
+     "name": "Rob Beiswenger",
+     "party": "Republican",
+     "phone": "",
+     "email": "rbeiswenger@house.idaho.gov",
+     "seat": "A"
+    },
+    {
+     "name": "Brian Beckley",
+     "party": "Republican",
+     "phone": "208-332-1054",
+     "email": "bbeckley@house.idaho.gov",
      "seat": "B"
     }
    ]
@@ -391,6 +469,32 @@
     }
    ]
   },
+  "25": {
+   "senate": [
+    {
+     "name": "Casey Swensen",
+     "party": "Republican",
+     "phone": "",
+     "email": ""
+    }
+   ],
+   "house": [
+    {
+     "name": "Grayson Stone",
+     "party": "Republican",
+     "phone": "",
+     "email": "",
+     "seat": "A"
+    },
+    {
+     "name": "Cherie Vollmer",
+     "party": "Republican",
+     "phone": "",
+     "email": "",
+     "seat": "B"
+    }
+   ]
+  },
   "7": {
    "senate": [
     {
@@ -469,32 +573,6 @@
     }
    ]
   },
-  "8": {
-   "senate": [
-    {
-     "name": "Christy Zito",
-     "party": "Republican",
-     "phone": "208-590-4633",
-     "email": "czito@senate.idaho.gov"
-    }
-   ],
-   "house": [
-    {
-     "name": "Rob Beiswenger",
-     "party": "Republican",
-     "phone": "",
-     "email": "rbeiswenger@house.idaho.gov",
-     "seat": "A"
-    },
-    {
-     "name": "Brian Beckley",
-     "party": "Republican",
-     "phone": "",
-     "email": "",
-     "seat": "B"
-    }
-   ]
-  },
   "27": {
    "senate": [
     {
@@ -517,58 +595,6 @@
      "party": "Republican",
      "phone": "",
      "email": "chandy@house.idaho.gov",
-     "seat": "B"
-    }
-   ]
-  },
-  "24": {
-   "senate": [
-    {
-     "name": "Brent D Reinke",
-     "party": "Republican",
-     "phone": "",
-     "email": ""
-    }
-   ],
-   "house": [
-    {
-     "name": "Clint Hostetler",
-     "party": "Republican",
-     "phone": "",
-     "email": "chostetler@house.idaho.gov",
-     "seat": "A"
-    },
-    {
-     "name": "Chance Requa",
-     "party": "Republican",
-     "phone": "",
-     "email": "",
-     "seat": "B"
-    }
-   ]
-  },
-  "15": {
-   "senate": [
-    {
-     "name": "Nancy Gregory",
-     "party": "Democrat",
-     "phone": "",
-     "email": ""
-    }
-   ],
-   "house": [
-    {
-     "name": "Steve Berch",
-     "party": "Democrat",
-     "phone": "",
-     "email": "sberch@house.idaho.gov",
-     "seat": "A"
-    },
-    {
-     "name": "Jae Etchart",
-     "party": "Democrat",
-     "phone": "",
-     "email": "",
      "seat": "B"
     }
    ]
@@ -651,32 +677,6 @@
     }
    ]
   },
-  "25": {
-   "senate": [
-    {
-     "name": "Casey Swensen",
-     "party": "Republican",
-     "phone": "",
-     "email": ""
-    }
-   ],
-   "house": [
-    {
-     "name": "Grayson Stone",
-     "party": "Republican",
-     "phone": "",
-     "email": "",
-     "seat": "A"
-    },
-    {
-     "name": "Cherie Vollmer",
-     "party": "Republican",
-     "phone": "",
-     "email": "",
-     "seat": "B"
-    }
-   ]
-  },
   "3": {
    "senate": [
     {
@@ -699,32 +699,6 @@
      "party": "Republican",
      "phone": "208-252-5070",
      "email": "jredman@house.idaho.gov",
-     "seat": "B"
-    }
-   ]
-  },
-  "29": {
-   "senate": [
-    {
-     "name": "James Ruchti",
-     "party": "Democrat",
-     "phone": "",
-     "email": "jruchti@senate.idaho.gov"
-    }
-   ],
-   "house": [
-    {
-     "name": "Mary Shea",
-     "party": "Democrat",
-     "phone": "",
-     "email": "",
-     "seat": "A"
-    },
-    {
-     "name": "Nate Roberts",
-     "party": "Democrat",
-     "phone": "",
-     "email": "",
      "seat": "B"
     }
    ]
@@ -755,25 +729,51 @@
     }
    ]
   },
-  "26": {
+  "15": {
    "senate": [
     {
-     "name": "Ron Taylor",
+     "name": "Nancy Gregory",
      "party": "Democrat",
-     "phone": "208-831-1726",
-     "email": "rtaylor@senate.idaho.gov"
+     "phone": "",
+     "email": ""
     }
    ],
    "house": [
     {
-     "name": "Anita Janis",
+     "name": "Steve Berch",
      "party": "Democrat",
      "phone": "",
-     "email": "",
+     "email": "sberch@house.idaho.gov",
      "seat": "A"
     },
     {
-     "name": "Kevin Marsh",
+     "name": "Jae Etchart",
+     "party": "Democrat",
+     "phone": "",
+     "email": "",
+     "seat": "B"
+    }
+   ]
+  },
+  "29": {
+   "senate": [
+    {
+     "name": "James Ruchti",
+     "party": "Democrat",
+     "phone": "",
+     "email": "jruchti@senate.idaho.gov"
+    }
+   ],
+   "house": [
+    {
+     "name": "Mary Shea",
+     "party": "Democrat",
+     "phone": "208-847-5707",
+     "email": "mshea@house.idaho.gov",
+     "seat": "A"
+    },
+    {
+     "name": "Nate Roberts",
      "party": "Democrat",
      "phone": "",
      "email": "",
