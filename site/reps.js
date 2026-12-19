@@ -41,6 +41,8 @@
       otherOfficers: 'Other elected county officers', fromThe: 'From the ',
       commissionersFrom: 'Commissioners from the county’s own website', checkedOn: function (d) { return ', checked ' + d + '. '; }, blueBook: '2025–2026 Idaho Blue Book',
       blueBookNote: '. County officers elected in November 2026 take office in January 2027, so confirm with the county before you call.',
+      incoming: function (name, when) { return '(' + name + ' was elected in November and takes this seat ' + when + '.)'; },
+      incomingSource: 'New commissioners: 2026 election results, Idaho Secretary of State',
       elsewhere: function (s) { return 'That address is in ' + s + '. CivicsID only covers Idaho.'; },
       showing: function (a) { return 'Showing results for ' + a + '.'; },
       city: 'City', cityOf: function (c) { return 'City of ' + c; }, outside: 'Outside city limits',
@@ -82,6 +84,8 @@
       otherOfficers: 'Otros funcionarios electos del condado', fromThe: 'Según el ',
       commissionersFrom: 'Comisionados según el sitio web del condado (en inglés)', checkedOn: function (d) { return ', revisado el ' + d + '. '; }, blueBook: 'Idaho Blue Book 2025–2026 (en inglés)',
       blueBookNote: '. Los funcionarios del condado elegidos en noviembre de 2026 asumen el cargo en enero de 2027, así que confirme con el condado antes de llamar.',
+      incoming: function (name, when) { return '(' + name + ' ganó la elección de noviembre y ocupa este cargo desde el ' + when + '.)'; },
+      incomingSource: 'Comisionados nuevos: resultados de la elección de 2026, Secretaría de Estado de Idaho (en inglés)',
       elsewhere: function (s) { return 'Esa dirección está en ' + s + '. CivicsID solo cubre Idaho.'; },
       showing: function (a) { return 'Resultados para ' + a + '.'; },
       city: 'Ciudad', cityOf: function (c) { return 'Ciudad de ' + c; }, outside: 'Fuera de los límites de la ciudad',
@@ -343,13 +347,23 @@
     var c = countyOfficials && countyOfficials.counties && countyOfficials.counties[county];
     if (!c) return;
     card.appendChild(el('h4', null, S.commissioners));
-    people(card, c.commissioners.map(function (o) {
-      return { name: o.name, seat: null, party: o.party, phone: o.phone, district: o.district };
-    }), S.noCommissioners);
-    var items = card.querySelectorAll('ul.people li.person');
-    c.commissioners.forEach(function (o, i) {
-      if (items[i]) items[i].insertBefore(el('span', 'muted', ' · ' + S.district + o.district), items[i].children[1] || null);
+    // A commissioner elected in November replaces the sitting one on the
+    // date given (the second Monday of January); until then the sitting one
+    // shows with a note. The newcomer's phone isn't known yet, so none shows.
+    var today = boiseToday();
+    var seated = c.commissioners.map(function (o) {
+      if (o.incoming && o.incoming_from && today >= o.incoming_from)
+        return { name: o.incoming, seat: null, party: o.incoming_party || null, phone: null, district: o.district };
+      return { name: o.name, seat: null, party: o.party, phone: o.phone, district: o.district, next: o.incoming && o.incoming_from ? o : null };
     });
+    people(card, seated, S.noCommissioners);
+    var items = card.querySelectorAll('ul.people li.person');
+    seated.forEach(function (o, i) {
+      if (!items[i]) return;
+      items[i].insertBefore(el('span', 'muted', ' · ' + S.district + o.district), items[i].children[1] || null);
+      if (o.next) items[i].appendChild(el('span', 'muted', ' ' + S.incoming(o.next.incoming, longDay(o.next.incoming_from))));
+    });
+    var hasIncoming = c.commissioners.some(function (o) { return o.incoming; });
     card.appendChild(el('p', 'muted', S.allThree));
     var more = el('details', 'more-officials');
     more.appendChild(el('summary', null, S.otherOfficers));
@@ -371,7 +385,17 @@
     src.appendChild(document.createTextNode(S.fromThe));
     src.appendChild(link(countyOfficials.source_url, S.blueBook));
     src.appendChild(document.createTextNode(S.blueBookNote));
+    var inc = countyOfficials.incoming_source;
+    if (hasIncoming && inc && safeUrl(inc.url)) {
+      src.appendChild(document.createTextNode(' '));
+      src.appendChild(link(inc.url, S.incomingSource));
+      src.appendChild(document.createTextNode('.'));
+    }
     card.appendChild(src);
+  }
+
+  function longDay(day) {
+    return new Date(day + 'T12:00:00').toLocaleDateString(LANG === 'es' ? 'es-US' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' });
   }
 
   function render(match) {
