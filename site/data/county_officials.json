@@ -147,8 +147,7 @@
     },
     {
      "district": "3",
-     "name": "John Crowder",
-     "party": "Republican",
+     "name": "Ken Bullock",
      "phone": "(208) 236-7210"
     }
    ],
@@ -189,7 +188,9 @@
      "party": "Democrat",
      "phone": "(208) 236-7222"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.bannockcounty.gov/commissioners/",
+   "commissioners_checked": "2026-12-19"
   },
   "Bear Lake": {
    "address": "7 East Center St., Paris, ID 83261",
@@ -259,14 +260,13 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Mark L. Reynolds",
+     "name": "Mark Reynolds",
      "party": "Republican",
      "phone": "(208) 245-2234"
     },
     {
      "district": "2",
-     "name": "Philip Lampert",
-     "party": "Republican",
+     "name": "Scott Manes",
      "phone": "(208) 245-2234"
     },
     {
@@ -313,7 +313,9 @@
      "party": "Democrat",
      "phone": "(208) 245-2421"
     }
-   ]
+   ],
+   "commissioners_source": "https://benewahcountyid.gov/commissioners/",
+   "commissioners_checked": "2026-12-19"
   },
   "Bingham": {
    "address": "501 N Maple St #205, Blackfoot, ID 83221",
@@ -321,9 +323,8 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Mark Bair",
-     "party": "Republican",
-     "phone": "(208) 782-3010"
+     "name": "Drew Jensen",
+     "phone": "(208) 782-3013"
     },
     {
      "district": "2",
@@ -375,7 +376,9 @@
      "party": "Republican",
      "phone": "(208) 782-3092"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.binghamid.gov/departments/countycommissionersoffice",
+   "commissioners_checked": "2026-12-19"
   },
   "Blaine": {
    "address": "206 1st Ave South #100, Hailey, ID 83333",
@@ -1127,21 +1130,19 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Wayne Butts",
-     "party": "Republican",
-     "phone": "(208) 879-2360"
+     "name": "William Naillon",
+     "phone": "(208) 833-4799"
     },
     {
      "district": "2",
      "name": "Randy Corgatelli",
      "party": "Republican",
-     "phone": "(208) 879-2432"
+     "phone": "(208) 481-7857"
     },
     {
      "district": "3",
-     "name": "Steve Smith",
-     "party": "Republican",
-     "phone": "(208) 339-1220"
+     "name": "Gordon Vaden",
+     "phone": "(208) 339-2297"
     }
    ],
    "officers": [
@@ -1181,7 +1182,9 @@
      "party": "Republican",
      "phone": "(208) 879-2330"
     }
-   ]
+   ],
+   "commissioners_source": "https://custercountyidaho.org/departments/commissioners/",
+   "commissioners_checked": "2026-12-19"
   },
   "Elmore": {
    "address": "150 S 4th E #3, Mountain Home, ID 83647",
@@ -1251,21 +1254,19 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Boyd Burbank",
-     "party": "Republican",
-     "phone": "(208) 244-0639"
+     "name": "Zan Bowles",
+     "phone": "(208) 851-1186"
     },
     {
      "district": "2",
-     "name": "Robert Swainston",
+     "name": "Robert C. Swainston",
      "party": "Republican",
      "phone": "(208) 339-0900"
     },
     {
      "district": "3",
-     "name": "Dirk Bowles",
-     "party": "Republican",
-     "phone": "(208) 852-3724"
+     "name": "Zachary Stewart",
+     "phone": "(605) 430-6250"
     }
    ],
    "officers": [
@@ -1305,7 +1306,9 @@
      "party": "Republican",
      "phone": "(208) 852-1095"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.franklincountyidaho.org/government/county_commissioners.php",
+   "commissioners_checked": "2026-12-19"
   },
   "Fremont": {
    "address": "151 W 1st N #12, St Anthony, ID 83445",
@@ -1377,13 +1380,12 @@
      "district": "1",
      "name": "Kirk Wille",
      "party": "Republican",
-     "phone": "(208) 447-2019"
+     "phone": "(208) 477-2019"
     },
     {
      "district": "2",
-     "name": "Bill Butticci",
-     "party": "Republican",
-     "phone": "(208) 447-2018"
+     "name": "Earl DeFur",
+     "phone": "(208) 477-2018"
     },
     {
      "district": "3",
@@ -1429,7 +1431,9 @@
      "party": "Republican",
      "phone": "(208) 365-3272"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.gemcounty.org/government/county_commissioners/index.php",
+   "commissioners_checked": "2026-12-19"
   },
   "Gooding": {
    "address": "624 Main St., Gooding, ID 83330",
@@ -1623,21 +1627,20 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Ben Crouch",
+     "name": "Charles Howell",
      "party": "Republican",
-     "phone": "(208) 644-2702"
+     "phone": "208-644-2701"
     },
     {
      "district": "2",
-     "name": "Charles Howell",
-     "party": "Republican",
-     "phone": "(208) 644-2701"
+     "name": "A. Ben Crouch",
+     "phone": "208-644-2702",
+     "party": "Republican"
     },
     {
      "district": "3",
-     "name": "John Crozier",
-     "party": "Republican",
-     "phone": "(208) 644-2703"
+     "name": "Art Watkins",
+     "phone": "208-644-2703"
     }
    ],
    "officers": [
@@ -1677,7 +1680,9 @@
      "party": "Republican",
      "phone": "(208) 644-2720"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.jeromecountyid.us/163/Commissioners",
+   "commissioners_checked": "2026-12-19"
   },
   "Kootenai": {
    "address": "451 W. Garden Ave., Coeur d’Alene, ID 83816",
@@ -1747,9 +1752,7 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Kathie LaFortune",
-     "party": "Democrat",
-     "phone": "(208) 883-2272"
+     "name": "Tony Johnson"
     },
     {
      "district": "2",
@@ -1759,9 +1762,7 @@
     },
     {
      "district": "3",
-     "name": "John Bohman",
-     "party": "Democrat",
-     "phone": "(208) 883-2255"
+     "name": "Jason Stooks"
     }
    ],
    "officers": [
@@ -1801,7 +1802,9 @@
      "party": "Republican",
      "phone": "(208) 883-2253"
     }
-   ]
+   ],
+   "commissioners_source": "https://latahcountyid.gov/commissioners/",
+   "commissioners_checked": "2026-12-19"
   },
   "Lemhi": {
    "address": "206 Courthouse Drive, Salmon, ID 83467",
@@ -1933,19 +1936,18 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Joann H. Rutler",
-     "party": "Republican",
-     "phone": "(208) 539-4541"
+     "name": "Tim Ridinger",
+     "phone": "(208) 731-2958"
     },
     {
      "district": "2",
      "name": "Rebecca Wood",
      "party": "Republican",
-     "phone": "(208) 886-7641"
+     "phone": "(208) 320-1387"
     },
     {
      "district": "3",
-     "name": "Nathan W. Schutte",
+     "name": "Nathan Schutte",
      "party": "Republican",
      "phone": "(208) 320-2911"
     }
@@ -1987,7 +1989,9 @@
      "party": "Republican",
      "phone": "(208) 886-7681"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.lincolncountyid.gov/commissioners",
+   "commissioners_checked": "2026-12-19"
   },
   "Madison": {
    "address": "134 E Main, Rexburg, ID 83440",
@@ -2119,20 +2123,18 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Don Beck",
-     "party": "Republican",
+     "name": "Hannah Liedkie",
      "phone": "(208) 799-3090"
     },
     {
      "district": "2",
-     "name": "Douglas Havens",
+     "name": "Doug Havens",
      "party": "Republican",
      "phone": "(208) 799-3090"
     },
     {
      "district": "3",
-     "name": "Douglas Zenner",
-     "party": "Republican",
+     "name": "Joe Gish",
      "phone": "(208) 799-3090"
     }
    ],
@@ -2173,7 +2175,9 @@
      "party": "Democrat",
      "phone": "(208) 799-3030"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.co.nezperce.id.us/Elected-Officials/Commissioners",
+   "commissioners_checked": "2026-12-19"
   },
   "Oneida": {
    "address": "10 Court Street, Malad, ID 83252",
@@ -2317,8 +2321,7 @@
     },
     {
      "district": "3",
-     "name": "Reece Hrizuk",
-     "party": "Republican",
+     "name": "Ken Bishop",
      "phone": "(208) 642-6000"
     }
    ],
@@ -2359,7 +2362,9 @@
      "party": "Republican",
      "phone": "(208) 642-6004"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.payettecounty.org/elected-officials/commissioners",
+   "commissioners_checked": "2026-12-19"
   },
   "Power": {
    "address": "543 Bannock Ave, American Falls, ID 83211",
@@ -2367,21 +2372,16 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Ronald Funk",
-     "party": "Democrat",
-     "phone": "(208) 339-2129"
+     "name": "Jason Povey"
     },
     {
      "district": "2",
-     "name": "Krsyt Krein",
-     "party": "Republican",
-     "phone": "(208) 313-5779"
+     "name": "Kryst Krein",
+     "party": "Republican"
     },
     {
      "district": "3",
-     "name": "Delane Anderson",
-     "party": "Republican",
-     "phone": "(208) 317-6825"
+     "name": "Chris Fehringer"
     }
    ],
    "officers": [
@@ -2421,7 +2421,9 @@
      "party": "Republican",
      "phone": "(208) 226-7614"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.powercounty.gov/171/Commissioners",
+   "commissioners_checked": "2026-12-19"
   },
   "Shoshone": {
    "address": "700 Bank Street #120, Wallace, ID 83873",
@@ -2491,21 +2493,19 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Cindy Riegel",
-     "party": "Democrat",
-     "phone": "(208) 354-8775"
+     "name": "Brad Wolfe",
+     "phone": "(208) 607-7803"
     },
     {
      "district": "2",
      "name": "Dan Powers",
      "party": "Democrat",
-     "phone": "(208) 354-8771"
+     "phone": "(208) 904-7678"
     },
     {
      "district": "3",
-     "name": "Bob Heneage",
-     "party": "Republican",
-     "phone": "(208) 354-8771"
+     "name": "Ron James",
+     "phone": "(208) 607-6519"
     }
    ],
    "officers": [
@@ -2545,7 +2545,9 @@
      "party": "Democrat",
      "phone": "(208) 354-2254"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.tetoncountyidaho.gov/government/elected_officials/county_commissioners/index.php",
+   "commissioners_checked": "2026-12-19"
   },
   "Twin Falls": {
    "address": "425 Shoshone St. N., Twin Falls, ID 83303",
@@ -2565,8 +2567,7 @@
     },
     {
      "district": "3",
-     "name": "Jack Johnson",
-     "party": "Republican",
+     "name": "Rocky Matthews",
      "phone": "(208) 736-4068"
     }
    ],
@@ -2607,7 +2608,9 @@
      "party": "Republican",
      "phone": "(208) 736-4092"
     }
-   ]
+   ],
+   "commissioners_source": "https://twinfallscounty.org/commissioners/",
+   "commissioners_checked": "2026-12-19"
   },
   "Valley": {
    "address": "219 N. Main St., Cascade, ID 83611",
@@ -2677,13 +2680,12 @@
    "commissioners": [
     {
      "district": "1",
-     "name": "Lyndon Haines",
-     "party": "Republican",
-     "phone": "(208) 414-2789"
+     "name": "Jim Harberd",
+     "phone": "(208) 414-2092"
     },
     {
      "district": "2",
-     "name": "Nathan “Nate” Marvin",
+     "name": "Nate Marvin",
      "party": "Republican",
      "phone": "(208) 414-2789"
     },
@@ -2731,7 +2733,9 @@
      "party": "Republican",
      "phone": "(208) 414-0324"
     }
-   ]
+   ],
+   "commissioners_source": "https://www.co.washington.id.us/183",
+   "commissioners_checked": "2026-12-19"
   }
  }
 }
