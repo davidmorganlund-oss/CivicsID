@@ -45,7 +45,8 @@
       picksHeading: 'This week across Idaho',
       picksRange: function (a, b) { return 'A few highlights, ' + a + ' to ' + b; },
       picksNote: 'A few meetings worth knowing about across Idaho this week. Pick your county above to see everything near you.',
-      seeAll: 'See every meeting across Idaho'
+      seeAll: 'See every meeting across Idaho',
+      homeGroup: 'North Idaho', otherGroup: 'Other counties',
     },
     es: {
       all: 'Todo', council: 'Concejos y comisiones', hearing: 'Audiencias públicas', legislature: 'Legislatura de Idaho',
@@ -84,7 +85,8 @@
       picksHeading: 'Esta semana en todo Idaho',
       picksRange: function (a, b) { return 'Algunas reuniones destacadas, del ' + a + ' al ' + b; },
       picksNote: 'Algunas reuniones que vale la pena conocer en Idaho esta semana. Elija su condado arriba para ver todo lo que hay cerca de usted.',
-      seeAll: 'Ver todas las reuniones de Idaho'
+      seeAll: 'Ver todas las reuniones de Idaho',
+      homeGroup: 'Norte de Idaho', otherGroup: 'Otros condados',
     }
   }[LANG];
 
@@ -293,6 +295,11 @@
     return art;
   }
 
+  // The site's home region: listed first in the county menu and favored in
+  // the week's highlights.
+  var HOME = ['Kootenai', 'Bonner', 'Boundary', 'Benewah', 'Shoshone'];
+  function isHome(e) { return HOME.indexOf(e.county) !== -1 || (e.counties || []).some(function (c) { return HOME.indexOf(c) !== -1; }); }
+
   // With no county picked and nothing searched, the list opens on a handful of
   // this week's meetings from across the state instead of all of them: ones
   // with agenda items or public hearings first, no more than one per host,
@@ -302,7 +309,7 @@
     var score = function (e) {
       return (e.highlights && e.highlights.length ? 4 : 0) + (e.category === 'hearing' ? 3 : 0) +
         (safeUrl(e.agenda_url) ? 1 : 0) + (e.category === 'council' || e.category === 'school' || e.category === 'legislature' ? 1 : 0) -
-        (e.regular ? 2 : 0) - (e.all_day ? 1 : 0);
+        (e.regular ? 2 : 0) - (e.all_day ? 1 : 0) + (isHome(e) ? 3 : 0);
     };
     var pool = state.events.filter(function (e) {
       var key = e.start.slice(0, 10);
@@ -456,9 +463,16 @@
     sel.textContent = '';
     sel.appendChild(new Option(S.allIdaho, ''));
     labelAll();
-    all.sort().forEach(function (c) {
-      sel.appendChild(new Option(S.county(c) + (counties[c] ? '' : S.linksOnly), c, false, c === state.county));
-    });
+    var option = function (c) { return new Option(S.county(c) + (counties[c] ? '' : S.linksOnly), c, false, c === state.county); };
+    var home = HOME.filter(function (c) { return all.indexOf(c) !== -1; });
+    var group = function (label, list) {
+      var g = document.createElement('optgroup');
+      g.label = label;
+      list.forEach(function (c) { g.appendChild(option(c)); });
+      sel.appendChild(g);
+    };
+    if (home.length) group(S.homeGroup, home);
+    group(home.length ? S.otherGroup : '', all.filter(function (c) { return home.indexOf(c) === -1; }).sort());
     if (all.indexOf(state.county) === -1) state.county = '';
     sel.value = state.county;
     state.connected = counties;

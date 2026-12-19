@@ -199,7 +199,7 @@ sources:
   # library's "City Meetings at the Library" calendar. Council meetings are
   # left to the source above, which carries the agenda link.
   - id: coeur-dalene-boards
-    name: City of Coeur d'Alene
+    name: City of Coeur d'Alene boards and commissions
     type: libcal
     host: cdalibrary.libcal.com
     calendar: 21178
@@ -270,16 +270,36 @@ sources:
     default_category: council
     homepage: https://meetings.boardbook.org/Public/Organization/2366
 
+  # Spirit Lake's site (Munibit) has no calendar feed. The city says: "City
+  # Council meeting is the second Tuesday of each month at 6:30pm at City
+  # Hall." (spiritlakeid.gov, checked Dec. 19, 2026)
+  - id: spirit-lake
+    name: City of Spirit Lake
+    type: schedule
+    county: Kootenai
+    area: Spirit Lake
+    timezone: America/Los_Angeles
+    default_category: council
+    homepage: https://www.spiritlakeid.gov/agendasandminutes
+    meetings:
+      - title: City Council meeting
+        when: 2nd Tuesday
+        time: "18:30"
+        location: Spirit Lake City Hall, 6042 W. Maine St., Spirit Lake
+        url: https://www.spiritlakeid.gov/agendasandminutes
+
   # Rathdrum's site has no feed and turns away automated readers, so these
   # are entered by hand from the pages the city publishes. Update each January
-  # when the city posts the new year's council schedule.
+  # when the city posts the new year's council schedule. The links point at the
+  # council's agendas and notices list, which doesn't change with the year
+  # (the 2026 schedule page goes out of date on January 1).
   - id: rathdrum
     name: City of Rathdrum
     type: schedule
     county: Kootenai
     area: Rathdrum
     timezone: America/Los_Angeles
-    homepage: https://www.rathdrum.gov/1114/2026-council-meeting-schedule
+    homepage: https://www.rathdrum.gov/list.aspx?categoryid=12405
     meetings:
       # The city calendar lists the November meeting on Wed. Nov. 11; the
       # schedule page lists no meeting Nov. 25 or Dec. 23.
@@ -297,7 +317,7 @@ sources:
         time: "17:30"
         location: Rathdrum City Hall, 8047 W. Main Street
         category: council
-        url: https://www.rathdrum.gov/1114/2026-council-meeting-schedule
+        url: https://www.rathdrum.gov/list.aspx?categoryid=12405
       - title: Public Input Session with Planning & Zoning Commissioners
         dates: [2026-11-18]
         one_off: true

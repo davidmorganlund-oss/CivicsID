@@ -414,7 +414,7 @@ site.page("es/index.html", body=f'''
     <div class="card">
       <h2>La Legislatura, día a día</h2>
       <p>Las audiencias de los comités, con sus agendas y proyectos de ley, y cómo inscribirse para testificar. La sesión empieza el 11 de enero.</p>
-      <a class="link" href="../legislature.html" hreflang="en">Vea esta semana en el Capitolio (en inglés)</a>
+      <a class="link" href="legislature.html">Vea esta semana en el Capitolio</a>
     </div>
     <div class="card warm">
       <span class="eyebrow">Participe</span>
