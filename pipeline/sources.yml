@@ -1055,21 +1055,15 @@ sources:
   # Nampa's CivicPlus calendar turns away automated readers, so this is the
   # schedule on its City Council page: first and third Mondays (Tuesday when
   # Monday is a holiday), 5 p.m., public hearings from 6 p.m.
+  # Read from the city's PrimeGov portal (Dec 2026); cityofnampa.us shows a bot check.
   - id: nampa
     name: City of Nampa
-    type: schedule
+    type: primegov
+    tenant: nampa
     county: Canyon
     area: Nampa
-    homepage: https://www.cityofnampa.us/108/City-Council
-    meetings:
-      - title: City Council
-        when: 1st, 3rd Monday
-        time: "17:00"
-        location: Council Chambers, Nampa City Hall, 411 3rd St S
-        category: council
-        url: https://www.cityofnampa.us/1612/Public-Meetings
-        holiday_moves_to_next_day: true
-        note: Public hearings begin at 6 p.m.
+    exclude: attendance notice|no host breakfast
+    homepage: https://nampa.primegov.com/public/portal
 
   # ---------- School boards ----------
 
@@ -2401,20 +2395,15 @@ sources:
   # portal, which asks automated readers to stay out, so each meeting links to the
   # portal and the portal itself is not read (David, 2026-12-05). Add the 2027
   # dates in January.
+  # Read from the board's Diligent portal (Dec 2026); the district site shows a bot check.
   - id: blaine-schools
     name: Blaine County School District 61
-    type: schedule
+    type: civicweb
+    base: https://blaineschools.community.diligentoneplatform.com
     county: Blaine
     area: Hailey
-    homepage: https://www.blaineschools.org/school-board/trustees/home
-    meetings:
-      - title: Board of Trustees Regular Meeting
-        dates: [2026-12-08, 2027-01-12]
-        time: "18:00"
-        location: Community Campus, 1050 Fox Acres Road, Hailey
-        category: school
-        url: https://blaineschools.community.highbond.com/Portal/
-        note: Agendas and packets are posted on the board's meetings portal.
+    category: school
+    homepage: https://blaineschools.community.diligentoneplatform.com/Portal/MeetingSchedule.aspx
 
   # --- Statewide sweep of school district websites (Nov 2026) ---
 
