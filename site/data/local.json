@@ -2150,7 +2150,7 @@
    "mayor": {
     "name": "Joe Stear",
     "source": "https://kunacity.id.gov/620/Office-of-the-Mayor",
-    "checked": "2026-11-17"
+    "checked": "2026-12-19"
    }
   },
   "Lapwai": {
@@ -2245,8 +2245,8 @@
    "meetings": "https://middleton.id.gov/public-meetings",
    "mayor": {
     "name": "Tim O'Meara",
-    "source": "https://www.kivitv.com/canyon-county/we-want-to-continue-to-follow-her-direction-mayor-omeara-outlines-priorities-for-middleton",
-    "checked": "2026-11-22",
+    "source": "https://middleton.id.gov/",
+    "checked": "2026-12-19",
     "note": "Appointed by the City Council in March 2026 after Mayor Jackie Hutchison died."
    },
    "council": "https://middleton.id.gov/departments/city-council"
@@ -2542,8 +2542,8 @@
    "meetings": "https://www.cityofsalmon.com/page/meeting-schedules",
    "mayor": {
     "name": "Todd Nelson",
-    "source": "https://www.cityofsalmon.com/page/mayor-and-council",
-    "checked": "2026-11-22"
+    "source": "https://www.cityofsalmon.com/",
+    "checked": "2026-12-19"
    },
    "council": "https://www.cityofsalmon.com/page/mayor-and-council"
   },
@@ -2715,8 +2715,8 @@
    "meetings": "https://www.cityofweiser.net/agendas",
    "mayor": {
     "name": "Herb Haun",
-    "source": "https://www.cityofweiser.net/mayors-corner",
-    "checked": "2026-11-22"
+    "source": "https://www.cityofweiser.net/mayor-randy-hibberd",
+    "checked": "2026-12-19"
    },
    "council": "https://www.cityofweiser.net/city-council-members"
   },
