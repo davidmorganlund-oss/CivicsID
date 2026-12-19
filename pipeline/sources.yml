@@ -632,7 +632,8 @@ sources:
     homepage: https://www.fremontcountyid.gov/calendar.aspx?CID=41
     meetings:
       - title: BOCC Regular Meeting
-        dates: [2026-11-16, 2026-11-23, 2026-12-07, 2026-12-14, 2026-12-28]
+        # 2027 dates from the county calendar (CID=41), read Dec 19, 2026
+        dates: [2026-11-16, 2026-11-23, 2026-12-07, 2026-12-14, 2026-12-28, 2027-01-04, 2027-01-11, 2027-01-19, 2027-02-01]
         time: "09:00"
         end: "17:00"
         location: Fremont County Courthouse, 151 W 1st N, St. Anthony
@@ -970,7 +971,8 @@ sources:
     homepage: https://elmorecounty.org/commissioners/
     meetings:
       - title: Board of County Commissioners
-        dates: [2026-11-13, 2026-11-20, 2026-12-04, 2026-12-11, 2026-12-18]
+        # 2027: the county's annual meeting schedule, https://elmorecounty.org/wp-content/uploads/annual-commissioner-mtgs-schedule-2027.pdf (read Dec 19, 2026; no times given)
+        dates: [2026-11-13, 2026-11-20, 2026-12-04, 2026-12-11, 2026-12-18, 2027-01-08, 2027-01-15, 2027-01-22, 2027-01-29, 2027-02-05, 2027-02-12, 2027-02-19, 2027-03-05, 2027-03-12, 2027-03-19, 2027-04-02, 2027-04-09, 2027-04-16, 2027-04-23, 2027-05-07, 2027-05-14, 2027-05-21, 2027-06-04, 2027-06-11, 2027-06-17]
         location: Commissioners Room, basement of the Elmore County Courthouse, 150 South 4th East, Mountain Home
         category: council
         url: https://elmorecounty.org/commissioners/meeting-minutes-2-2/
