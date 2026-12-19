@@ -205,6 +205,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/guides/your-neighborhood.html"/>
   </url>
   <url>
+    <loc>https://civicsid.org/es/guides/your-school-board.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/guides/your-school-board.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/guides/your-school-board.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/guides/your-school-board.html"/>
+  </url>
+  <url>
     <loc>https://civicsid.org/es/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/"/>
@@ -383,6 +389,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/guides/your-neighborhood.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/guides/your-neighborhood.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/guides/your-neighborhood.html"/>
+  </url>
+  <url>
+    <loc>https://civicsid.org/guides/your-school-board.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicsid.org/guides/your-school-board.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicsid.org/es/guides/your-school-board.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicsid.org/guides/your-school-board.html"/>
   </url>
   <url>
     <loc>https://civicsid.org/</loc>

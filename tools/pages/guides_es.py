@@ -21,7 +21,7 @@ G["speak-at-a-public-meeting"] = dict(
   </ul>
 
   <h2>Lo que no le garantiza</h2>
-  <p><strong>La Ley de Reuniones Abiertas le da el derecho a observar, no el derecho a hablar.</strong> Un órgano no está obligado a recibir comentarios del público en una reunión ordinaria. La mayoría de los concejos municipales y juntas escolares lo hacen por decisión propia, según sus propias reglas. Muchas comisiones de condado lo hacen con menos frecuencia.</p>
+  <p><strong>La Ley de Reuniones Abiertas le da el derecho a observar, no el derecho a hablar.</strong> Un órgano no está obligado a recibir comentarios del público en una reunión ordinaria. La mayoría de los concejos municipales lo hacen por decisión propia, según sus propias reglas. Muchas comisiones de condado lo hacen con menos frecuencia. Las juntas escolares son la excepción: otra ley las obliga a escuchar los comentarios de los residentes del distrito en las reuniones ordinarias (Código de Idaho § 33-510). Vea <a href="your-school-board.html">su junta escolar</a>.</p>
   <p><strong>Las audiencias públicas son diferentes.</strong> Cuando una ley exige una audiencia, el órgano debe dejar que la gente testifique. Eso incluye el presupuesto anual, la mayoría de las decisiones de zonificación y uso de suelo, y muchos aumentos de tarifas. Si quiere asegurarse de ser escuchado, una audiencia pública es el lugar.</p>
 
   <h2>Antes de la reunión</h2>
@@ -223,7 +223,7 @@ G["local-government"] = dict(
   <p>Idaho tiene unas 200 ciudades incorporadas, desde Boise hasta pueblos de unas cuantas docenas de personas. Casi todas usan la forma de alcalde y concejo: los votantes eligen a un alcalde, que dirige la ciudad en el día a día, y a un concejo municipal de cuatro o seis miembros, que aprueba las ordenanzas y el presupuesto. Unas pocas ciudades usan la forma de concejo y administrador, en la que el concejo contrata a un administrador profesional. Las elecciones municipales no son partidistas y se hacen en noviembre de los años impares.</p>
 
   <h2>Distritos escolares</h2>
-  <p>Cada distrito escolar es su propio gobierno, dirigido por una junta escolar electa (board of trustees) que contrata al superintendente, fija las políticas y aprueba el presupuesto. Los miembros de la junta no reciben sueldo y se eligen en noviembre de los años impares. Las escuelas públicas chárter tienen sus propias juntas, que no son electas sino nombradas.</p>
+  <p>Cada distrito escolar es su propio gobierno, dirigido por una junta escolar electa (board of trustees) que contrata al superintendente, fija las políticas y aprueba el presupuesto. Los miembros de la junta no reciben sueldo y se eligen en noviembre de los años impares. Las escuelas públicas chárter tienen sus propias juntas, que no son electas sino nombradas. Vea <a href="your-school-board.html">su junta escolar</a>.</p>
 
   <h2>Distritos especiales</h2>
   <p>Idaho depende mucho de distritos que tienen un solo propósito, cada uno con su propia junta, su propio presupuesto y, muchas veces, su propia línea en su recibo de impuestos a la propiedad. Los más comunes:</p>
@@ -1112,3 +1112,99 @@ G["federal-budget"] = dict(
     sources=[("https://www.cbo.gov/topics/budget", "El presupuesto federal, Oficina de Presupuesto del Congreso (en inglés)"),
              ("https://www.usaspending.gov/", "USAspending.gov (en inglés)"),
              ("https://www.congress.gov/", "Congress.gov (en inglés)")])
+
+IC = "https://legislature.idaho.gov/statutesrules/idstat/"
+
+G["your-school-board"] = dict(
+    cat="Local", title="Su junta escolar",
+    lede="Su junta escolar contrata al superintendente, aprueba el presupuesto y fija las reglas que siguen todas las escuelas de su distrito. Así se eligen sus miembros, así funcionan sus reuniones y así puede hacerse escuchar.",
+    body="""
+  <h2>Lo que hace la junta</h2>
+  <p>Cada distrito escolar de Idaho lo dirige una junta de miembros electos (board of trustees) (Código de Idaho § 33-501). La junta gobierna el distrito de acuerdo con la ley estatal y las reglas de la Junta Estatal de Educación (State Board of Education) (§ 33-512).</p>
+  <ul>
+    <li><strong>El superintendente.</strong> La junta contrata a la persona que ocupa la superintendencia, que dirige el distrito en el día a día, con un contrato de hasta tres años. Debe evaluar su trabajo por escrito a más tardar el 1 de junio de cada año (§ 33-513).</li>
+    <li><strong>El personal.</strong> La junta contrata al personal docente y al personal directivo de las escuelas con contratos por escrito (§ 33-513).</li>
+    <li><strong>El presupuesto.</strong> La junta aprueba el presupuesto del distrito cada año después de una audiencia pública (§ 33-801).</li>
+    <li><strong>El año escolar.</strong> Fija el calendario escolar, el horario y los días feriados (§ 33-512).</li>
+    <li><strong>Lo que se enseña.</strong> Aprueba el programa educativo del distrito y provee libros de texto y materiales (§ 33-512).</li>
+    <li><strong>La conducta del alumnado.</strong> Aprueba el código de disciplina del distrito, que incluye reglas contra el acoso, la intimidación y el bullying (§ 33-512).</li>
+    <li><strong>Impuestos locales (levies) y bonos.</strong> La junta decide si pide a los votantes más dinero de impuestos a la propiedad. Vea <a href="#money">presupuestos, impuestos locales y bonos</a> más abajo.</li>
+  </ul>
+
+  <h2>Quiénes forman la junta</h2>
+  <ul>
+    <li><strong>La mayoría de las juntas tienen cinco miembros.</strong> Los distritos que solo tienen escuelas primarias tienen tres. Algunos distritos que se unieron con otros o cambiaron sus límites tienen más, hasta nueve (§ 33-501).</li>
+    <li><strong>Cada miembro representa una zona.</strong> Todo distrito está dividido en zonas (trustee zones) con más o menos la misma cantidad de habitantes en cada una. La junta debe revisar sus zonas después de cada censo, y puede volver a trazarlas no más de una vez cada cinco años (§ 33-313).</li>
+    <li><strong>El período es de cuatro años.</strong> Empieza el 1 de enero después de la elección (§ 33-501).</li>
+    <li><strong>Quién puede servir:</strong> una persona con derecho a votar en el distrito que viva en la zona que representa (§ 33-501). Para votar en Idaho, usted debe tener la ciudadanía de Estados Unidos y por lo menos 18 años, haber vivido en Idaho y en su condado por lo menos 30 días, y haberse registrado para votar (§ 34-402).</li>
+    <li><strong>Pago.</strong> La ley estatal prevé que se les reembolsen a los miembros los gastos reales de viaje para ir y volver de las reuniones de la junta (§ 33-506).</li>
+  </ul>
+
+  <h2>Las elecciones de la junta</h2>
+  <ul>
+    <li><strong>Cuándo:</strong> los miembros se eligen el día de las elecciones de noviembre en los años impares, el martes después del primer lunes de noviembre (§ 33-503). La próxima es el 2 de noviembre de 2027.</li>
+    <li><strong>Quién gana:</strong> en cada zona que está en la boleta, gana la candidatura con más votos. Un empate se decide lanzando una moneda (§ 33-503).</li>
+    <li><strong>Quién organiza la elección:</strong> el secretario del condado (county clerk) (§ 34-1401).</li>
+    <li><strong>Cómo postularse:</strong> presente una declaración de candidatura (declaration of candidacy) firmada por al menos cinco votantes que vivan en su zona (§ 33-502). El plazo para inscribirse abre a las 8 de la mañana del duodécimo lunes antes de la elección y cierra a las 5 de la tarde del décimo viernes antes de la elección. Las peticiones se entregan al secretario del condado (§ 34-1404).</li>
+    <li><strong>Puestos sin competencia:</strong> si solo una persona calificada se inscribe para un puesto, no hay elección para ese puesto y se declara electa a esa persona (§ 33-502B).</li>
+    <li><strong>Puestos vacantes:</strong> cuando un puesto queda vacío entre elecciones, la junta tiene 90 días para nombrar a alguien que viva en esa zona. Después de ese plazo puede nombrar a cualquier persona que viva en el distrito, y si el puesto sigue vacío después de 120 días, lo llenan los comisionados del condado. La persona nombrada termina el período (§ 33-504).</li>
+  </ul>
+  <p><a href="running-for-office.html">Cómo postularse a un cargo en Idaho</a> explica las campañas y los reportes de financiamiento de campañas.</p>
+
+  <h2>Las reuniones de la junta son públicas</h2>
+  <p>Las juntas escolares tienen reuniones ordinarias cada mes (§ 33-510), y toda reunión debe cumplir la Ley de Reuniones Abiertas de Idaho (Código de Idaho § 74-201 y siguientes).</p>
+  <ul>
+    <li><strong>Aviso:</strong> una reunión ordinaria requiere por lo menos cinco días calendario de aviso, y su agenda debe publicarse con al menos 48 horas de anticipación. Una reunión especial requiere 24 horas de aviso de ambas cosas. Los avisos se colocan en la oficina del distrito y en su sitio web o sus redes sociales, si los tiene (§ 74-204).</li>
+    <li><strong>Agendas:</strong> todo lo que la junta vaya a votar debe marcarse como "action item" (punto de acción). Los asuntos de rutina pueden agruparse en una sola votación, llamada consent agenda (agenda de consentimiento), pero cualquier miembro puede pedir antes que se saque un asunto de ahí. Si la junta agrega un asunto después de empezar la reunión, no puede tomar una decisión final sobre él a menos que haya una emergencia (§ 74-204).</li>
+    <li><strong>Sesiones a puerta cerrada:</strong> la junta solo puede reunirse en privado, en sesión ejecutiva (executive session), por las razones que la ley enumera, como contratar para un puesto vacante, tratar el caso de una persona en particular del personal o del alumnado, comprar una propiedad, una demanda o los contratos laborales. Requiere un voto nominal de dos tercios que indique la razón, y no se puede tomar ninguna decisión final a puerta cerrada (§ 74-206).</li>
+  </ul>
+  <p><a href="open-meeting-law.html">La Ley de Reuniones Abiertas de Idaho</a> explica las actas, su derecho a grabar y qué hacer si una junta no cumple las reglas.</p>
+
+  <h2>Cómo hablar en una reunión</h2>
+  <ul>
+    <li><strong>Usted tiene derecho a comentar.</strong> La ley de Idaho obliga a las juntas escolares a dar a las personas que viven en el distrito la oportunidad de comentar sobre asuntos escolares en las reuniones ordinarias. Si usted comenta sobre un asunto de la agenda, la junta debe escucharle antes de decidir sobre ese asunto (§ 33-510).</li>
+    <li><strong>Conozca las reglas.</strong> La junta puede poner límites de tiempo y reglas de conducta razonables. Sus reglas de procedimiento deben estar disponibles en cada reunión ordinaria y en el sitio web del distrito, si lo tiene (§ 33-510).</li>
+    <li><strong>Algunos temas no se permiten.</strong> No se aceptan comentarios del público sobre temas que permitirían a la junta reunirse en sesión ejecutiva, como el caso de una persona en particular del alumnado o del personal (§ 33-510).</li>
+    <li><strong>Pida que se agregue un asunto.</strong> Las personas que viven en el distrito pueden pedirle a la junta que agregue a la agenda de una reunión ordinaria un asunto relacionado con el distrito. La junta decide según sus reglas de procedimiento (§ 33-510).</li>
+    <li><strong>Empiece en el lugar correcto.</strong> Para un problema que afecta a una sola persona del alumnado o a una sola escuela, hable primero con quien da la clase, luego con la dirección de la escuela y después con la oficina del distrito. Acuda a la junta para temas de políticas, el presupuesto y decisiones que afectan a muchos estudiantes.</li>
+  </ul>
+  <p>Casi todas las agendas están en inglés; puede pedir ayuda a la oficina del distrito. ¿Es la primera vez que comenta en público? <a href="speak-at-a-public-meeting.html">Cómo hablar en una reunión pública local</a> y <a href="two-minute-pitch.html">su presentación de dos minutos</a> le explican cómo hacerlo.</p>
+
+  <h2 id="money">Presupuestos, impuestos locales y bonos</h2>
+  <ul>
+    <li><strong>La audiencia del presupuesto.</strong> El presupuesto propuesto debe estar listo por lo menos 14 días antes de la reunión ordinaria de julio de la junta. La junta hace una audiencia pública y aprueba el presupuesto en esa audiencia o dentro de los 14 días siguientes. El aviso de la audiencia se coloca y se publica junto con un resumen que muestra lo que el distrito gastó en realidad en los dos años anteriores, y cualquier persona puede revisar el presupuesto propuesto hasta el día de la audiencia (§ 33-801).</li>
+    <li><strong>Los impuestos suplementarios (supplemental levies)</strong> agregan dinero de impuestos a la propiedad para el funcionamiento del distrito. Los votantes deben aprobarlos por mayoría simple, por un máximo de dos años a la vez (§ 33-802). Un distrito cuyo impuesto suplementario haya sido igual a por lo menos el 20 por ciento de su fondo general de operación durante siete años seguidos puede pedir a los votantes, también por mayoría, uno sin fecha de vencimiento (§ 33-802). La boleta debe explicar en lenguaje sencillo en qué se usará el dinero y más o menos cuánto se destinará a cada uso (§ 33-802B).</li>
+    <li><strong>Los impuestos para instalaciones escolares (plant facilities levies)</strong> ahorran dinero para los edificios escolares por un máximo de diez años. Necesitan el 55 por ciento, el 60 por ciento o dos tercios de los votos, según qué tan alta sería la tasa total del distrito para edificios y bonos (§ 33-804).</li>
+    <li><strong>Los bonos</strong> sirven para pedir dinero prestado para proyectos grandes, como una escuela nueva. La junta vota para ponerlos en la boleta, y necesitan dos tercios de votos a favor para aprobarse (Constitución de Idaho, Artículo VIII, Sección 3; Código de Idaho § 33-1103).</li>
+    <li><strong>Cuándo:</strong> las elecciones sobre impuestos locales y bonos escolares se hacen el tercer martes de mayo o el día de las elecciones de noviembre (§ 34-106).</li>
+  </ul>
+  <p><a href="local-ballot-measures.html">Medidas locales en la boleta</a> explica cómo leer una pregunta sobre un impuesto local o un bono antes de votar.</p>
+
+  <h2>Encuentre su distrito</h2>
+  <p>El sitio web de su distrito tiene el calendario de reuniones de la junta, las agendas y los datos de contacto. Escoja su condado aquí abajo para ver sus distritos escolares, o use la <a href="https://www.sde.idaho.gov/school-districts/" rel="noopener" hreflang="en">lista de distritos escolares del Departamento de Educación de Idaho (en inglés)</a>. El <a href="../">calendario</a> también muestra las próximas reuniones de juntas escolares donde puede.</p>
+
+  <section class="near-you" data-show="schools" data-title="Su distrito escolar" aria-label="Su distrito escolar"></section>
+""",
+    sources=[(IC + "Title33/T33CH5/SECT33-501/", "Código de Idaho § 33-501, junta escolar (en inglés)"),
+             (IC + "Title33/T33CH5/SECT33-502/", "Código de Idaho § 33-502, declaraciones de candidatura (en inglés)"),
+             (IC + "Title33/T33CH5/SECT33-502B/", "Código de Idaho § 33-502B, una sola candidatura, sin elección (en inglés)"),
+             (IC + "Title33/T33CH5/SECT33-503/", "Código de Idaho § 33-503, elección de los miembros de la junta (en inglés)"),
+             (IC + "Title33/T33CH5/SECT33-504/", "Código de Idaho § 33-504, puestos vacantes en la junta (en inglés)"),
+             (IC + "Title33/T33CH5/SECT33-506/", "Código de Idaho § 33-506, organización de la junta (en inglés)"),
+             (IC + "Title33/T33CH5/SECT33-510/", "Código de Idaho § 33-510, reuniones de la junta y comentarios del público (en inglés)"),
+             (IC + "Title33/T33CH5/SECT33-512/", "Código de Idaho § 33-512, gobierno de las escuelas (en inglés)"),
+             (IC + "Title33/T33CH5/SECT33-513/", "Código de Idaho § 33-513, personal profesional y superintendencia (en inglés)"),
+             (IC + "Title33/T33CH3/SECT33-313/", "Código de Idaho § 33-313, zonas de la junta (en inglés)"),
+             (IC + "Title33/T33CH8/SECT33-801/", "Código de Idaho § 33-801, presupuesto del distrito escolar (en inglés)"),
+             (IC + "Title33/T33CH8/SECT33-802/", "Código de Idaho § 33-802, impuestos escolares (en inglés)"),
+             (IC + "Title33/T33CH8/SECT33-802B/", "Código de Idaho § 33-802B, información obligatoria en la boleta del impuesto suplementario (en inglés)"),
+             (IC + "Title33/T33CH8/SECT33-804/", "Código de Idaho § 33-804, impuesto para instalaciones escolares (en inglés)"),
+             (IC + "Title33/T33CH11/SECT33-1103/", "Código de Idaho § 33-1103, elecciones de bonos escolares (en inglés)"),
+             ("https://legislature.idaho.gov/statutesrules/idconst/ArtVIII/Sect3/", "Constitución de Idaho, Artículo VIII, Sección 3, límites a la deuda local (en inglés)"),
+             (IC + "Title34/T34CH1/SECT34-106/", "Código de Idaho § 34-106, fechas de elecciones (en inglés)"),
+             (IC + "Title34/T34CH14/SECT34-1401/", "Código de Idaho § 34-1401, el secretario del condado organiza las elecciones escolares (en inglés)"),
+             (IC + "Title34/T34CH14/SECT34-1404/", "Código de Idaho § 34-1404, plazo de inscripción de candidaturas (en inglés)"),
+             (IC + "title34/t34ch4/sect34-402/", "Código de Idaho § 34-402, quién puede votar (en inglés)"),
+             (IC + "Title74/T74CH2/SECT74-204/", "Código de Idaho § 74-204, avisos y agendas de reuniones (en inglés)"),
+             (IC + "Title74/T74CH2/SECT74-206/", "Código de Idaho § 74-206, sesiones ejecutivas (en inglés)"),
+             ("https://www.sde.idaho.gov/school-districts/", "Directorio de distritos escolares, Departamento de Educación de Idaho (en inglés)")])

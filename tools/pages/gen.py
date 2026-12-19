@@ -32,12 +32,14 @@ DESC = {
     "federal-budget": "The federal budget funds national forests, highways, veterans' care and the Idaho National Laboratory. Here is how it gets made and where public input fits.",
     "public-records-requests": "Most of what Idaho governments write down belongs to the public. How to ask for records, what it costs, how fast they must answer, and what to do about a no.",
     "open-meeting-law": "When a public body meets on public business, Idaho law says you get to see it. What that guarantees, what it doesn't, and what to do when a body breaks it.",
+    "your-school-board": "Your Idaho school board hires the superintendent, adopts the budget and sets district rules. How trustees are elected, how meetings work and how to be heard.",
 }
 DESC_ES = {
     "speak-at-a-public-meeting": "Concejos, comisionados del condado, juntas escolares y distritos de carreteras deciden mucho. Lo que la ley de Idaho le garantiza y cómo aprovechar dos minutos.",
     "open-meeting-law": "Cuando un órgano público se reúne para decidir asuntos públicos, la ley de Idaho dice que usted puede verlo. Qué garantiza, qué no y qué hacer si no se cumple.",
     "public-records-requests": "Casi todo lo que escriben los gobiernos de Idaho es público. Cómo pedir registros, cuánto cuestan, cuándo deben responder y qué hacer si le dicen que no.",
     "local-government": "Casi todo el gobierno con el que usted trata es local: su condado, su ciudad, su distrito escolar y algunos distritos especiales. Así funciona cada uno.",
+    "your-school-board": "Su junta escolar contrata al superintendente, aprueba el presupuesto y fija las reglas del distrito. Cómo se elige, cómo son sus reuniones y cómo participar.",
     "local-ballot-measures": "Los bonos, los impuestos (levies) y las iniciativas locales se deciden en las urnas. Idaho tiene algunos de los requisitos más altos del país para aprobarlos.",
     "two-minute-pitch": "Un comentario público, una charla con un legislador, una reunión con un comisionado: casi todas las oportunidades de defender su causa duran dos minutos.",
     "media-literacy": "Antes de compartir algo o ir a una reunión, vale la pena saber si lo que leyó es cierto. Estos hábitos toman un minuto y detectan la mayoría de los problemas.",
@@ -76,6 +78,7 @@ TITLE_SEO = {
     "state-budgets": "Idaho state budget process and how to weigh in",
     "federal-budget": "The federal budget process and where you weigh in",
     "local-government": "How Idaho local government works",
+    "your-school-board": "Idaho school boards: how your board works",
     "constitution": "The U.S. and Idaho constitutions explained",
     "state-agencies": "Idaho state agencies: which one does what",
     "federal-agencies": "Working with federal agencies from Idaho",
@@ -104,6 +107,7 @@ SECTIONS = [
     ]),
     ("Your city and county", [
         ("guides/local-government.html", None, "Counties, cities, school districts and the special districts that run roads, fire, water and more."),
+        ("guides/your-school-board.html", None, "What trustees decide, how they're elected, your right to comment, and how levies and bonds pass."),
         ("guides/speak-at-a-public-meeting.html", None, "What Idaho's open meetings law gives you, what it doesn't, and how to use two minutes well."),
         ("guides/open-meeting-law.html", None, "Notice, agendas, closed sessions, your right to record, and what to do when a body breaks the rules."),
         ("guides/public-records-requests.html", None, "How to ask for emails, contracts and reports, what it costs, the deadlines, and what to do if they say no."),
@@ -298,6 +302,7 @@ ES_SECTIONS = [
     ]),
     ("Su ciudad y su condado", [
         ("guides/local-government.html", None, "Condados, ciudades, distritos escolares y los distritos especiales que manejan caminos, bomberos, agua y más."),
+        ("guides/your-school-board.html", None, "Lo que decide la junta, cómo se elige, su derecho a comentar y cómo se aprueban los impuestos locales y los bonos."),
         ("guides/speak-at-a-public-meeting.html", None, "Lo que la ley de Idaho le permite, lo que no, y cómo aprovechar dos minutos."),
         ("guides/open-meeting-law.html", None, "Avisos, agendas, sesiones a puerta cerrada, su derecho a grabar y qué hacer cuando no se cumple la ley."),
         ("guides/public-records-requests.html", None, "Cómo pedir correos, contratos e informes, cuánto cuesta, los plazos y qué hacer si le dicen que no."),

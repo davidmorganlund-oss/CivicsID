@@ -62,7 +62,7 @@ G["local-government"] = dict(
   <p>Idaho has about 200 incorporated cities, from Boise to towns of a few dozen people. Nearly all use the mayor-council form: voters elect a mayor, who runs the city day to day, and a council of four or six members, who pass ordinances and the budget. A few cities use the council-manager form, where the council hires a professional manager. City elections are nonpartisan and held in November of odd-numbered years.</p>
 
   <h2>School districts</h2>
-  <p>Each school district is its own government, run by an elected board of trustees who hire the superintendent, set policy and adopt the budget. Trustees are unpaid and elected in November of odd-numbered years. Public charter schools have their own appointed boards.</p>
+  <p>Each school district is its own government, run by an elected board of trustees who hire the superintendent, set policy and adopt the budget. Trustees are unpaid and elected in November of odd-numbered years. Public charter schools have their own appointed boards. See <a href="your-school-board.html">your school board</a>.</p>
 
   <h2>Special districts</h2>
   <p>Idaho relies heavily on single-purpose districts, each with its own board, budget and, often, its own line on your property tax bill. Common ones:</p>
@@ -106,7 +106,7 @@ G["speak-at-a-public-meeting"] = dict(
   </ul>
 
   <h2>What it doesn't give you</h2>
-  <p><strong>The Open Meetings Law gives you the right to watch, not the right to speak.</strong> A board does not have to take public comment at an ordinary meeting. Most city councils and school boards choose to, under their own rules. Many county commissions take it less often.</p>
+  <p><strong>The Open Meetings Law gives you the right to watch, not the right to speak.</strong> A board does not have to take public comment at an ordinary meeting. Most city councils choose to, under their own rules. Many county commissions take it less often. School boards are the exception: a separate law requires them to hear comment from district residents at regular meetings (Idaho Code 33-510). See <a href="your-school-board.html">your school board</a>.</p>
   <p><strong>Public hearings are different.</strong> When a law requires a hearing, the board must let people testify. That includes the yearly budget, most zoning and land use decisions, and many fee increases. If you want to be sure of being heard, a public hearing is the place.</p>
 
   <section class="near-you" data-show="meetings" data-title="Meetings near you" aria-label="Meetings near you"></section>
