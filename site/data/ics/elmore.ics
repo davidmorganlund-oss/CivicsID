@@ -4,7 +4,7 @@ PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Elmore County
 BEGIN:VEVENT
 UID:b9c96a727fe2@civicsid
-DTSTAMP:20261219T090231Z
+DTSTAMP:20261219T093228Z
 DTSTART:20261230T000000Z
 DTEND:20261230T040000Z
 SUMMARY:Regular City Council Meeting (City of Mountain Home)
@@ -13,7 +13,7 @@ URL:https://www.mountain-home.us/Calendar.aspx?EID=719
 END:VEVENT
 BEGIN:VEVENT
 UID:4cc0514ecd22@civicsid
-DTSTAMP:20261219T090231Z
+DTSTAMP:20261219T093228Z
 DTSTART:20270108T000000Z
 DTEND:20270108T010000Z
 SUMMARY:Library Board of Trustees (Mountain Home Public Library)
@@ -21,12 +21,66 @@ LOCATION:Mountain Home Public Library\, Conference Room
 URL:https://mhlibrary.org/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
+UID:27ea8995f4c1@civicsid
+DTSTAMP:20261219T093228Z
+DTSTART;VALUE=DATE:20270108
+SUMMARY:Board of County Commissioners (Elmore County)
+LOCATION:Commissioners Room\, basement of the Elmore County Courthouse\, 15
+ 0 South 4th East\, Mountain Home
+URL:https://elmorecounty.org/commissioners/meeting-minutes-2-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:234052c791c3@civicsid
+DTSTAMP:20261219T093228Z
+DTSTART;VALUE=DATE:20270115
+SUMMARY:Board of County Commissioners (Elmore County)
+LOCATION:Commissioners Room\, basement of the Elmore County Courthouse\, 15
+ 0 South 4th East\, Mountain Home
+URL:https://elmorecounty.org/commissioners/meeting-minutes-2-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:878f97765059@civicsid
+DTSTAMP:20261219T093228Z
+DTSTART;VALUE=DATE:20270122
+SUMMARY:Board of County Commissioners (Elmore County)
+LOCATION:Commissioners Room\, basement of the Elmore County Courthouse\, 15
+ 0 South 4th East\, Mountain Home
+URL:https://elmorecounty.org/commissioners/meeting-minutes-2-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c9da6ad8e31@civicsid
+DTSTAMP:20261219T093228Z
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Board of County Commissioners (Elmore County)
+LOCATION:Commissioners Room\, basement of the Elmore County Courthouse\, 15
+ 0 South 4th East\, Mountain Home
+URL:https://elmorecounty.org/commissioners/meeting-minutes-2-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:9925e25aed1b@civicsid
-DTSTAMP:20261219T090231Z
+DTSTAMP:20261219T093228Z
 DTSTART:20270205T000000Z
 DTEND:20270205T010000Z
 SUMMARY:Library Board of Trustees (Mountain Home Public Library)
 LOCATION:Mountain Home Public Library\, Conference Room
 URL:https://mhlibrary.org/board-of-trustees/
+END:VEVENT
+BEGIN:VEVENT
+UID:9989aa089555@civicsid
+DTSTAMP:20261219T093228Z
+DTSTART;VALUE=DATE:20270205
+SUMMARY:Board of County Commissioners (Elmore County)
+LOCATION:Commissioners Room\, basement of the Elmore County Courthouse\, 15
+ 0 South 4th East\, Mountain Home
+URL:https://elmorecounty.org/commissioners/meeting-minutes-2-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:2d4fbcff4e7c@civicsid
+DTSTAMP:20261219T093228Z
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Board of County Commissioners (Elmore County)
+LOCATION:Commissioners Room\, basement of the Elmore County Courthouse\, 15
+ 0 South 4th East\, Mountain Home
+URL:https://elmorecounty.org/commissioners/meeting-minutes-2-2/
 END:VEVENT
 END:VCALENDAR
