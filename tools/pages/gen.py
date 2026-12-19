@@ -193,7 +193,7 @@ site.page("index.html", body=f'''
 <div class="wrap layout">
   <main class="main" id="events">
     <div class="heading">
-      <h2 id="heading">Coming up across Idaho</h2>
+      <h2 id="heading">This week across Idaho</h2>
       <span id="range"></span>
     </div>
     <p class="muted" id="place-msg" role="status" hidden></p>
@@ -387,7 +387,7 @@ site.page("es/index.html", body=f'''
 <div class="wrap layout">
   <main class="main" id="events">
     <div class="heading">
-      <h2 id="heading">Próximas reuniones en todo Idaho</h2>
+      <h2 id="heading">Esta semana en todo Idaho</h2>
       <span id="range"></span>
     </div>
     <p class="muted">Los nombres de las reuniones y las agendas vienen de cada entidad y están en inglés.</p>
