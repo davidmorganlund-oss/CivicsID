@@ -38,7 +38,8 @@
       mayor: 'Mayor', source: 'Source', mayorPage: 'Mayor’s page', council: 'City council members',
       commissioners: 'County Commissioners', noCommissioners: 'No commissioners listed.',
       allThree: 'Every voter in the county elects all three commissioners. Each one must live in the district they represent.',
-      otherOfficers: 'Other elected county officers', fromThe: 'From the ', blueBook: '2025–2026 Idaho Blue Book',
+      otherOfficers: 'Other elected county officers', fromThe: 'From the ',
+      commissionersFrom: 'Commissioners from the county’s own website', checkedOn: function (d) { return ', checked ' + d + '. '; }, blueBook: '2025–2026 Idaho Blue Book',
       blueBookNote: '. County officers elected in November 2026 take office in January 2027, so confirm with the county before you call.',
       elsewhere: function (s) { return 'That address is in ' + s + '. CivicsID only covers Idaho.'; },
       showing: function (a) { return 'Showing results for ' + a + '.'; },
@@ -78,7 +79,8 @@
       mayor: 'Alcalde o alcaldesa', source: 'Fuente', mayorPage: 'Página de la alcaldía', council: 'Miembros del concejo municipal',
       commissioners: 'Comisionados del condado', noCommissioners: 'No hay comisionados en la lista.',
       allThree: 'Todos los votantes del condado eligen a los tres comisionados. Cada uno debe vivir en el distrito que representa.',
-      otherOfficers: 'Otros funcionarios electos del condado', fromThe: 'Según el ', blueBook: 'Idaho Blue Book 2025–2026 (en inglés)',
+      otherOfficers: 'Otros funcionarios electos del condado', fromThe: 'Según el ',
+      commissionersFrom: 'Comisionados según el sitio web del condado (en inglés)', checkedOn: function (d) { return ', revisado el ' + d + '. '; }, blueBook: 'Idaho Blue Book 2025–2026 (en inglés)',
       blueBookNote: '. Los funcionarios del condado elegidos en noviembre de 2026 asumen el cargo en enero de 2027, así que confirme con el condado antes de llamar.',
       elsewhere: function (s) { return 'Esa dirección está en ' + s + '. CivicsID solo cubre Idaho.'; },
       showing: function (a) { return 'Resultados para ' + a + '.'; },
@@ -360,6 +362,12 @@
     more.appendChild(ul);
     card.appendChild(more);
     var src = el('p', 'muted small-print');
+    if (c.commissioners_source && safeUrl(c.commissioners_source)) {
+      src.appendChild(link(c.commissioners_source, S.commissionersFrom));
+      var when = c.commissioners_checked ? new Date(c.commissioners_checked + 'T12:00:00').toLocaleDateString(LANG === 'es' ? 'es-US' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+      src.appendChild(document.createTextNode(S.checkedOn(when)));
+      src.appendChild(document.createTextNode(LANG === 'es' ? 'Los demás funcionarios: ' : 'Other officers: '));
+    }
     src.appendChild(document.createTextNode(S.fromThe));
     src.appendChild(link(countyOfficials.source_url, S.blueBook));
     src.appendChild(document.createTextNode(S.blueBookNote));
