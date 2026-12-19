@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-18T13:26:03-07:00</updated>
+  <updated>2026-12-18T23:24:47-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:715056756768:new</id>
@@ -26,6 +26,20 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.kcgov.us/Calendar.aspx?EID=5341"/>
     <summary>Kootenai County · 2027-02-16 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:2d954cccc0eb:new</id>
+    <title>New meeting: City Council Meeting (2026-12-22 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=779539"/>
+    <summary>City of Hayden · 2026-12-22 17:00 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: National Opioid Settlement Agreement with Albertsons Companies Inc</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:8e8786e18edd:agenda</id>
+    <title>Agenda posted: BOCC: Business Meeting (2026-12-22 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12222026-6205"/>
+    <summary>Kootenai County · 2026-12-22 14:00 (PT) · 451 Government Way · On the agenda: Professional Services Agreement / Parametrix / Solid Waste (Action) John Phillips; Financial/Budget: Purchase Approval for Posi-Shell / Solid Waste; Board Approval Request: Aflac Application Approval / Human Resources</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:d0766843cb7c:new</id>
@@ -74,7 +88,7 @@
     <title>New meeting: Planning Commission (2027-02-09 17:30)</title>
     <updated>2026-12-11T12:00:00Z</updated>
     <link href="https://cdalibrary.libcal.com/event/17667325"/>
-    <summary>City of Coeur d'Alene · 2027-02-09 17:30 (PT) · Community Room (Room 116)</summary>
+    <summary>City of Coeur d'Alene boards and commissions · 2027-02-09 17:30 (PT) · Community Room (Room 116)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:f1821dbe900f:new</id>
@@ -109,7 +123,7 @@
     <title>New meeting: General Services/ Public Works (2027-02-08 12:00)</title>
     <updated>2026-12-10T12:00:00Z</updated>
     <link href="https://cdalibrary.libcal.com/event/17666911"/>
-    <summary>City of Coeur d'Alene · 2027-02-08 12:00 (PT) · Community Room (Room 116)</summary>
+    <summary>City of Coeur d'Alene boards and commissions · 2027-02-08 12:00 (PT) · Community Room (Room 116)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:3da13e3d3288:new</id>
@@ -228,14 +242,14 @@
     <title>New meeting: Parks and Recreation Commission (2027-01-25 17:30)</title>
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://cdalibrary.libcal.com/event/17667176"/>
-    <summary>City of Coeur d'Alene · 2027-01-25 17:30 (PT) · Community Room (Room 116)</summary>
+    <summary>City of Coeur d'Alene boards and commissions · 2027-01-25 17:30 (PT) · Community Room (Room 116)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:a46a60aaa8de:new</id>
     <title>New meeting: General Services/ Public Works (2027-01-25 12:00)</title>
     <updated>2026-11-26T12:00:00Z</updated>
     <link href="https://cdalibrary.libcal.com/event/17666995"/>
-    <summary>City of Coeur d'Alene · 2027-01-25 12:00 (PT) · Community Room (Room 116)</summary>
+    <summary>City of Coeur d'Alene boards and commissions · 2027-01-25 12:00 (PT) · Community Room (Room 116)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:9858faee498b:new</id>

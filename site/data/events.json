@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:26:03-07:00",
+ "generated": "2026-12-18T23:24:47-07:00",
  "events": [
   {
    "id": "9d2e1b7067ee",
@@ -155,14 +155,14 @@
    "all_day": true,
    "location": "Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls",
    "url": "https://twinfallscounty.org/commissioners/agenda/",
-   "agenda_url": "https://twinfallscounty.org/wp-content/uploads/Monday-12.21.26.pdf",
+   "agenda_url": "https://twinfallscounty.org/wp-content/uploads/Monday-12.21.26-1.pdf",
    "note": "",
    "cancelled": false,
    "highlights": [
     "Commissioner minutes",
     "Jail Project",
     "Office",
-    "4. Consideration of proposed Surplus Vehicle Resolution #2026-010"
+    "4. Consideration of proposed Surplus Vehicle Resolution #2027-010"
    ]
   },
   {
@@ -248,10 +248,10 @@
    "agenda_read": 4
   },
   {
-   "id": "7cad235efea2",
-   "title": "Board of County Commissioners",
+   "id": "60b84cd11f02",
+   "title": "BoCC Regularly Scheduled Meeting",
    "host": "Cassia County",
-   "source": "cassia-county-schedule",
+   "source": "cassia-county",
    "area": "countywide",
    "county": "Cassia",
    "tz": "MT",
@@ -259,12 +259,12 @@
    "start": "2026-12-21T09:00:00-07:00",
    "end": null,
    "all_day": false,
-   "location": "Commission Chambers, Room 206, 1459 Overland Avenue, Burley",
-   "url": "https://www.cassia.gov/media/public-notices/NoticeofMeetings2026.pdf",
-   "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "location": "",
+   "url": "https://www.cassia.gov/events/101219/",
+   "agenda_url": "https://www.cassia.gov/meetingfiles/101219/agendas/68fc750f01364a4d9e4746d968788737.pdf",
+   "note": "",
    "cancelled": false,
-   "regular": true
+   "agenda_read": 4
   },
   {
    "id": "5d35bc3601ef",
@@ -280,9 +280,17 @@
    "all_day": false,
    "location": "Annex Meeting Room, 210 Courthouse Way, Suite 240",
    "url": "https://www.jcgov.us/Calendar.aspx?EID=5313",
-   "agenda_url": "",
+   "agenda_url": "https://www.jcgov.us/AgendaCenter/ViewFile/Agenda/_12212026-537",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Approve Tax Cancellation",
+    "Approve ATV Purchase",
+    "Approve Plumbing Inspector Contract"
+   ],
+   "highlights_more": 2,
+   "agenda_text": "Approve Tax Cancellation \u00b7 Approve ATV Purchase \u00b7 Approve Plumbing Inspector Contract \u00b7 Update Weekly discussion with the Planning & Zoning Administrator to receive updates on the upcoming Planning & Zoning Commission schedule\u2026 \u00b7 Approve Electrical Inspector Contract",
+   "agenda_read": 4
   },
   {
    "id": "38eb5c93c02f",
@@ -321,6 +329,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "2c891d4cd50c",
+   "title": "Commissioners Meeting",
+   "host": "Payette County",
+   "source": "payette-county",
+   "area": "countywide",
+   "county": "Payette",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-21T09:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://www.payettecounty.org/calendar/eventdetail/14058/-/commissioners-meeting",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "45540c3af2f5",
@@ -475,7 +501,7 @@
   {
    "id": "8202bf43b065",
    "title": "General Services/Public Works",
-   "host": "City of Coeur d'Alene",
+   "host": "City of Coeur d'Alene boards and commissions",
    "source": "coeur-dalene-boards",
    "area": "Coeur d'Alene",
    "county": "Kootenai",
@@ -1175,6 +1201,31 @@
    "agenda_src": "https://lewistonid.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4136,plainText=false)"
   },
   {
+   "id": "9c02788d5988",
+   "title": "Board of County Commissioners",
+   "host": "Canyon County",
+   "source": "canyon-county",
+   "area": "countywide",
+   "county": "Canyon",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-22T14:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "County Courthouse, 1115 Albany Street, Caldwell",
+   "url": "https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-22",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Meeting with County Attorneys for a Legal Staff Update and to Consider an Action Item",
+    "Public hearing to Consider Amending Chapter 11, Development Impact Fee, Articles 03, Canyon Highway District No. 4, and 04, CHD4\u2026",
+    "Meeting with the Solid Waste Director to Discuss and Receive Direction on the Waste Shredder Feasibility Study"
+   ],
+   "highlights_more": 3,
+   "agenda_text": "Meeting with County Attorneys for a Legal Staff Update and to Consider an Action Item \u00b7 Public hearing to Consider Amending Chapter 11, Development Impact Fee, Articles 03, Canyon Highway District No. 4, and 04, CHD4\u2026 \u00b7 Meeting with the Solid Waste Director to Discuss and Receive Direction on the Waste Shredder Feasibility Study \u00b7 Action Item: Consider a Resolution Granting a Refund to The Ewing Co. Acct. No. 365 \u00b7 Meeting with the Facilities Director to Discuss use of a County Building by the Ambulance District \u00b7 Meeting to Consider Matters Related to County Assistance"
+  },
+  {
    "id": "8e8786e18edd",
    "title": "BOCC: Business Meeting",
    "host": "Kootenai County",
@@ -1188,9 +1239,17 @@
    "all_day": false,
    "location": "451 Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=4942",
-   "agenda_url": "",
+   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12222026-6205",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Professional Services Agreement / Parametrix / Solid Waste (Action) John Phillips",
+    "Financial/Budget: Purchase Approval for Posi-Shell / Solid Waste",
+    "Board Approval Request: Aflac Application Approval / Human Resources"
+   ],
+   "highlights_more": 7,
+   "agenda_text": "Professional Services Agreement / Parametrix / Solid Waste (Action) John Phillips \u00b7 Financial/Budget: Purchase Approval for Posi-Shell / Solid Waste \u00b7 Board Approval Request: Aflac Application Approval / Human Resources \u00b7 Board Approval Request \u00b7 Board Approval Request: Detective Vehicle purchase request / Sheriff/Detective \u00b7 Financial/Budget: Appropriation / Finding of Necessity & Authorization/Delegation to Contract for Outside Attorney Services / Assessor \u00b7 Advisory Board - Appointment / David Brown / Natural Resource / Expiring Term 12/31/2029 / BOCC \u00b7 Advisory Board - Appointment / Phil Cummings / Airport Advisory Board / Term Expiring 12/31/2029 / BOCC \u00b7 Advisory Board - Appointment / James Laker / Natural Resource / Expiring Term 12/31/2028 / BOCC \u00b7 Decisions / Direction (Open Meeting - Action)",
+   "agenda_read": 4
   },
   {
    "id": "cdd95c18c2b3",
@@ -1271,6 +1330,28 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "2d954cccc0eb",
+   "title": "City Council Meeting",
+   "host": "City of Hayden",
+   "source": "hayden",
+   "area": "Hayden",
+   "county": "Kootenai",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-22T17:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Hayden City Hall Council Chambers, 8930 N. Government Way",
+   "url": "https://meetings.boardbook.org/Public/Agenda/2366?meeting=779539",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "National Opioid Settlement Agreement with Albertsons Companies Inc"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "fd88d0d1b791",
@@ -1479,6 +1560,30 @@
    "regular": true
   },
   {
+   "id": "d36e03e03969",
+   "title": "Board of Commissioners Regular Meeting",
+   "host": "Bonneville County",
+   "source": "bonneville-county",
+   "area": "countywide",
+   "county": "Bonneville",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-23T09:00:00-07:00",
+   "end": "2026-12-23T10:00:00-07:00",
+   "all_day": false,
+   "location": "Commissioners Hearing Room, Bonneville County Courthouse",
+   "url": "https://www.bonnevillecountyidaho.gov/calendar",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Tax Charge Corrections",
+    "Land Exemption Application",
+    "Personal Property Tax Extensions",
+    "Public Hearing Procedure/Script"
+   ]
+  },
+  {
    "id": "539f339efa04",
    "title": "Commissioners Regular Business Meeting",
    "host": "Shoshone County",
@@ -1673,6 +1778,28 @@
    "regular": true
   },
   {
+   "id": "8d6ae0d2a6c8",
+   "title": "Board of County Commissioners",
+   "host": "Canyon County",
+   "source": "canyon-county",
+   "area": "countywide",
+   "county": "Canyon",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-24T08:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "County Courthouse, 1115 Albany Street, Caldwell",
+   "url": "https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-24",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Commissioners' Office Closed"
+   ],
+   "highlights_more": 0
+  },
+  {
    "id": "32d0e63c68a3",
    "title": "Planning and Zoning Commission",
    "host": "City of Sun Valley",
@@ -1764,6 +1891,28 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "d4062990abfa",
+   "title": "Board of County Commissioners",
+   "host": "Canyon County",
+   "source": "canyon-county",
+   "area": "countywide",
+   "county": "Canyon",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-25T08:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "County Courthouse, 1115 Albany Street, Caldwell",
+   "url": "https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-25",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false,
+   "highlights": [
+    "Commissioners' Office closed in observance of Christmas"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "6a04ff35e268",
@@ -5261,7 +5410,7 @@
   {
    "id": "e3c89cb05086",
    "title": "General Services/ Public Works",
-   "host": "City of Coeur d'Alene",
+   "host": "City of Coeur d'Alene boards and commissions",
    "source": "coeur-dalene-boards",
    "area": "Coeur d'Alene",
    "county": "Kootenai",
@@ -6298,7 +6447,7 @@
   {
    "id": "11b4a1c3514b",
    "title": "Planning Commission",
-   "host": "City of Coeur d'Alene",
+   "host": "City of Coeur d'Alene boards and commissions",
    "source": "coeur-dalene-boards",
    "area": "Coeur d'Alene",
    "county": "Kootenai",
@@ -6532,6 +6681,25 @@
    "all_day": false,
    "location": "Hauser City Hall",
    "url": "https://cityofhauser.us/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
+   "id": "973759265116",
+   "title": "City Council meeting",
+   "host": "City of Spirit Lake",
+   "source": "spirit-lake",
+   "area": "Spirit Lake",
+   "county": "Kootenai",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-12T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Spirit Lake City Hall, 6042 W. Maine St., Spirit Lake",
+   "url": "https://www.spiritlakeid.gov/agendasandminutes",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
@@ -6976,7 +7144,7 @@
    "end": null,
    "all_day": false,
    "location": "Rathdrum City Hall, 8047 W. Main Street",
-   "url": "https://www.rathdrum.gov/1114/2026-council-meeting-schedule",
+   "url": "https://www.rathdrum.gov/list.aspx?categoryid=12405",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
@@ -10023,7 +10191,7 @@
   {
    "id": "a46a60aaa8de",
    "title": "General Services/ Public Works",
-   "host": "City of Coeur d'Alene",
+   "host": "City of Coeur d'Alene boards and commissions",
    "source": "coeur-dalene-boards",
    "area": "Coeur d'Alene",
    "county": "Kootenai",
@@ -10206,7 +10374,7 @@
   {
    "id": "0b37a46cd2b0",
    "title": "Parks and Recreation Commission",
-   "host": "City of Coeur d'Alene",
+   "host": "City of Coeur d'Alene boards and commissions",
    "source": "coeur-dalene-boards",
    "area": "Coeur d'Alene",
    "county": "Kootenai",
@@ -10904,7 +11072,7 @@
    "end": null,
    "all_day": false,
    "location": "Rathdrum City Hall, 8047 W. Main Street",
-   "url": "https://www.rathdrum.gov/1114/2026-council-meeting-schedule",
+   "url": "https://www.rathdrum.gov/list.aspx?categoryid=12405",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
@@ -13581,7 +13749,7 @@
   {
    "id": "3a2396c17422",
    "title": "General Services/ Public Works",
-   "host": "City of Coeur d'Alene",
+   "host": "City of Coeur d'Alene boards and commissions",
    "source": "coeur-dalene-boards",
    "area": "Coeur d'Alene",
    "county": "Kootenai",
@@ -14473,7 +14641,7 @@
   {
    "id": "727c225987b5",
    "title": "Planning Commission",
-   "host": "City of Coeur d'Alene",
+   "host": "City of Coeur d'Alene boards and commissions",
    "source": "coeur-dalene-boards",
    "area": "Coeur d'Alene",
    "county": "Kootenai",
@@ -14670,6 +14838,25 @@
    "all_day": false,
    "location": "Hauser City Hall",
    "url": "https://cityofhauser.us/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
+   "id": "3ed0c2c2ec3c",
+   "title": "City Council meeting",
+   "host": "City of Spirit Lake",
+   "source": "spirit-lake",
+   "area": "Spirit Lake",
+   "county": "Kootenai",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-09T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Spirit Lake City Hall, 6042 W. Maine St., Spirit Lake",
+   "url": "https://www.spiritlakeid.gov/agendasandminutes",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
@@ -15096,7 +15283,7 @@
    "end": null,
    "all_day": false,
    "location": "Rathdrum City Hall, 8047 W. Main Street",
-   "url": "https://www.rathdrum.gov/1114/2026-council-meeting-schedule",
+   "url": "https://www.rathdrum.gov/list.aspx?categoryid=12405",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
