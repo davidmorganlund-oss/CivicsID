@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-19T12:54:46-07:00</updated>
+  <updated>2026-12-19T12:59:29-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:b17746572eeb:new</id>
+    <title>New meeting: Planning &amp; Zoning Commission - Cancellation Notice (2026-12-29 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://nampa.primegov.com/public/portal"/>
+    <summary>City of Nampa · 2026-12-29 18:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:b17746572eeb:cancelled</id>
+    <title>Cancelled: Planning &amp; Zoning Commission - Cancellation Notice (2026-12-29 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://nampa.primegov.com/public/portal"/>
+    <summary>City of Nampa · 2026-12-29 18:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:5bfa1476e227:new</id>
+    <title>New meeting: City Council - Regular Meeting (2026-12-21 17:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://nampa.primegov.com/public/portal"/>
+    <summary>City of Nampa · 2026-12-21 17:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:5bfa1476e227:agenda</id>
+    <title>Agenda posted: City Council - Regular Meeting (2026-12-21 17:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://nampa.primegov.com/Portal/Meeting?meetingTemplateId=10376"/>
+    <summary>City of Nampa · 2026-12-21 17:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:10783b0b8ec7:new</id>
+    <title>New meeting: Design Review Committee - Regular Meeting (2026-12-21 12:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://nampa.primegov.com/public/portal"/>
+    <summary>City of Nampa · 2026-12-21 12:30 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:10783b0b8ec7:agenda</id>
+    <title>Agenda posted: Design Review Committee - Regular Meeting (2026-12-21 12:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://nampa.primegov.com/Portal/Meeting?meetingTemplateId=10600"/>
+    <summary>City of Nampa · 2026-12-21 12:30 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:f1ed88a29487:new</id>
     <title>New meeting: City Council Meeting (2027-02-16 18:00)</title>
