@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T01:52:50-07:00",
+ "generated": "2026-12-19T02:02:31-07:00",
  "events": [
   {
    "id": "804b6134750c",
@@ -5733,7 +5733,7 @@
    "end": null,
    "all_day": false,
    "location": "Clark Fork City Hall, 110 East 3rd Ave",
-   "url": "http://clarkforkidaho.gov/COCF/index.html",
+   "url": "https://clarkforkidaho.gov/COCF/index.html",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
@@ -14093,7 +14093,7 @@
    "end": null,
    "all_day": false,
    "location": "Clark Fork City Hall, 110 East 3rd Ave",
-   "url": "http://clarkforkidaho.gov/COCF/index.html",
+   "url": "https://clarkforkidaho.gov/COCF/index.html",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
