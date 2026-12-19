@@ -986,7 +986,7 @@
    ],
    "emergency": {
     "office": "Lemhi County Emergency Management",
-    "url": "https://www.lemhicountyidaho.org/node/731"
+    "url": "https://www.lemhicountyidaho.org/"
    }
   },
   "Lewis": {
@@ -1256,7 +1256,7 @@
     {
      "name": "Rockland School/Community Library",
      "kind": "library",
-     "site": "https://www.rbulldogs.org/rocklandlibrary"
+     "site": "https://libraries.idaho.gov/idaho-library-directory/listing/rockland-school-community-library/"
     }
    ],
    "schools": [
