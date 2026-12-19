@@ -194,7 +194,7 @@ site.page("index.html", body=f'''
     </div>
     <p class="muted" id="place-msg" role="status" hidden></p>
     <div class="find">
-      <label for="q">Search meetings</label>
+      <label for="q">Search meetings and agendas</label>
       <input id="q" type="search" placeholder="Try zoning, library, budget, schools" autocomplete="off">
     </div>
     <div class="chips" role="group" aria-label="Filter by type" id="chips"></div>
@@ -387,7 +387,7 @@ site.page("es/index.html", body=f'''
     </div>
     <p class="muted">Los nombres de las reuniones y las agendas vienen de cada entidad y están en inglés.</p>
     <div class="find">
-      <label for="q">Buscar reuniones (en inglés)</label>
+      <label for="q">Buscar reuniones y agendas (escriba en inglés)</label>
       <input id="q" type="search" placeholder="Pruebe zoning, library, budget, school" autocomplete="off">
     </div>
     <div class="chips" role="group" aria-label="Filtrar por tipo" id="chips"></div>
