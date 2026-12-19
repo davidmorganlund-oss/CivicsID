@@ -1191,14 +1191,14 @@ sources:
     type: schedule
     county: Twin Falls
     area: Twin Falls
-    homepage: https://www.twinfallspubliclibrary.org/libraryboard/
+    homepage: https://tfpl.org/library-board/
     meetings:
       - title: Library Board of Trustees
         when: 2nd Thursday
         time: "17:00"
         location: Twin Falls Public Library
         category: library
-        url: https://www.twinfallspubliclibrary.org/libraryboard/
+        url: https://tfpl.org/library-board/
 
   - id: marshall-library
     name: Marshall Public Library
