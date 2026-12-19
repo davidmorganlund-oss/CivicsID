@@ -258,6 +258,16 @@ sources:
     area: countywide
     timezone: America/Los_Angeles
     homepage: https://www.latahlibrary.org/events-calendar/
+    # The library's event feed lists programs only, so the board's meetings come from
+    # its 2026-2027 schedule (linked from the board page, read Dec 19, 2026):
+    # "Board meetings occur on the 4th Tuesday of each month at 4:30 pm unless otherwise noted."
+    regular_schedule:
+      - {title: Board of Trustees meeting, dates: [2026-12-15, 2027-01-26, 2027-02-23, 2027-06-22, 2027-08-24], time: "16:30", location: 'Moscow Public Library, 110 S Jefferson St., Moscow', category: council, url: 'https://www.latahlibrary.org/board-of-trustees/', note: 'From the district’s 2026-27 board meeting schedule, approved July 7, 2026.'}
+      - {title: Board of Trustees meeting, dates: [2027-03-23], time: "16:30", location: 'Deary Public Library, 304 2nd Ave., Deary', category: council, url: 'https://www.latahlibrary.org/board-of-trustees/', note: 'From the district’s 2026-27 board meeting schedule, approved July 7, 2026.'}
+      - {title: Board of Trustees meeting, dates: [2027-04-27], time: "16:30", location: 'Kendrick-Juliaetta Public Library, 501 Main St., Kendrick', category: council, url: 'https://www.latahlibrary.org/board-of-trustees/', note: 'From the district’s 2026-27 board meeting schedule, approved July 7, 2026.'}
+      - {title: Board of Trustees meeting, dates: [2027-05-25], time: "16:30", location: 'Potlatch Public Library, 1010 Onaway Rd., Potlatch', category: council, url: 'https://www.latahlibrary.org/board-of-trustees/', note: 'From the district’s 2026-27 board meeting schedule, approved July 7, 2026.'}
+      - {title: Board of Trustees meeting, dates: [2027-07-27], time: "16:30", location: 'Bovill Public Library, 310 1st Ave., Bovill', category: council, url: 'https://www.latahlibrary.org/board-of-trustees/', note: 'From the district’s 2026-27 board meeting schedule, approved July 7, 2026.'}
+      - {title: Board of Trustees meeting, dates: [2027-09-21], time: "16:30", location: 'Troy Public Library, 402 S. Main St., Troy', category: council, url: 'https://www.latahlibrary.org/board-of-trustees/', note: 'From the district’s 2026-27 board meeting schedule, approved July 7, 2026.'}
 
   # Hayden's meetings portal. A meeting shows up when its agenda is posted.
   - id: hayden
