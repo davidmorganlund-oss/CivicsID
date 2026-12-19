@@ -179,7 +179,7 @@ from their published meeting schedules; the `civicweb` connector can read them a
   Bureau returned, never the address, and inserts what comes back as plain text.
 - The workflow gives each job only the permissions it needs, pins GitHub Actions to exact commits
   and Python packages to exact versions. Bump them on purpose and let the tests run.
-- Tests in `tests/test_normalize.py` cover the link checks and feed/calendar escaping.
+- Tests for the link checks and feed/calendar escaping live in the shared engine (`tests/id/` there); this repo's `tests/` cover the Idaho roster and pages.
 
 ## Run it yourself
 
