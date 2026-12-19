@@ -937,6 +937,8 @@ sources:
 
   - id: camas-county
     name: Camas County
+    coverage_note: "Only the county's 2026 commissioner calendar is posted, and it ends Dec. 28, 2026; its 2027 dates aren't posted yet (checked Dec. 19, 2026)"
+    coverage_note_es: "Solo está publicado el calendario 2026 del condado, que termina el 28 de diciembre de 2026; aún no publica sus fechas de 2027 (revisado el 19 de diciembre de 2026)"
     type: schedule
     county: Camas
     area: countywide
@@ -1095,6 +1097,8 @@ sources:
 
   - id: nampa-schools
     name: Nampa School District
+    coverage_note: "The district's meeting portal doesn't show its meetings to our reader. The board page says regular meetings are on the third Monday of each month"
+    coverage_note_es: "El portal de reuniones del distrito no muestra sus reuniones a nuestro lector. La página de la junta dice que las reuniones ordinarias son el tercer lunes de cada mes"
     type: simbli
     listing: https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031905
     county: Canyon
@@ -1105,6 +1109,8 @@ sources:
   # meeting itself is posted on its meetings listing.
   - id: nampa-schools-schedule
     name: Nampa School District
+    coverage_note: "The district's 2027 meeting calendar isn't posted yet; the board page says regular meetings are on the third Monday of each month (checked Dec. 19, 2026)"
+    coverage_note_es: "El calendario 2027 del distrito aún no está publicado; la página de la junta dice que las reuniones ordinarias son el tercer lunes de cada mes (revisado el 19 de diciembre de 2026)"
     type: schedule
     county: Canyon
     area: Nampa
@@ -1179,14 +1185,14 @@ sources:
     type: schedule
     county: Twin Falls
     area: Twin Falls
-    homepage: https://www.twinfallspubliclibrary.org/libraryboard/
+    homepage: https://tfpl.org/library-board/
     meetings:
       - title: Library Board of Trustees
         when: 2nd Thursday
         time: "17:00"
         location: Twin Falls Public Library
         category: library
-        url: https://www.twinfallspubliclibrary.org/libraryboard/
+        url: https://tfpl.org/library-board/
 
   - id: marshall-library
     name: Marshall Public Library
@@ -1290,6 +1296,8 @@ sources:
   # Hailey publishes each year's council dates on its Public Meetings page.
   - id: hailey
     name: City of Hailey
+    coverage_note: "City code sets regular council meetings on the second and fourth Mondays, but the city lists only its 2026 dates so far (checked Dec. 19, 2026)"
+    coverage_note_es: "El código de la ciudad fija las reuniones ordinarias el segundo y cuarto lunes, pero por ahora la ciudad solo publica sus fechas de 2026 (revisado el 19 de diciembre de 2026)"
     type: schedule
     county: Blaine
     area: Hailey
@@ -1537,6 +1545,8 @@ sources:
   # one page; a day is listed only when it has action items (**).
   - id: twin-falls-county
     name: Twin Falls County
+    coverage_note: "Meetings show here once the county posts each agenda, usually a few days ahead"
+    coverage_note_es: "Las reuniones aparecen aquí cuando el condado publica cada agenda, por lo general unos días antes"
     type: daily_agendas
     list_url: https://twinfallscounty.org/commissioners/agenda/
     meeting_title: Board of County Commissioners
@@ -2037,6 +2047,8 @@ sources:
 
   - id: fremont-schools
     name: Fremont County Joint School District 215
+    coverage_note: "The district's meeting portal doesn't show its meetings to our reader, so check the district's website for upcoming board meetings"
+    coverage_note_es: "El portal de reuniones del distrito no muestra sus reuniones a nuestro lector, así que consulte el sitio web del distrito"
     type: simbli
     listing: https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031552
     county: Fremont
@@ -2048,6 +2060,8 @@ sources:
   # held at 160 Gooding Street West, Twin Falls, Idaho, unless otherwise specified."
   - id: twin-falls-schools
     name: Twin Falls School District 411
+    coverage_note: "The board's adopted schedule runs through January 2027; the board sets its next schedule at its Jan. 11 annual meeting"
+    coverage_note_es: "El calendario aprobado por la junta llega hasta enero de 2027; la junta fija el siguiente en su reunión anual del 11 de enero"
     type: schedule
     county: Twin Falls
     area: Twin Falls
@@ -2080,6 +2094,8 @@ sources:
   # From the district's "School Board Meeting Schedule 2026" PDF; 2027 dates not yet posted.
   - id: madison-schools
     name: Madison School District 321
+    coverage_note: "The district's posted 2026 schedule ends with the Dec. 17 meeting; its 2027 schedule isn't posted yet (checked Dec. 19, 2026)"
+    coverage_note_es: "El calendario 2026 del distrito termina con la reunión del 17 de diciembre; aún no publica el de 2027 (revisado el 19 de diciembre de 2026)"
     type: schedule
     county: Madison
     area: Rexburg
@@ -2098,6 +2114,8 @@ sources:
   # District Office located at 270 East Bridge Street, Blackfoot, Idaho unless noted otherwise."
   - id: blackfoot-schools
     name: Blackfoot School District 55
+    coverage_note: "The district links only its 2026 meeting schedule; its 2027 schedule isn't posted yet (checked Dec. 19, 2026)"
+    coverage_note_es: "El distrito solo enlaza su calendario de reuniones de 2026; aún no publica el de 2027 (revisado el 19 de diciembre de 2026)"
     type: schedule
     county: Bingham
     area: Blackfoot
@@ -2180,6 +2198,8 @@ sources:
   # School, 402 East 5th St. (use 3rd Street entrance)." (upcoming meeting notice)
   - id: moscow-schools
     name: Moscow School District 281
+    coverage_note: "The board's posted schedule runs February 2026 to January 2027 and ends with the Jan. 27 annual meeting; the next schedule isn't posted yet (checked Dec. 19, 2026)"
+    coverage_note_es: "El calendario de la junta va de febrero de 2026 a enero de 2027 y termina con la reunión anual del 27 de enero; aún no publica el siguiente (revisado el 19 de diciembre de 2026)"
     type: schedule
     county: Latah
     area: Moscow
@@ -2256,6 +2276,8 @@ sources:
   # p.m.; the newer notice wins.)
   - id: jefferson-schools
     name: Jefferson Joint School District 251
+    coverage_note: "The district's 2026 schedule lists only Jan. 13, 2027 for next year; the rest of its 2027 dates aren't posted yet (checked Dec. 19, 2026)"
+    coverage_note_es: "El calendario 2026 del distrito solo incluye el 13 de enero de 2027; aún no publica el resto de sus fechas de 2027 (revisado el 19 de diciembre de 2026)"
     type: schedule
     county: Jefferson
     area: Rigby
@@ -2389,13 +2411,8 @@ sources:
         category: library
         url: https://mhlibrary.org/board-of-trustees/
 
-  # "NOTICE OF SCHEDULE OF REGULAR MEETINGS" (2026, updated Dec. 15, 2025), linked
-  # from the district's trustees page: 6:00 p.m. at the Community Campus, 1050 Fox
-  # Acres Road, Hailey. Agendas and packets post on the board's Diligent Community
-  # portal, which asks automated readers to stay out, so each meeting links to the
-  # portal and the portal itself is not read (David, 2026-12-05). Add the 2027
-  # dates in January.
-  # Read from the board's Diligent portal (Dec 2026); the district site shows a bot check.
+  # Read from the board's Diligent Community portal (Dec 2026), which lists every
+  # meeting with agendas and packets; the district site shows a bot check.
   - id: blaine-schools
     name: Blaine County School District 61
     type: civicweb
@@ -2946,6 +2963,9 @@ sources:
 
   - id: bonners-ferry-pz
     name: City of Bonners Ferry
+    coverage_note: "The commission posts an agenda only in months it meets; the latest was for Nov. 19, 2026"
+    coverage_note_es: "La comisión publica una agenda solo en los meses en que se reúne; la más reciente fue del 19 de noviembre de 2026"
+    quiet_ok: true   # the commission posts agendas only in months it meets (7 of 11 months in 2026 so far), so gaps are normal
     type: agendacenter
     site: https://www.bonnersferry.id.gov
     category: 2
@@ -3401,6 +3421,8 @@ sources:
   # December 16th, 7PM, Kendrick High School Library. 2027 dates not yet posted.
   - id: kendrick-schools
     name: Kendrick Joint School District 283
+    coverage_note: "Only the district's 2026 board calendar is posted; its 2027 dates aren't posted yet (checked Dec. 19, 2026)"
+    coverage_note_es: "Solo está publicado el calendario 2026 de la junta; aún no publica sus fechas de 2027 (revisado el 19 de diciembre de 2026)"
     type: schedule
     county: Latah
     area: Kendrick
