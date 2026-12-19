@@ -2981,14 +2981,14 @@ sources:
     county: Bonner
     area: Clark Fork
     timezone: America/Los_Angeles
-    homepage: http://clarkforkidaho.gov/COCF/index.html
+    homepage: https://clarkforkidaho.gov/COCF/index.html
     meetings:
       - title: City Council Meeting
         when: 2nd Monday
         time: "18:00"
         location: Clark Fork City Hall, 110 East 3rd Ave
         category: council
-        url: http://clarkforkidaho.gov/COCF/index.html
+        url: https://clarkforkidaho.gov/COCF/index.html
 
   # "City Council Meetings are held on the second Wednesday of every month at 6:30pm in the City
   # Council Chambers located at 342 Village Circle."
