@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-18T23:24:47-07:00</updated>
+  <updated>2026-12-19T00:30:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:1014c8e4e286:new</id>
+    <title>New meeting: Joint Meeting of the CDAPL Board of Trustees and the CDAPL Library Foundation Board (2027-02-17 16:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://cdalibrary.libcal.com/event/17855966"/>
+    <summary>Coeur d'Alene Public Library · 2027-02-17 16:00 (PT) · Community Room (Room 116), Gozzer Conference Room (Room 132)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:fba102a383a4:new</id>
+    <title>New meeting: Aquifer Protection District Advisory Board (2027-02-17 16:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5400"/>
+    <summary>Kootenai County · 2027-02-17 16:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:1c2e02f8c6b3:new</id>
+    <title>New meeting: Historic Preservation Commission (2027-02-17 15:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5417"/>
+    <summary>Kootenai County · 2027-02-17 15:30 (PT) · 451 N Government Way</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:715056756768:new</id>
     <title>New meeting: City Council Meeting (2027-02-16 17:00)</title>

@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-18T23:24:47-07:00</updated>
+  <updated>2026-12-19T00:30:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:b5cd702f9d93:new</id>
+    <title>New meeting: Parks and Recreation Advisory Committee (2027-02-17 16:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2483"/>
+    <summary>City of McCall · 2027-02-17 16:00 (MT) · Hershberger Room, 218 Park Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:f39ecc5c752e:new</id>
     <title>New meeting: Board of County Commissioners Meeting (2027-02-16 09:00)</title>
