@@ -4,7 +4,7 @@ PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Power County
 BEGIN:VEVENT
 UID:01899100ca6c@civicsid
-DTSTAMP:20261219T073010Z
+DTSTAMP:20261219T083031Z
 DTSTART:20261228T160000Z
 DTEND:20261228T170000Z
 SUMMARY:Commissioner's Meeting (Power County)
@@ -13,7 +13,7 @@ URL:https://www.powercounty.gov/Calendar.aspx?EID=1024
 END:VEVENT
 BEGIN:VEVENT
 UID:fd055cb107e8@civicsid
-DTSTAMP:20261219T073010Z
+DTSTAMP:20261219T083031Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:City Council Meeting (City of American Falls)
 LOCATION:American Falls City Hall\, 550 North Oregon Trail
@@ -21,7 +21,7 @@ URL:https://americanfallsid.gov/minutes-and-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:e03bd548475b@civicsid
-DTSTAMP:20261219T073010Z
+DTSTAMP:20261219T083031Z
 DTSTART:20270114T010000Z
 DTEND:20270114T020000Z
 SUMMARY:Planning and Zoning Commission (City of American Falls)
@@ -30,7 +30,7 @@ URL:https://americanfallsid.gov/planning-and-zoning/
 END:VEVENT
 BEGIN:VEVENT
 UID:b410c733ff96@civicsid
-DTSTAMP:20261219T073010Z
+DTSTAMP:20261219T083031Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:City Council Meeting (City of American Falls)
 LOCATION:American Falls City Hall\, 550 North Oregon Trail
@@ -38,7 +38,7 @@ URL:https://americanfallsid.gov/minutes-and-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:26a019a34133@civicsid
-DTSTAMP:20261219T073010Z
+DTSTAMP:20261219T083031Z
 DTSTART;VALUE=DATE:20270203
 SUMMARY:City Council Meeting (City of American Falls)
 LOCATION:American Falls City Hall\, 550 North Oregon Trail
@@ -46,7 +46,7 @@ URL:https://americanfallsid.gov/minutes-and-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:0976e787fc9f@civicsid
-DTSTAMP:20261219T073010Z
+DTSTAMP:20261219T083031Z
 DTSTART:20270211T010000Z
 DTEND:20270211T020000Z
 SUMMARY:Planning and Zoning Commission (City of American Falls)
@@ -55,7 +55,7 @@ URL:https://americanfallsid.gov/planning-and-zoning/
 END:VEVENT
 BEGIN:VEVENT
 UID:de07c8f33e0f@civicsid
-DTSTAMP:20261219T073010Z
+DTSTAMP:20261219T083031Z
 DTSTART;VALUE=DATE:20270217
 SUMMARY:City Council Meeting (City of American Falls)
 LOCATION:American Falls City Hall\, 550 North Oregon Trail
