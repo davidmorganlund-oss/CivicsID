@@ -363,7 +363,7 @@
     "office": "Butte County Emergency Management",
     "url": "https://buttecountyid.us/departments/emergency-management/",
     "alerts": "AlertSense",
-    "alerts_url": "http://public.alertsense.com/SignUp/?regionid=1092"
+    "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1092"
    }
   },
   "Camas": {
@@ -484,7 +484,7 @@
     "office": "Caribou County Emergency Services",
     "url": "https://www.cariboucounty.us/departments/ems.php",
     "alerts": "AlertSense",
-    "alerts_url": "http://public.alertsense.com/SignUp/?regionid=1025"
+    "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1025"
    }
   },
   "Cassia": {
@@ -632,7 +632,7 @@
     "office": "Elmore County Emergency Management",
     "url": "https://elmorecounty.org/emergency-management/",
     "alerts": "AlertSense",
-    "alerts_url": "http://public.alertsense.com/signup/?regionid=1265"
+    "alerts_url": "https://public.alertsense.com/signup/?regionid=1265"
    }
   },
   "Franklin": {
@@ -690,7 +690,7 @@
     "office": "Gem County Emergency Management",
     "url": "https://www.gemcounty.org/residents/public_safety/emergency_management/index.php",
     "alerts": "AlertSense",
-    "alerts_url": "http://public.alertsense.com/SignUp/?regionid=1190"
+    "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1190"
    }
   },
   "Gooding": {
@@ -765,7 +765,7 @@
     {
      "name": "Grangeville Centennial Library",
      "kind": "library",
-     "site": "http://grangeville.us/grangeville-centennial-library/"
+     "site": "https://grangeville.us/grangeville-centennial-library/"
     },
     {
      "name": "Salmon River Public Library",
@@ -1242,7 +1242,7 @@
     "office": "Payette County Office of Emergency Management",
     "url": "https://www.payettecounty.org/pcemo",
     "alerts": "Hyper-Reach",
-    "alerts_url": "http://hyper-reach.com/idpayettesignup.html"
+    "alerts_url": "https://hyper-reach.com/idpayettesignup.html"
    }
   },
   "Power": {
@@ -1725,8 +1725,8 @@
   },
   "Clark Fork": {
    "county": "Bonner",
-   "site": "http://clarkforkidaho.gov/COCF/index.html",
-   "meetings": "http://clarkforkidaho.gov/COCF/index.html"
+   "site": "https://clarkforkidaho.gov/COCF/index.html",
+   "meetings": "https://clarkforkidaho.gov/COCF/index.html"
   },
   "Clayton": {
    "county": "Custer",
