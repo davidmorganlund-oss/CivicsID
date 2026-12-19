@@ -1362,6 +1362,14 @@ sources:
     county: Bingham
     area: Blackfoot
     homepage: https://www.cityofblackfoot.org/AgendaCenter
+    # Agendas post only days ahead; the council's standing schedule fills the gap
+    # (cityofblackfoot.org/173/City-Council, checked 2026-12-19).
+    regular_schedule:
+      - title: City Council meeting
+        when: 1st Tuesday
+        time: "19:00"
+        location: City Hall Council Chambers, 157 N Broadway
+        url: https://www.cityofblackfoot.org/173/City-Council
 
   - id: blackfoot-pz
     name: City of Blackfoot
@@ -1572,6 +1580,14 @@ sources:
     default_location: Kimberly City Hall, 242 Highway 30 E.
     county: Twin Falls
     area: Kimberly
+    # Agendas post only days ahead; the council's standing schedule fills the gap
+    # (cityofkimberly.org/319/City-Council, checked 2026-12-19).
+    regular_schedule:
+      - title: City Council meeting
+        when: 2nd, 4th Tuesday
+        time: "18:00"
+        location: Kimberly City Hall, 242 Highway 30 E.
+        url: https://www.cityofkimberly.org/319/City-Council
     homepage: https://www.cityofkimberly.org/AgendaCenter
 
   # "City Council meetings are regularly scheduled meetings held the first and third Wednesday of
