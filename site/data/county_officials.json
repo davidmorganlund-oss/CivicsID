@@ -13,7 +13,10 @@
      "district": "1",
      "name": "Ryan Davidson",
      "party": "Republican",
-     "phone": "(208) 287-7001"
+     "phone": "(208) 287-7001",
+     "incoming": "Kelceymarie Warner",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Democrat"
     },
     {
      "district": "2",
@@ -137,7 +140,10 @@
      "district": "1",
      "name": "Ernie Moser",
      "party": "Republican",
-     "phone": "(208) 236-7210"
+     "phone": "(208) 236-7210",
+     "incoming": "Craig Yadon",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -200,13 +206,19 @@
      "district": "1",
      "name": "Alan Eborn",
      "party": "Republican",
-     "phone": "(208) 945-2678"
+     "phone": "(208) 945-2678",
+     "incoming": "Blake Phillips",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
      "name": "Rex Payne",
      "party": "Republican",
-     "phone": "(208) 390-2117"
+     "phone": "(208) 390-2117",
+     "incoming": "Micah Rigby",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -262,12 +274,18 @@
      "district": "1",
      "name": "Mark Reynolds",
      "party": "Republican",
-     "phone": "(208) 245-2234"
+     "phone": "(208) 245-2234",
+     "incoming": "Timothy Grubham",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
      "name": "Scott Manes",
-     "phone": "(208) 245-2234"
+     "phone": "(208) 245-2234",
+     "incoming": "Kim Schwanz",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -450,7 +468,10 @@
      "district": "1",
      "name": "Steven Twilegar",
      "party": "Republican",
-     "phone": "(208) 392-4431"
+     "phone": "(208) 392-4431",
+     "incoming": "Bob Callahan",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -512,13 +533,19 @@
      "district": "1",
      "name": "Steven Bradshaw",
      "party": "Republican",
-     "phone": "(208) 265-1438"
+     "phone": "(208) 265-1438",
+     "incoming": "Steve Smith",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
      "name": "Asia L. Williams",
      "party": "Republican",
-     "phone": "(208) 265-1438"
+     "phone": "(208) 265-1438",
+     "incoming": "Jeff Roberts",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -760,7 +787,10 @@
      "district": "1",
      "name": "Galen Colter",
      "party": "Republican",
-     "phone": "(208) 539-0011"
+     "phone": "(208) 539-0011",
+     "incoming": "Greg Johnson",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -822,7 +852,10 @@
      "district": "1",
      "name": "Leslie Van Beek",
      "party": "Republican",
-     "phone": "(208) 454-7320"
+     "phone": "(208) 454-7320",
+     "incoming": "Stewart Hyndman",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -884,7 +917,10 @@
      "district": "1",
      "name": "Marty McCullough",
      "party": "Republican",
-     "phone": "(208) 547-4324"
+     "phone": "(208) 547-4324",
+     "incoming": "George Hulse",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -952,7 +988,9 @@
      "district": "2",
      "name": "Robert J. Kunau",
      "party": "Republican",
-     "phone": "(208) 878-7302"
+     "phone": "(208) 878-7302",
+     "incoming": "Trevor Reno",
+     "incoming_from": "2027-01-11"
     },
     {
      "district": "3",
@@ -1137,7 +1175,10 @@
      "district": "2",
      "name": "Randy Corgatelli",
      "party": "Republican",
-     "phone": "(208) 481-7857"
+     "phone": "(208) 481-7857",
+     "incoming": "Dennis Thornock",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -1200,7 +1241,10 @@
      "district": "2",
      "name": "Crystal Rodgers",
      "party": "Republican",
-     "phone": "(208) 999-2206"
+     "phone": "(208) 999-2206",
+     "incoming": "Kelly Riggs",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -1318,7 +1362,10 @@
      "district": "1",
      "name": "Blair Dance",
      "party": "Republican",
-     "phone": "(208) 624-4271"
+     "phone": "(208) 624-4271",
+     "incoming": "Kent E. Jeppesen",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -1380,12 +1427,18 @@
      "district": "1",
      "name": "Kirk Wille",
      "party": "Republican",
-     "phone": "(208) 477-2019"
+     "phone": "(208) 477-2019",
+     "incoming": "Chris Oesterreich",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
      "name": "Earl DeFur",
-     "phone": "(208) 477-2018"
+     "phone": "(208) 477-2018",
+     "incoming": "Jefferson Jenkins",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -1449,7 +1502,10 @@
      "district": "2",
      "name": "Mark Bolduc",
      "party": "Republican",
-     "phone": "(208) 934-4841"
+     "phone": "(208) 934-4841",
+     "incoming": "Mike Elliott",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -1567,7 +1623,10 @@
      "district": "1",
      "name": "Shayne Young",
      "party": "Republican",
-     "phone": "(208) 745-9222"
+     "phone": "(208) 745-9222",
+     "incoming": "Brian M Farnsworth",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -1692,7 +1751,10 @@
      "district": "1",
      "name": "Marc Eberlein",
      "party": "Republican",
-     "phone": "(208) 446-1605"
+     "phone": "(208) 446-1605",
+     "incoming": "Julie Hensley",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -1758,7 +1820,10 @@
      "district": "2",
      "name": "Tom Lamar",
      "party": "Democrat",
-     "phone": "(208) 883-7208"
+     "phone": "(208) 883-7208",
+     "incoming": "Dan Schoenberg",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -1876,7 +1941,10 @@
      "district": "1",
      "name": "Greg Johnson",
      "party": "Republican",
-     "phone": "(208) 937-2661"
+     "phone": "(208) 937-2661",
+     "incoming": "Mike Tornatore",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -2130,7 +2198,10 @@
      "district": "2",
      "name": "Doug Havens",
      "party": "Republican",
-     "phone": "(208) 799-3090"
+     "phone": "(208) 799-3090",
+     "incoming": "Nick Woods",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -2187,13 +2258,19 @@
      "district": "1",
      "name": "Bill Lewis",
      "party": "Republican",
-     "phone": "(208) 970-1379"
+     "phone": "(208) 970-1379",
+     "incoming": "Mike Asay",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
      "name": "Ken Eliason",
      "party": "Republican",
-     "phone": "(208) 604-3341"
+     "phone": "(208) 604-3341",
+     "incoming": "Randy Willie",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -2255,7 +2332,10 @@
      "district": "2",
      "name": "Kelly Aberasturi",
      "party": "Republican",
-     "phone": "(208) 495-2421"
+     "phone": "(208) 495-2421",
+     "incoming": "Michael Aebischer",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -2317,7 +2397,9 @@
      "district": "2",
      "name": "Jennifer Riebe",
      "party": "Republican",
-     "phone": "(208) 642-6000"
+     "phone": "(208) 642-6000",
+     "incoming": "Robert J Presher",
+     "incoming_from": "2027-01-11"
     },
     {
      "district": "3",
@@ -2433,13 +2515,18 @@
      "district": "1",
      "name": "Tracy Casady",
      "party": "Democrat",
-     "phone": "(208) 752-3331"
+     "phone": "(208) 752-3331",
+     "incoming": "Dameon Groves",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
      "name": "David Dose",
      "party": "Republican",
-     "phone": "(208) 752-3331"
+     "phone": "(208) 752-3331",
+     "incoming": "Tami Atkins",
+     "incoming_from": "2027-01-11"
     },
     {
      "district": "3",
@@ -2494,7 +2581,10 @@
     {
      "district": "1",
      "name": "Brad Wolfe",
-     "phone": "(208) 607-7803"
+     "phone": "(208) 607-7803",
+     "incoming": "Kim Keeley",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Democrat"
     },
     {
      "district": "2",
@@ -2557,7 +2647,10 @@
      "district": "1",
      "name": "Brent Reinke",
      "party": "Republican",
-     "phone": "(208) 736-4068"
+     "phone": "(208) 736-4068",
+     "incoming": "Scott Tverdy",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "2",
@@ -2626,7 +2719,9 @@
      "district": "2",
      "name": "Sherry L. Maupin",
      "party": "Republican",
-     "phone": "(208) 382-7100"
+     "phone": "(208) 382-7100",
+     "incoming": "Michael Weaver",
+     "incoming_from": "2027-01-11"
     },
     {
      "district": "3",
@@ -2687,7 +2782,10 @@
      "district": "2",
      "name": "Nate Marvin",
      "party": "Republican",
-     "phone": "(208) 414-2789"
+     "phone": "(208) 414-2789",
+     "incoming": "Chris Christopherson",
+     "incoming_from": "2027-01-11",
+     "incoming_party": "Republican"
     },
     {
      "district": "3",
@@ -2737,5 +2835,10 @@
    "commissioners_source": "https://www.co.washington.id.us/183",
    "commissioners_checked": "2026-12-19"
   }
+ },
+ "incoming_source": {
+  "url": "https://voteidaho.gov/?p=1511",
+  "as_of": "2026-12-19",
+  "note": "Each county's official Nov 3, 2026 general election results, linked from the Idaho Secretary of State's results page (results.voteidaho.gov)."
  }
 }
