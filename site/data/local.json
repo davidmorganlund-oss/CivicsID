@@ -1147,7 +1147,7 @@
    }
   },
   "Oneida": {
-   "site": "https://oneidacountyid.com/",
+   "site": "https://oneidaid.us/",
    "schools": [
     {
      "name": "Oneida County School District 351",
@@ -1714,14 +1714,14 @@
   },
   "Chubbuck": {
    "county": "Bannock",
-   "site": "https://cityofchubbuck.us/",
-   "meetings": "https://cityofchubbuck.us/events/",
+   "site": "https://cityofchubbuck.gov/",
+   "meetings": "https://cityofchubbuck.gov/government/meetings-agendas/",
    "mayor": {
     "name": "Rodney Burch",
-    "source": "https://cityofchubbuck.us/mayors-office/",
-    "checked": "2026-11-17"
+    "source": "https://cityofchubbuck.gov/government/mayors-office/",
+    "checked": "2026-12-19"
    },
-   "council": "https://cityofchubbuck.us/city-council/"
+   "council": "https://cityofchubbuck.gov/government/city-council/"
   },
   "Clark Fork": {
    "county": "Bonner",
