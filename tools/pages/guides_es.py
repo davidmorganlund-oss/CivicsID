@@ -248,7 +248,7 @@ G["local-government"] = dict(
     <li><strong>Juntas por nombramiento.</strong> Las comisiones de planeación y zonificación, las juntas de bibliotecas y otras se llenan por nombramiento. Vea <a href="boards-and-commissions.html">cómo servir en una junta o comisión</a>.</li>
   </ul>
 """,
-    sources=[("https://archive.sos.idaho.gov/blue_book/blue_book_2025-2026.pdf", "The Blue Book of Idaho 2025-2026, sección sobre el gobierno de los condados, Secretaría de Estado de Idaho (en inglés)"),
+    sources=[("https://sos.idaho.gov/blue_book/blue_book_2025-2026.pdf", "The Blue Book of Idaho 2025-2026, sección sobre el gobierno de los condados, Secretaría de Estado de Idaho (en inglés)"),
              ("https://idcounties.org/wp-content/uploads/2025/10/Introduction-to-State-Local-Government.pdf", "Introducción al gobierno estatal y local, Asociación de Condados de Idaho (en inglés)"),
              ("https://legislature.idaho.gov/statutesrules/idstat/", "Código de Idaho: Título 31 (condados), Título 50 (ciudades), Título 33 (escuelas), Título 40 (carreteras), Legislatura de Idaho (en inglés)")])
 
@@ -995,7 +995,7 @@ G["courts"] = dict(
   </ul>
 """,
     sources=[("https://isc.idaho.gov/about-the-courts", "Acerca de las cortes, Corte Suprema de Idaho (en inglés)"),
-             ("https://archive.sos.idaho.gov/blue_book/blue_book_2025-2026.pdf", "The Blue Book of Idaho, 2025-2026, sección del poder judicial, Secretaría de Estado de Idaho (en inglés)"),
+             ("https://sos.idaho.gov/blue_book/blue_book_2025-2026.pdf", "The Blue Book of Idaho, 2025-2026, sección del poder judicial, Secretaría de Estado de Idaho (en inglés)"),
              ("https://courtselfhelp.idaho.gov/", "Court Assistance Office (Oficina de Asistencia de la Corte), Corte Suprema de Idaho (en inglés)"),
              ("https://legislature.idaho.gov/statutesrules/idstat/Title2/T2CH2/SECT2-209", "Código de Idaho § 2-209, requisitos para ser jurado, Legislatura de Idaho (en inglés)"),
              ("https://www.uscourts.gov/about-federal-courts", "Acerca de las cortes federales, United States Courts (en inglés)")])
