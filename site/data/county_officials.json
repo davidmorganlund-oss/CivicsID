@@ -1,6 +1,6 @@
 {
  "source": "The Blue Book of Idaho, 2025-2026 edition (Idaho Secretary of State)",
- "source_url": "https://archive.sos.idaho.gov/blue_book/blue_book_2025-2026.pdf",
+ "source_url": "https://sos.idaho.gov/blue_book/blue_book_2025-2026.pdf",
  "as_of": "2025",
  "review_by": "2027-01-20",
  "review_note": "County officers elected in November 2026 take office in January 2027. Update county_officials.json from the new Blue Book or county websites.",

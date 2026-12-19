@@ -485,7 +485,7 @@ G["courts"] = dict(
   </ul>
 """,
     sources=[("https://isc.idaho.gov/about-the-courts", "About the courts (Idaho Supreme Court)"),
-             ("https://archive.sos.idaho.gov/blue_book/blue_book_2025-2026.pdf", "The Blue Book of Idaho, 2025-2026, judicial branch section (Idaho Secretary of State)"),
+             ("https://sos.idaho.gov/blue_book/blue_book_2025-2026.pdf", "The Blue Book of Idaho, 2025-2026, judicial branch section (Idaho Secretary of State)"),
              ("https://courtselfhelp.idaho.gov/", "Court Assistance Office (Idaho Supreme Court)"),
              ("https://legislature.idaho.gov/statutesrules/idstat/Title2/T2CH2/SECT2-209", "Idaho Code 2-209, juror qualifications (Idaho Legislature)"),
              ("https://www.uscourts.gov/about-federal-courts", "About federal courts (United States Courts)")])
