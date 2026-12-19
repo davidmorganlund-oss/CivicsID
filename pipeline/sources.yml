@@ -941,6 +941,8 @@ sources:
     county: Camas
     area: countywide
     homepage: https://camascounty.id.gov/category/commissioner-agenda/
+    next_dates_due: 2027-01-05
+    next_dates_note: "Camas posts each agenda a few days ahead; no January 2027 agendas were up as of Dec. 19. Add the next dates"
     meetings:
       - title: Board of County Commissioners
         dates: [2026-11-16, 2026-11-23, 2026-12-14, 2026-12-21, 2026-12-28]
@@ -1298,6 +1300,8 @@ sources:
     county: Blaine
     area: Hailey
     homepage: https://haileycityhall.org/public-meetings/
+    next_dates_due: 2027-01-08
+    next_dates_note: "Hailey's 2027 council schedule wasn't posted as of Dec. 19 (2026 met mostly 2nd and 4th Mondays). Add its dates"
     meetings:
       - title: City Council Meeting
         dates: [2026-11-23, 2026-12-14, 2026-12-28]
@@ -1503,6 +1507,15 @@ sources:
       # (December 9th & 23rd); the calendar lists Nov 18 at 6:00 PM.
       - title: Planning and Zoning Commission Meeting
         dates: [2026-11-18, 2026-12-09, 2026-12-23]
+        time: "18:00"
+        location: Commissioners Large Meeting Room, Old County Courthouse, 206 South 1st Avenue, Hailey
+        category: council
+        url: https://www.blainecountyid.gov/1110/Planning-Zoning-Commission-Regular-Meeti
+      # From 2027: the county's page says regular meetings moved to the second
+      # and fourth Wednesdays (checked Dec. 19, 2026; no 2027 list posted yet).
+      - title: Planning and Zoning Commission Meeting
+        when: 2nd, 4th Wednesday
+        from: 2027-01-01
         time: "18:00"
         location: Commissioners Large Meeting Room, Old County Courthouse, 206 South 1st Avenue, Hailey
         category: council
@@ -2077,6 +2090,8 @@ sources:
     county: Madison
     area: Rexburg
     homepage: https://www.msd321.com/page/board-of-trustees
+    next_dates_due: 2027-01-15
+    next_dates_note: "The district's 2027 board meeting schedule wasn't posted as of Dec. 19. Add its dates"
     meetings:
       - title: Board Business Meeting
         dates: [2026-12-17]
@@ -2403,13 +2418,23 @@ sources:
 
   # --- Statewide sweep of school district websites (Nov 2026) ---
 
+  # Kuna's Simbli listing went empty in late Nov. 2026 ("No Meetings Found",
+  # past meetings too); the district now posts agendas on its own site. Its 2027
+  # table lists January 12 and one row per month through "December 8", the
+  # second Tuesday, as every 2026 regular meeting was. No start time is
+  # published on the district's pages, so none is shown (checked Dec. 19, 2026).
   - id: kuna-schools
     name: Kuna School District 3
-    type: simbli
-    listing: https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031850
+    type: schedule
     county: Ada
     area: Kuna
     homepage: https://www.kunaschools.org/boardagendas
+    meetings:
+      - title: Board of Trustees Regular Meeting
+        when: 2nd Tuesday
+        from: 2027-01-01
+        category: school
+        url: https://www.kunaschools.org/boardagendas
 
   - id: fruitland-schools
     name: Fruitland School District 373
@@ -3392,10 +3417,10 @@ sources:
     area: Kendrick
     timezone: America/Los_Angeles
     homepage: https://www.sd283.org/schoolboard
-    # Only the "2026 Board Meeting Calendar" is posted, and the district
-    # calendar shows no January board meeting yet (checked Nov. 25, 2026).
-    next_dates_due: 2026-12-17
-    next_dates_note: "The 2027 board meeting calendar wasn't posted as of Nov. 25; add its dates"
+    # Only the "2026 Board Meeting Calendar" is posted (checked Nov. 25 and
+    # again Dec. 19, 2026).
+    next_dates_due: 2027-01-15
+    next_dates_note: "The 2027 board meeting calendar wasn't posted as of Dec. 19; add its dates"
     meetings:
       - title: Board of Trustees Meeting
         dates: [2026-12-16]
