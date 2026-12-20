@@ -4,8 +4,43 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-19T13:11:07-07:00</updated>
+  <updated>2026-12-20T09:10:40-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:ae13beddb08d:new</id>
+    <title>New meeting: Hearing Examiner: Community Development - Public Hearing (2027-02-18 18:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5497"/>
+    <summary>Kootenai County · 2027-02-18 18:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:14e8d8412786:new</id>
+    <title>New meeting: Natural Resource Advisory Board (2027-02-18 16:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5411"/>
+    <summary>Kootenai County · 2027-02-18 16:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f440714f0696:new</id>
+    <title>New meeting: Board of Trustees Regular Meeting (2027-02-18 14:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://communitylibrary.libcal.com/event/17409311"/>
+    <summary>Community Library Network · 2027-02-18 14:00 (PT) · Post Falls Library, Meeting Room 1, Meeting Room 2</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:1b3787b9be57:new</id>
+    <title>New meeting: BOCC: Human Resources (2027-02-18 10:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5441"/>
+    <summary>Kootenai County · 2027-02-18 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:195a7eb80374:new</id>
+    <title>New meeting: Post Falls Urban Renewal Agency Meeting (2027-02-18 09:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://www.postfalls.gov/Calendar.aspx?EID=900"/>
+    <summary>City of Post Falls · 2027-02-18 09:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:1014c8e4e286:new</id>
     <title>New meeting: Joint Meeting of the CDAPL Board of Trustees and the CDAPL Library Foundation Board (2027-02-17 16:00)</title>
