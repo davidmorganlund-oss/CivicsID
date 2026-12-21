@@ -4,12 +4,19 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-20T09:10:40-07:00</updated>
+  <updated>2026-12-21T13:16:21-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
-    <id>tag:civicsid.org,2026:3b2da97abc97:new</id>
-    <title>New meeting: Special Board Meeting - Policies (2026-12-21 17:30)</title>
-    <updated>2026-12-17T12:00:00Z</updated>
+    <id>tag:civicsid.org,2026:8a7cdcbe4df8:new</id>
+    <title>New meeting: Special Board Meeting - Policies CANCELLED (2026-12-21 17:30)</title>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031530"/>
+    <summary>St. Maries Joint School District 41 · 2026-12-21 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:8a7cdcbe4df8:cancelled</id>
+    <title>Cancelled: Special Board Meeting - Policies CANCELLED (2026-12-21 17:30)</title>
+    <updated>2026-12-21T12:00:00Z</updated>
     <link href="https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031530"/>
     <summary>St. Maries Joint School District 41 · 2026-12-21 17:30 (PT)</summary>
   </entry>

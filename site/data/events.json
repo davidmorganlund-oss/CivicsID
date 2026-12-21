@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:10:40-07:00",
+ "generated": "2026-12-21T13:16:21-07:00",
  "events": [
   {
    "id": "804b6134750c",
@@ -293,6 +293,24 @@
    "regular": true
   },
   {
+   "id": "2c891d4cd50c",
+   "title": "Commissioners Meeting",
+   "host": "Payette County",
+   "source": "payette-county",
+   "area": "countywide",
+   "county": "Payette",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-21T09:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://www.payettecounty.org/calendar/eventdetail/14058/-/commissioners-meeting",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "45540c3af2f5",
    "title": "Board of County Commissioners Meeting",
    "host": "Valley County",
@@ -560,8 +578,8 @@
    "regular": true
   },
   {
-   "id": "3b2da97abc97",
-   "title": "Special Board Meeting - Policies",
+   "id": "8a7cdcbe4df8",
+   "title": "Special Board Meeting - Policies CANCELLED",
    "host": "St. Maries Joint School District 41",
    "source": "st-maries-schools",
    "area": "St. Maries",
@@ -575,7 +593,7 @@
    "url": "https://simbli.eboardsolutions.com/SB_Meetings/SB_MeetingListing.aspx?S=36031530",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "73f41aba8417",
@@ -1560,7 +1578,9 @@
     "Tax Charge Corrections",
     "Land Exemption Application",
     "Personal Property Tax Extensions",
-    "Public Hearing Procedure/Script"
+    "Review/Decision on the Road and Street Financial Report to be Submitted to the State of Idaho (ACTION ITEM)",
+    "Public Hearing Procedure/Script",
+    "Indigent Services: Executive Session IC 74-206(1)(d) Consider records that are exempt from public disclosure (ACTION ITEM)"
    ]
   },
   {
@@ -1581,6 +1601,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "0f2381eb3fbc",
+   "title": "Special Meeting of the Board of County Commissioners",
+   "host": "Teton County",
+   "source": "teton-county",
+   "area": "countywide",
+   "county": "Teton",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-23T10:00:00-07:00",
+   "end": "2026-12-23T11:00:00-07:00",
+   "all_day": false,
+   "location": "Commissioners' Meeting Room",
+   "url": "https://pub-tetoncounty.escribemeetings.com/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "089ff98b31a4",
@@ -1815,6 +1853,24 @@
    "agenda_url": "https://moscowid.portal.civicclerk.com/event/3997/files/agenda/10157",
    "note": "Fourth Thursday of the month at 4:30 PM",
    "cancelled": true
+  },
+  {
+   "id": "61694d3412e1",
+   "title": "Traffic Authority",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-24T17:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1455",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "d951654e66af",
@@ -2191,7 +2247,7 @@
    "url": "https://www.jcgov.us/Calendar.aspx?EID=5314",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "87039a2d02b6",
@@ -2211,6 +2267,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "a687a453e11e",
+   "title": "Commissioners Meeting",
+   "host": "Payette County",
+   "source": "payette-county",
+   "area": "countywide",
+   "county": "Payette",
+   "tz": "MT",
+   "category": "council",
+   "start": "2026-12-28T09:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://www.payettecounty.org/calendar/eventdetail/14059/-/commissioners-meeting",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "01899100ca6c",
@@ -2466,8 +2540,8 @@
    "end": "2026-12-28T18:00:00-07:00",
    "all_day": false,
    "location": "City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd",
-   "url": "https://pub-cityofboise.escribemeetings.com/",
-   "agenda_url": "",
+   "url": "https://pub-cityofboise.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=2d5cec44-4eb4-414a-a8dd-f1c69884b7af",
+   "agenda_url": "https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=2d5cec44-4eb4-414a-a8dd-f1c69884b7af&Agenda=Agenda&lang=English",
    "note": "",
    "cancelled": false
   },
@@ -2484,8 +2558,8 @@
    "end": "2026-12-28T21:00:00-07:00",
    "all_day": false,
    "location": "City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd",
-   "url": "https://pub-cityofboise.escribemeetings.com/",
-   "agenda_url": "",
+   "url": "https://pub-cityofboise.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=39185089-dd69-418a-b9d7-b99ed2bf2c3c",
+   "agenda_url": "https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=39185089-dd69-418a-b9d7-b99ed2bf2c3c&Agenda=Agenda&lang=English",
    "note": "",
    "cancelled": false
   },
@@ -3839,7 +3913,7 @@
    "all_day": false,
    "location": "206 E. Third Street, Moscow",
    "url": "https://moscowid.portal.civicclerk.com/event/3744/overview",
-   "agenda_url": "",
+   "agenda_url": "https://moscowid.portal.civicclerk.com/event/3744/files/agenda/10158",
    "note": "First Tuesday of the month at 4:00 PM",
    "cancelled": false
   },
@@ -12969,6 +13043,24 @@
    "regular": true
   },
   {
+   "id": "5246ae12a3f4",
+   "title": "Open Space, Conservation, and Pathways Advisory Committee",
+   "host": "City of Boise",
+   "source": "boise",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-03T16:00:00-07:00",
+   "end": "2027-02-03T17:30:00-07:00",
+   "all_day": false,
+   "location": "Boise Depot Meeting Station, 2603 W. Eastover Terrace",
+   "url": "https://pub-cityofboise.escribemeetings.com/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "d506707c3467",
    "title": "Aquifer Protection District Advisory Board",
    "host": "Kootenai County",
@@ -17707,6 +17799,24 @@
    "cancelled": false
   },
   {
+   "id": "f5a28f8c90de",
+   "title": "Traffic Authority",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-18T09:00:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street West",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=916",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "195a7eb80374",
    "title": "Post Falls Urban Renewal Agency Meeting",
    "host": "City of Post Falls",
@@ -17834,6 +17944,24 @@
    "cancelled": false
   },
   {
+   "id": "d876f00b4ac9",
+   "title": "Parks and Recreation Commission",
+   "host": "City of Boise",
+   "source": "boise",
+   "area": "Boise",
+   "county": "Ada",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-18T16:00:00-07:00",
+   "end": "2027-02-18T17:30:00-07:00",
+   "all_day": false,
+   "location": "City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd",
+   "url": "https://pub-cityofboise.escribemeetings.com/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "14e8d8412786",
    "title": "Natural Resource Advisory Board",
    "host": "Kootenai County",
@@ -17847,6 +17975,24 @@
    "all_day": false,
    "location": "451 N Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=5411",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "b3621c9fdc09",
+   "title": "Planning & Zoning Commission",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-18T16:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1414",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -17869,6 +18015,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "43b6e131c908",
+   "title": "City Council",
+   "host": "City of Ketchum",
+   "source": "ketchum",
+   "area": "Ketchum",
+   "county": "Blaine",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-18T17:30:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "191 5th Street",
+   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=880",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "8f717f4e8634",
@@ -18013,6 +18177,44 @@
    "all_day": false,
    "location": "Teton City Hall",
    "url": "https://www.cityofteton.com/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
+   "id": "39e139b7d9e8",
+   "title": "Board of County Commissioners",
+   "host": "Elmore County",
+   "source": "elmore-county",
+   "area": "countywide",
+   "county": "Elmore",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-19T00:00:00-07:00",
+   "end": null,
+   "all_day": true,
+   "location": "Commissioners Room, basement of the Elmore County Courthouse, 150 South 4th East, Mountain Home",
+   "url": "https://elmorecounty.org/commissioners/meeting-minutes-2-2/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
+   "id": "9058136abfa8",
+   "title": "Bingham County Commission",
+   "host": "Bingham County",
+   "source": "bingham-county",
+   "area": "countywide",
+   "county": "Bingham",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-19T08:15:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "501 N. Maple, Blackfoot",
+   "url": "https://www.binghamid.gov/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,

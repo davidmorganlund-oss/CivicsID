@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-20T09:10:40-07:00</updated>
+  <updated>2026-12-21T13:16:21-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:d876f00b4ac9:new</id>
+    <title>New meeting: Parks and Recreation Commission (2027-02-18 16:00)</title>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-02-18 16:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:5246ae12a3f4:new</id>
+    <title>New meeting: Open Space, Conservation, and Pathways Advisory Committee (2027-02-03 16:00)</title>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-02-03 16:00 (MT) · Boise Depot Meeting Station, 2603 W. Eastover Terrace</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:739a5cfd24f1:agenda</id>
+    <title>Agenda posted: Historic Preservation Commission (2026-12-28 18:00)</title>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=39185089-dd69-418a-b9d7-b99ed2bf2c3c&amp;Agenda=Agenda&amp;lang=English"/>
+    <summary>City of Boise · 2026-12-28 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:66095ae8c634:agenda</id>
+    <title>Agenda posted: Historic Preservation Commission Work Session (2026-12-28 17:45)</title>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=2d5cec44-4eb4-414a-a8dd-f1c69884b7af&amp;Agenda=Agenda&amp;lang=English"/>
+    <summary>City of Boise · 2026-12-28 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:4a91e520d3ef:new</id>
     <title>New meeting: Planning and Zoning Commission Meeting (2027-02-18 18:00)</title>
@@ -502,40 +530,5 @@
     <updated>2026-11-21T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/"/>
     <summary>City of Boise · 2027-01-19 15:30 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2d9e265873c3:new</id>
-    <title>New meeting: City Council Meeting (2027-01-19 19:00)</title>
-    <updated>2026-11-20T12:00:00Z</updated>
-    <link href="https://www.staridaho.org/Calendar.aspx?EID=394"/>
-    <summary>City of Star · 2027-01-19 19:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:466b1b53389b:new</id>
-    <title>New meeting: City Council Regular Meeting (2027-01-19 18:00)</title>
-    <updated>2026-11-20T12:00:00Z</updated>
-    <link href="https://meridianid.portal.civicclerk.com/event/49/overview"/>
-    <summary>City of Meridian · 2027-01-19 18:00 (MT) · Meridian City Hall</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:80c377858b6f:new</id>
-    <title>New meeting: Kuna City Regular Council Meeting (2027-01-19 18:00)</title>
-    <updated>2026-11-20T12:00:00Z</updated>
-    <link href="https://www.kunacity.id.gov/Calendar.aspx?EID=4473"/>
-    <summary>City of Kuna · 2027-01-19 18:00 (MT) · Kuna City Hall Chambers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:6101632c2148:new</id>
-    <title>New meeting: City Council Work Session (2027-01-19 16:30)</title>
-    <updated>2026-11-20T12:00:00Z</updated>
-    <link href="https://meridianid.portal.civicclerk.com/event/102/overview"/>
-    <summary>City of Meridian · 2027-01-19 16:30 (MT) · Meridian City Hall</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:19ec27f7979c:new</id>
-    <title>New meeting: Hearing Examiner (2027-01-04 15:00)</title>
-    <updated>2026-11-20T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/"/>
-    <summary>City of Boise · 2027-01-04 15:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
   </entry>
 </feed>
