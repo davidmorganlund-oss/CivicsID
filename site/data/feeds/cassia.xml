@@ -4,34 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-21T13:16:21-07:00</updated>
+  <updated>2026-12-22T10:58:52-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-  <entry>
-    <id>tag:civicsid.org,2026:f18f3f828c8d:new</id>
-    <title>New meeting: Special City Council Meeting (2026-12-21 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.burleyidaho.org/AgendaCenter"/>
-    <summary>City of Burley · 2026-12-21 19:00 (MT) · Burley City Hall, 1401 Overland Avenue · On the agenda: Public Hearing to consider the filing of a petition for judicial confirmation under the Idaho Judicial Confirmation Law, Title 7, Chapter…; REPORT OF RECENT AND UPCOMING CITY EVENTS</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:f18f3f828c8d:agenda</id>
-    <title>Agenda posted: Special City Council Meeting (2026-12-21 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.burleyidaho.org/AgendaCenter/ViewFile/Agenda/_12212026-501"/>
-    <summary>City of Burley · 2026-12-21 19:00 (MT) · Burley City Hall, 1401 Overland Avenue · On the agenda: Public Hearing to consider the filing of a petition for judicial confirmation under the Idaho Judicial Confirmation Law, Title 7, Chapter…; REPORT OF RECENT AND UPCOMING CITY EVENTS</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:60b84cd11f02:new</id>
-    <title>New meeting: BoCC Regularly Scheduled Meeting (2026-12-21 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cassia.gov/events/101219/"/>
-    <summary>Cassia County · 2026-12-21 09:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:60b84cd11f02:agenda</id>
-    <title>Agenda posted: BoCC Regularly Scheduled Meeting (2026-12-21 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cassia.gov/meetingfiles/101219/agendas/68fc750f01364a4d9e4746d968788737.pdf"/>
-    <summary>Cassia County · 2026-12-21 09:00 (MT)</summary>
-  </entry>
+
 </feed>

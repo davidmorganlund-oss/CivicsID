@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-21T13:16:21-07:00</updated>
+  <updated>2026-12-22T10:58:52-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:d876f00b4ac9:new</id>
@@ -502,33 +502,5 @@
     <updated>2026-11-24T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/"/>
     <summary>City of Boise · 2027-01-13 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:e4ae20f39006:new</id>
-    <title>New meeting: City Council Regular Evening Meeting (2027-01-19 18:00)</title>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/"/>
-    <summary>City of Boise · 2027-01-19 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:e4ae20f39006:cancelled</id>
-    <title>Cancelled: City Council Regular Evening Meeting (2027-01-19 18:00)</title>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/"/>
-    <summary>City of Boise · 2027-01-19 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2261b1493d8f:new</id>
-    <title>New meeting: City Council Work Session (2027-01-19 15:30)</title>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/"/>
-    <summary>City of Boise · 2027-01-19 15:30 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2261b1493d8f:cancelled</id>
-    <title>Cancelled: City Council Work Session (2027-01-19 15:30)</title>
-    <updated>2026-11-21T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/"/>
-    <summary>City of Boise · 2027-01-19 15:30 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
   </entry>
 </feed>

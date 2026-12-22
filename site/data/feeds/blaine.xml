@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-21T13:16:21-07:00</updated>
+  <updated>2026-12-22T10:58:52-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:43b6e131c908:new</id>
@@ -98,13 +98,6 @@
     <summary>City of Ketchum · 2027-01-07 16:30 (MT) · 191 5th Street</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:a1acf1d800ce:agenda</id>
-    <title>Agenda posted: City Council (2026-12-21 19:00)</title>
-    <updated>2026-12-17T12:00:00Z</updated>
-    <link href="https://careyid.portal.civicclerk.com/event/1036/files/agenda/75"/>
-    <summary>City of Carey · 2026-12-21 19:00 (MT) · 20482 N Main Street, Carey · On the agenda: Council meetings will be livestreamed through Zoom. Active online participation during the meeting will be limited to scheduled visitors…; Mayor and Council Reports; Veteran Memorial Committee presentation and update</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:0b27eab9d310:new</id>
     <title>New meeting: City Council (2027-01-19 19:00)</title>
     <updated>2026-12-15T12:00:00Z</updated>
@@ -180,19 +173,5 @@
     <updated>2026-11-22T12:00:00Z</updated>
     <link href="https://careyid.portal.civicclerk.com/event/1024/overview"/>
     <summary>City of Carey · 2027-01-05 19:00 (MT) · 20482 N Main Street, Carey</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2ba23cbe2d32:new</id>
-    <title>New meeting: City Council Meeting (2026-12-21 19:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://careyid.portal.civicclerk.com/event/23/overview"/>
-    <summary>City of Carey · 2026-12-21 19:00 (MT) · 20482 N. Main St., 20482 N Main Street, Carey</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a1acf1d800ce:new</id>
-    <title>New meeting: City Council (2026-12-21 19:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://careyid.portal.civicclerk.com/event/1036/overview"/>
-    <summary>City of Carey · 2026-12-21 19:00 (MT) · 20482 N Main Street, Carey · On the agenda: Council meetings will be livestreamed through Zoom. Active online participation during the meeting will be limited to scheduled visitors…; Mayor and Council Reports; Veteran Memorial Committee presentation and update</summary>
   </entry>
 </feed>

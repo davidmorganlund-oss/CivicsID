@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-21T13:16:21-07:00</updated>
+  <updated>2026-12-22T10:58:52-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:2831429be89b:new</id>
+    <title>New meeting: Alcohol Review Committee - Regular Meeting (2026-12-30 15:00)</title>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <link href="https://nampa.primegov.com/public/portal"/>
+    <summary>City of Nampa · 2026-12-30 15:00 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:b17746572eeb:new</id>
     <title>New meeting: Planning &amp; Zoning Commission - Cancellation Notice (2026-12-29 18:00)</title>
@@ -19,34 +26,6 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://nampa.primegov.com/public/portal"/>
     <summary>City of Nampa · 2026-12-29 18:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:5bfa1476e227:new</id>
-    <title>New meeting: City Council - Regular Meeting (2026-12-21 17:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://nampa.primegov.com/public/portal"/>
-    <summary>City of Nampa · 2026-12-21 17:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:5bfa1476e227:agenda</id>
-    <title>Agenda posted: City Council - Regular Meeting (2026-12-21 17:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://nampa.primegov.com/Portal/Meeting?meetingTemplateId=10376"/>
-    <summary>City of Nampa · 2026-12-21 17:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:10783b0b8ec7:new</id>
-    <title>New meeting: Design Review Committee - Regular Meeting (2026-12-21 12:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://nampa.primegov.com/public/portal"/>
-    <summary>City of Nampa · 2026-12-21 12:30 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:10783b0b8ec7:agenda</id>
-    <title>Agenda posted: Design Review Committee - Regular Meeting (2026-12-21 12:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://nampa.primegov.com/Portal/Meeting?meetingTemplateId=10600"/>
-    <summary>City of Nampa · 2026-12-21 12:30 (MT)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:f1ed88a29487:new</id>
@@ -82,13 +61,6 @@
     <updated>2026-12-17T12:00:00Z</updated>
     <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2027-01-06"/>
     <summary>Canyon County · 2027-01-06 13:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Public hearing to consider a request by Jose Tapia, represented by Silvestre Castaneda, for a Conditional Rezone of approximately 20.12…; Public hearing to consider a preliminary plat for Tillman Ridge Subdivision; Case no. SD2026-0001</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:73f41aba8417:agenda</id>
-    <title>Agenda posted: City Council Meeting (2026-12-21 18:00)</title>
-    <updated>2026-12-17T12:00:00Z</updated>
-    <link href="https://caldwellid.portal.civicclerk.com/event/1029/files/agenda/6318"/>
-    <summary>City of Caldwell · 2026-12-21 18:00 (MT) · Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell · On the agenda: Annexation Ordinance Discussion - Growing Together Idaho; Action Item: Public Hearing for CDBG CAPER: Presentation and public hearing to report on and take comments for the Community Development…; Action Item: Consider Resolution accepting the Community Development Block Grant Program Year 2025 Consolidated Annual Performance and…</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:f599d06d1d8c:new</id>
