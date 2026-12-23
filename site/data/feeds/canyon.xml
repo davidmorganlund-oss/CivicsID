@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-22T10:58:52-07:00</updated>
+  <updated>2026-12-23T10:55:00-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:b2ac443a32dc:new</id>
+    <title>New meeting: Board of County Commissioners (2027-01-12 13:30)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2027-01-12"/>
+    <summary>Canyon County · 2027-01-12 13:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Public hearing to consider a request by Jose Rodriguez for a conditional rezone from an “RR” (Rural Residential) zone to a “CR-C-2”…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4215c252b193:new</id>
+    <title>New meeting: Board of County Commissioners (2027-01-01 08:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2027-01-01"/>
+    <summary>Canyon County · 2027-01-01 08:00 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Commissioners' Office Closed in Observance of the New Year</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:6a82dffc4c83:new</id>
+    <title>New meeting: Board of County Commissioners (2026-12-31 09:30)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-31"/>
+    <summary>Canyon County · 2026-12-31 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items; Meeting with DSD for General Business and to Consider an Action Item; Public Hearing to Consider FY2026 Budget Amendments</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:2831429be89b:new</id>
     <title>New meeting: Alcohol Review Committee - Regular Meeting (2026-12-30 15:00)</title>
@@ -49,13 +70,6 @@
     <summary>Canyon County · 2026-12-24 08:00 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Commissioners' Office Closed</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:9c02788d5988:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-22 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-22"/>
-    <summary>Canyon County · 2026-12-22 14:00 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider an Action Item; Public hearing to Consider Amending Chapter 11, Development Impact Fee, Articles 03, Canyon Highway District No. 4, and 04, CHD4…; Meeting with the Solid Waste Director to Discuss and Receive Direction on the Waste Shredder Feasibility Study</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:2fd1d4436405:new</id>
     <title>New meeting: Board of County Commissioners (2027-01-06 13:30)</title>
     <updated>2026-12-17T12:00:00Z</updated>
@@ -96,12 +110,5 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://caldwellid.portal.civicclerk.com/event/1018/overview"/>
     <summary>City of Caldwell · 2027-02-01 18:00 (MT) · Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a7589b3890fd:new</id>
-    <title>New meeting: Nampa Library Board of Trustees Monthly Meeting (2027-01-13 16:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://nampalibrary.libcal.com/event/17581183"/>
-    <summary>Nampa Public Library · 2027-01-13 16:00 (MT) · Board Room</summary>
   </entry>
 </feed>

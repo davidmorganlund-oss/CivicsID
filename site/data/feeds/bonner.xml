@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-22T10:58:52-07:00</updated>
+  <updated>2026-12-23T10:55:00-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:f186d560e05b:new</id>
+    <title>New meeting: Executive Session - Litigation &amp; Records Exempt (2027-01-05 11:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/104053/"/>
+    <summary>Bonner County · 2027-01-05 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:4b318dabe7da:new</id>
     <title>New meeting: Bonner County Hearing Examiner (2027-01-28 10:00)</title>
@@ -26,13 +33,6 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.bonnercountyid.gov/events/102255/"/>
     <summary>Bonner County · 2027-02-16 09:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:61a3a526cb5e:agenda</id>
-    <title>Agenda posted: Bonner County - Business Meeting (2026-12-22 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.bonnercountyid.gov/meetingfiles/99435/agendas/e0b80330a3b44f978b5da4addbc0cc1e.pdf"/>
-    <summary>Bonner County · 2026-12-22 09:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Liquor License(s): Hot Nobbie Shabu Shabu, Sagle; Vicki Rae’s Pizza, Priest River; The St Bernard, Sandpoint; Ponderay Sunset Mart…; Financial Report 2026 FAIR; Fairgrounds House Asbestos Abatement; $11,538.00 CLERK</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:7fbf45f6fc60:new</id>
@@ -131,19 +131,5 @@
     <updated>2026-11-23T12:00:00Z</updated>
     <link href="https://www.bonnercountyid.gov/events/102358/"/>
     <summary>Bonner County · 2027-01-22 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a64d536dadc6:new</id>
-    <title>New meeting: BCASD Meeting (2027-01-21 11:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.bonnercountyid.gov/events/103526/"/>
-    <summary>Bonner County · 2027-01-21 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:ab7bc5aaa1b4:new</id>
-    <title>New meeting: EMSAC Meeting (2027-01-21 10:00)</title>
-    <updated>2026-11-22T12:00:00Z</updated>
-    <link href="https://www.bonnercountyid.gov/events/102354/"/>
-    <summary>Bonner County · 2027-01-21 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
   </entry>
 </feed>
