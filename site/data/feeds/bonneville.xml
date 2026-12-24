@@ -4,8 +4,64 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-23T10:55:00-07:00</updated>
+  <updated>2026-12-24T10:46:41-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:cbe4614c4921:new</id>
+    <title>New meeting: City Council Work Session (2027-02-22 15:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/Calendar.aspx?EID=4225"/>
+    <summary>City of Idaho Falls · 2027-02-22 15:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:71ed4a4738be:new</id>
+    <title>New meeting: City Council Meeting (2027-02-11 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/Calendar.aspx?EID=4184"/>
+    <summary>City of Idaho Falls · 2027-02-11 18:30 (MT) · City Hall Annex, \</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ff787ca64e90:new</id>
+    <title>New meeting: Idaho Falls Utility Board Meeting (2027-02-10 08:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/Calendar.aspx?EID=4236"/>
+    <summary>City of Idaho Falls · 2027-02-10 08:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:81b2ecc98fdd:new</id>
+    <title>New meeting: City Council Work Session (2027-02-08 15:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/Calendar.aspx?EID=4212"/>
+    <summary>City of Idaho Falls · 2027-02-08 15:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:41132d455e1f:new</id>
+    <title>New meeting: City Council Meeting (2027-01-28 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/Calendar.aspx?EID=4195"/>
+    <summary>City of Idaho Falls · 2027-01-28 18:30 (MT) · City Hall Annex</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:5a6e7e34f2f4:new</id>
+    <title>New meeting: City Council Work Session (2027-01-25 15:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/Calendar.aspx?EID=4224"/>
+    <summary>City of Idaho Falls · 2027-01-25 15:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:172c25b7d7d7:new</id>
+    <title>New meeting: City Council Meeting (2027-01-14 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/Calendar.aspx?EID=4183"/>
+    <summary>City of Idaho Falls · 2027-01-14 18:30 (MT) · City Hall Annex, \</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3dab9d843caf:new</id>
+    <title>New meeting: City Council Work Session **Atypical Day &amp; Time (2027-01-14 16:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.idahofallsidaho.gov/Calendar.aspx?EID=4211"/>
+    <summary>City of Idaho Falls · 2027-01-14 16:30 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:8986a799ac40:new</id>
     <title>New meeting: Board of Commissioners Regular Meeting (2026-12-24 09:00)</title>
@@ -33,13 +89,6 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2027-02-16 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:d36e03e03969:new</id>
-    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-23 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-23 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Tax Charge Corrections; Land Exemption Application; Personal Property Tax Extensions; Review/Decision on the Road and Street Financial Report to be Submitted to the State of Idaho (ACTION ITEM)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:ab754fb55974:new</id>

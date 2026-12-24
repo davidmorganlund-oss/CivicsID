@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-23T10:55:00-07:00</updated>
+  <updated>2026-12-24T10:46:41-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:b6b38735d679:new</id>
+    <title>New meeting: Parks and Recreation Commission (2027-02-22 17:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cdalibrary.libcal.com/event/17667177"/>
+    <summary>City of Coeur d'Alene boards and commissions · 2027-02-22 17:30 (PT) · Community Room (Room 116)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:756a8115c5d5:new</id>
+    <title>New meeting: General Services/ Public Works (2027-02-22 12:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cdalibrary.libcal.com/event/17666996"/>
+    <summary>City of Coeur d'Alene boards and commissions · 2027-02-22 12:00 (PT) · Community Room (Room 116)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:e3c521c3719c:new</id>
     <title>New meeting: Historic Preservation Commission (2027-01-13 15:30)</title>
