@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-24T10:46:41-07:00</updated>
+  <updated>2026-12-25T10:48:07-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:bf5730762222:new</id>
+    <title>New meeting: Board of Commissioner Regular Meeting with Public Works (2027-02-23 10:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
+    <summary>Bonneville County · 2027-02-23 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:469c3e7c5f55:new</id>
+    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-30 09:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
+    <summary>Bonneville County · 2026-12-30 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; PLT-1253 Melaleuca Country Division #2 Final Plat (ACTION ITEM); MGM Condominium Plat (ACTION ITEM); Indigent Services: Executive Session IC 74-206(1)(d) Consider records that are exempt from public disclosure (ACTION ITEM)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:cbe4614c4921:new</id>
     <title>New meeting: City Council Work Session (2027-02-22 15:00)</title>
@@ -61,13 +75,6 @@
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://www.idahofallsidaho.gov/Calendar.aspx?EID=4211"/>
     <summary>City of Idaho Falls · 2027-01-14 16:30 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:8986a799ac40:new</id>
-    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-24 09:00)</title>
-    <updated>2026-12-22T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-24 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Tax Charge Corrections; Acceptance of Request for Retention of County Vessel Funds; Acceptance of Grant Agreement with USFS for Snowmobile Trail Project; Indigent Services: Executive Session IC 74-206(1)(d) Consider records that are exempt from public disclosure (ACTION ITEM)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:1d765c56d3aa:new</id>

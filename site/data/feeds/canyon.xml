@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-24T10:46:41-07:00</updated>
+  <updated>2026-12-25T10:48:07-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:f84b2107d0fe:new</id>
+    <title>New meeting: Board of County Commissioners (2027-01-14 13:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2027-01-14"/>
+    <summary>Canyon County · 2027-01-14 13:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Public hearing to consider a request by Allen &amp; Victoria Surico, represented by Orton Engineering, for a Conditional Rezone from an “A”…; Public hearing to consider a request from Evan Westensee for a Conditional Rezone of approximately 6.05 acres from an “A” (Agricultural)…</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:b2ac443a32dc:new</id>
     <title>New meeting: Board of County Commissioners (2027-01-12 13:30)</title>
@@ -61,13 +68,6 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-25"/>
     <summary>Canyon County · 2026-12-25 08:00 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Commissioners' Office closed in observance of Christmas</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:8d6ae0d2a6c8:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-24 08:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-24"/>
-    <summary>Canyon County · 2026-12-24 08:00 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Commissioners' Office Closed</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:2fd1d4436405:new</id>

@@ -4,7 +4,7 @@ PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Gem County
 BEGIN:VEVENT
 UID:9c9938f8c580@civicsid
-DTSTAMP:20261224T174641Z
+DTSTAMP:20261225T174807Z
 DTSTART:20261228T153000Z
 DTEND:20261228T163000Z
 SUMMARY:Board of County Commissioners (Gem County)
@@ -15,7 +15,7 @@ URL:https://www.gemcounty.org/12-28%20%26%2029-26%20Commissioner%20Agenda.p
 END:VEVENT
 BEGIN:VEVENT
 UID:b7815c6f9dff@civicsid
-DTSTAMP:20261224T174641Z
+DTSTAMP:20261225T174807Z
 DTSTART:20270113T003000Z
 DTEND:20270113T013000Z
 SUMMARY:City Council Regular Meeting (City of Emmett)
@@ -24,7 +24,7 @@ URL:https://www.cityofemmett.org/meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:1da25f2b89f8@civicsid
-DTSTAMP:20261224T174641Z
+DTSTAMP:20261225T174807Z
 DTSTART:20270127T003000Z
 DTEND:20270127T013000Z
 SUMMARY:City Council Regular Meeting (City of Emmett)
@@ -33,9 +33,18 @@ URL:https://www.cityofemmett.org/meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:4b85cbb4164e@civicsid
-DTSTAMP:20261224T174641Z
+DTSTAMP:20261225T174807Z
 DTSTART:20270210T003000Z
 DTEND:20270210T013000Z
+SUMMARY:City Council Regular Meeting (City of Emmett)
+LOCATION:City Council Room\, 501 E. Main Street\, Emmett
+URL:https://www.cityofemmett.org/meeting
+END:VEVENT
+BEGIN:VEVENT
+UID:0cbc4b3b4c60@civicsid
+DTSTAMP:20261225T174807Z
+DTSTART:20270224T003000Z
+DTEND:20270224T013000Z
 SUMMARY:City Council Regular Meeting (City of Emmett)
 LOCATION:City Council Room\, 501 E. Main Street\, Emmett
 URL:https://www.cityofemmett.org/meeting

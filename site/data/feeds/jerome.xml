@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-24T10:46:41-07:00</updated>
+  <updated>2026-12-25T10:48:07-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:a8e1eb572aee:new</id>
+    <title>New meeting: Commissioners Meeting (2026-12-29)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter"/>
+    <summary>Jerome County · 2026-12-29 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a8e1eb572aee:agenda</id>
+    <title>Agenda posted: Commissioners Meeting (2026-12-29)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter/ViewFile/Agenda/_12292026-1743"/>
+    <summary>Jerome County · 2026-12-29 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:6dd5baf4915a:new</id>
+    <title>New meeting: Commissioners Meeting (2026-12-28)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter"/>
+    <summary>Jerome County · 2026-12-28 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:6dd5baf4915a:agenda</id>
+    <title>Agenda posted: Commissioners Meeting (2026-12-28)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.jeromecountyid.us/AgendaCenter/ViewFile/Agenda/_12282026-1742"/>
+    <summary>Jerome County · 2026-12-28 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:8e9f1f3c01e5:new</id>
     <title>New meeting: City Council Meeting (2027-02-16 17:30)</title>

@@ -4,7 +4,20 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-24T10:46:41-07:00</updated>
+  <updated>2026-12-25T10:48:07-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicsid.org,2026:3f230eb3d08e:new</id>
+    <title>New meeting: Regular Session Board of County Commissioners (2026-12-28 10:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.goodingcounty.org/AgendaCenter"/>
+    <summary>Gooding County · 2026-12-28 10:00 (MT) · 145 7th Avenue East, Gooding · On the agenda: Communicate with risk manager/insurer regarding pending/imminently -likely claims Any person requiring special accommodations to…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3f230eb3d08e:agenda</id>
+    <title>Agenda posted: Regular Session Board of County Commissioners (2026-12-28 10:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.goodingcounty.org/AgendaCenter/ViewFile/Agenda/_12282026-933"/>
+    <summary>Gooding County · 2026-12-28 10:00 (MT) · 145 7th Avenue East, Gooding · On the agenda: Communicate with risk manager/insurer regarding pending/imminently -likely claims Any person requiring special accommodations to…</summary>
+  </entry>
 </feed>
