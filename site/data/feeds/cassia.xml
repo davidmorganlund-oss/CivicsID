@@ -4,22 +4,8 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-25T10:48:07-07:00</updated>
+  <updated>2026-12-26T09:51:59-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-  <entry>
-    <id>tag:civicsid.org,2026:aced57f9adf6:new</id>
-    <title>New meeting: Special City Council Meeting 5:00 p.m. (2026-12-29 19:00)</title>
-    <updated>2026-12-25T12:00:00Z</updated>
-    <link href="https://www.burleyidaho.org/AgendaCenter"/>
-    <summary>City of Burley · 2026-12-29 19:00 (MT) · Burley City Hall, 1401 Overland Avenue · On the agenda: Public Hearing for the approval of the proposed Burley Industrial Wastewater Treatment Plant Preliminary Engineering Report and…; Approval of Master Agreement for Professional Services with Forsgren Associates (Apex Companies); REPORT OF RECENT AND UPCOMING CITY EVENTS</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:aced57f9adf6:agenda</id>
-    <title>Agenda posted: Special City Council Meeting 5:00 p.m. (2026-12-29 19:00)</title>
-    <updated>2026-12-25T12:00:00Z</updated>
-    <link href="https://www.burleyidaho.org/AgendaCenter/ViewFile/Agenda/_12292026-502"/>
-    <summary>City of Burley · 2026-12-29 19:00 (MT) · Burley City Hall, 1401 Overland Avenue · On the agenda: Public Hearing for the approval of the proposed Burley Industrial Wastewater Treatment Plant Preliminary Engineering Report and…; Approval of Master Agreement for Professional Services with Forsgren Associates (Apex Companies); REPORT OF RECENT AND UPCOMING CITY EVENTS</summary>
-  </entry>
   <entry>
     <id>tag:civicsid.org,2026:537198f9d71c:new</id>
     <title>New meeting: Special City Council Meeting 5:30 p.m. (2026-12-29 19:00)</title>
@@ -33,5 +19,19 @@
     <updated>2026-12-25T12:00:00Z</updated>
     <link href="https://www.burleyidaho.org/AgendaCenter/ViewFile/Agenda/_12292026-503"/>
     <summary>City of Burley · 2026-12-29 19:00 (MT) · Burley City Hall, 1401 Overland Avenue</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:aced57f9adf6:new</id>
+    <title>New meeting: Special City Council Meeting 5:00 p.m. (2026-12-29 19:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.burleyidaho.org/AgendaCenter"/>
+    <summary>City of Burley · 2026-12-29 19:00 (MT) · Burley City Hall, 1401 Overland Avenue · On the agenda: Public Hearing for the approval of the proposed Burley Industrial Wastewater Treatment Plant Preliminary Engineering Report and…; Approval of Master Agreement for Professional Services with Forsgren Associates (Apex Companies); REPORT OF RECENT AND UPCOMING CITY EVENTS</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:aced57f9adf6:agenda</id>
+    <title>Agenda posted: Special City Council Meeting 5:00 p.m. (2026-12-29 19:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.burleyidaho.org/AgendaCenter/ViewFile/Agenda/_12292026-502"/>
+    <summary>City of Burley · 2026-12-29 19:00 (MT) · Burley City Hall, 1401 Overland Avenue · On the agenda: Public Hearing for the approval of the proposed Burley Industrial Wastewater Treatment Plant Preliminary Engineering Report and…; Approval of Master Agreement for Professional Services with Forsgren Associates (Apex Companies); REPORT OF RECENT AND UPCOMING CITY EVENTS</summary>
   </entry>
 </feed>

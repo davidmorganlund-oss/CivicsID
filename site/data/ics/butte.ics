@@ -4,7 +4,7 @@ PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Butte County
 BEGIN:VEVENT
 UID:093f63b4cad4@civicsid
-DTSTAMP:20261225T174807Z
+DTSTAMP:20261226T165159Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:Board of County Commissioners (Butte County)
 LOCATION:
@@ -12,7 +12,7 @@ URL:https://buttecountyid.us/butte-county-public-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:ed9f8335e047@civicsid
-DTSTAMP:20261225T174807Z
+DTSTAMP:20261226T165159Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Board of County Commissioners (Butte County)
 LOCATION:
@@ -20,7 +20,7 @@ URL:https://buttecountyid.us/butte-county-public-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:34011a3aa2f1@civicsid
-DTSTAMP:20261225T174807Z
+DTSTAMP:20261226T165159Z
 DTSTART;VALUE=DATE:20270125
 SUMMARY:Board of County Commissioners (Butte County)
 LOCATION:
@@ -28,7 +28,7 @@ URL:https://buttecountyid.us/butte-county-public-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:afebbde1e9ab@civicsid
-DTSTAMP:20261225T174807Z
+DTSTAMP:20261226T165159Z
 DTSTART;VALUE=DATE:20270208
 SUMMARY:Board of County Commissioners (Butte County)
 LOCATION:
@@ -36,7 +36,7 @@ URL:https://buttecountyid.us/butte-county-public-meetings/
 END:VEVENT
 BEGIN:VEVENT
 UID:b53d55dc18d7@civicsid
-DTSTAMP:20261225T174807Z
+DTSTAMP:20261226T165159Z
 DTSTART;VALUE=DATE:20270222
 SUMMARY:Board of County Commissioners (Butte County)
 LOCATION:

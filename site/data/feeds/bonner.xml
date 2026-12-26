@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-25T10:48:07-07:00</updated>
+  <updated>2026-12-26T09:51:59-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:a5ad39f2fb0e:new</id>
+    <title>New meeting: Tax Cancellations (2027-02-24 09:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/102294/"/>
+    <summary>Bonner County · 2027-02-24 09:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a5ad39f2fb0e:cancelled</id>
+    <title>Cancelled: Tax Cancellations (2027-02-24 09:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/102294/"/>
+    <summary>Bonner County · 2027-02-24 09:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:b57e3bef76dc:new</id>
     <title>New meeting: Bonner County Business Meeting (2027-02-23 09:00)</title>

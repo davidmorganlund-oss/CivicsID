@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-25T10:48:07-07:00</updated>
+  <updated>2026-12-26T09:51:59-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:f84b2107d0fe:new</id>
@@ -61,13 +61,6 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://caldwellid.portal.civicclerk.com/event/1031/overview"/>
     <summary>City of Caldwell · 2027-02-16 18:00 (MT) · Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:d4062990abfa:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-25 08:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-25"/>
-    <summary>Canyon County · 2026-12-25 08:00 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Commissioners' Office closed in observance of Christmas</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:2fd1d4436405:new</id>
