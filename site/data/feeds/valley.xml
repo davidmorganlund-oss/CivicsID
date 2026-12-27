@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-26T09:51:59-07:00</updated>
+  <updated>2026-12-27T10:23:48-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:b9bf60264152:new</id>
+    <title>New meeting: Regular City Council Meeting (2027-02-25 17:30)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2401"/>
+    <summary>City of McCall · 2027-02-25 17:30 (MT) · Community Room, 218 Park Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:7c7271dadbc1:agenda</id>
     <title>Agenda posted: Valley County Commissioners (2026-12-28 09:00)</title>
@@ -250,12 +257,5 @@
     <updated>2026-12-03T12:00:00Z</updated>
     <link href="https://www.valleycountyid.gov/events/18448/"/>
     <summary>Valley County · 2027-02-01 09:00 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:2990f3277967:new</id>
-    <title>New meeting: Recreation Advisory Council meeting (2027-01-25 17:30)</title>
-    <updated>2026-11-26T12:00:00Z</updated>
-    <link href="https://www.valleycountyid.gov/events/17724/"/>
-    <summary>Valley County · 2027-01-25 17:30 (MT)</summary>
   </entry>
 </feed>
