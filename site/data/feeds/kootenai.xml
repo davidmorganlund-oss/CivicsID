@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-27T10:23:48-07:00</updated>
+  <updated>2026-12-28T14:31:11-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:e3c3556038c1:agenda</id>
+    <title>Agenda posted: Hearing Examiner: Community Development - Public Hearing (2027-01-07 18:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_01072027-6208"/>
+    <summary>Kootenai County · 2027-01-07 18:00 (PT) · 451 N Government Way · On the agenda: CUP24-0010 Heiberger Storage Justus Mac George</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4cf6bbeafbb4:new</id>
+    <title>New meeting: LJSD Policy Committee (2027-01-04 18:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2129?meeting=783956"/>
+    <summary>Lakeland Joint School District 272 · 2027-01-04 18:00 (PT) · Administrative Offices, 15506 N. Washington St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3da13e3d3288:agenda</id>
+    <title>Agenda posted: BOCC: Business Meeting (2026-12-30 14:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12302026-6206"/>
+    <summary>Kootenai County · 2026-12-30 14:00 (PT) · 451 Government Way · On the agenda: Motorola Flex Subscription Proposal / Contract - 5 Years / Motorola Solutions / 9 1 1; Financial/Budget: BoCC Appropriation, Finding of Necessity &amp; Authorization/Delegation to Contract for Outside Attorney Services / Assessor; Resolution 2026-108 / Classify Records - Background Applications / Sheriff</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:1df66d4a4c2e:agenda</id>
+    <title>Agenda posted: BOCC: Status Update (2026-12-30 10:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12302026-6207"/>
+    <summary>Kootenai County · 2026-12-30 10:00 (PT) · 451 Government Way · On the agenda: ICRMP Update (Discussion) Leslie Duncan</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:768b5426cae3:new</id>
     <title>New meeting: BOCC: Community Development (2027-02-25 10:00)</title>
@@ -221,14 +249,14 @@
     <title>New meeting: BOCC: Business Meeting (2026-12-30 14:00)</title>
     <updated>2026-12-07T12:00:00Z</updated>
     <link href="https://www.kcgov.us/Calendar.aspx?EID=4943"/>
-    <summary>Kootenai County · 2026-12-30 14:00 (PT) · 451 Government Way</summary>
+    <summary>Kootenai County · 2026-12-30 14:00 (PT) · 451 Government Way · On the agenda: Motorola Flex Subscription Proposal / Contract - 5 Years / Motorola Solutions / 9 1 1; Financial/Budget: BoCC Appropriation, Finding of Necessity &amp; Authorization/Delegation to Contract for Outside Attorney Services / Assessor; Resolution 2026-108 / Classify Records - Background Applications / Sheriff</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:1df66d4a4c2e:new</id>
     <title>New meeting: BOCC: Status Update (2026-12-30 10:00)</title>
     <updated>2026-12-07T12:00:00Z</updated>
     <link href="https://www.kcgov.us/Calendar.aspx?EID=4891"/>
-    <summary>Kootenai County · 2026-12-30 10:00 (PT) · 451 Government Way</summary>
+    <summary>Kootenai County · 2026-12-30 10:00 (PT) · 451 Government Way · On the agenda: ICRMP Update (Discussion) Leslie Duncan</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:01714e905145:new</id>
@@ -299,33 +327,5 @@
     <updated>2026-11-29T12:00:00Z</updated>
     <link href="https://www.kcgov.us/Calendar.aspx?EID=5588"/>
     <summary>Kootenai County · 2027-01-28 10:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:673fb23f310a:new</id>
-    <title>New meeting: Parks, Recreation &amp; Urban Forestry Commission Meeting (2027-01-26 18:00)</title>
-    <updated>2026-11-27T12:00:00Z</updated>
-    <link href="https://www.postfalls.gov/Calendar.aspx?EID=847"/>
-    <summary>City of Post Falls · 2027-01-26 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a7a80e3fa668:new</id>
-    <title>New meeting: BOCC: Business Meeting (2027-01-26 14:00)</title>
-    <updated>2026-11-27T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5286"/>
-    <summary>Kootenai County · 2027-01-26 14:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:b1db9e5f01d8:new</id>
-    <title>New meeting: Friends of the Library Meeting (2027-01-26 10:30)</title>
-    <updated>2026-11-27T12:00:00Z</updated>
-    <link href="https://cdalibrary.libcal.com/event/16011087"/>
-    <summary>Coeur d'Alene Public Library · 2027-01-26 10:30 (PT) · Gozzer Conference Room (Room 132)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:3df730fe797c:new</id>
-    <title>New meeting: BOCC: Status Update (2027-01-26 10:00)</title>
-    <updated>2026-11-27T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5338"/>
-    <summary>Kootenai County · 2027-01-26 10:00 (PT) · 451 N Government Way</summary>
   </entry>
 </feed>

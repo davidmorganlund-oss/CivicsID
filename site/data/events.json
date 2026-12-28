@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T10:23:48-07:00",
+ "generated": "2026-12-28T14:31:11-07:00",
  "events": [
   {
    "id": "6a04ff35e268",
@@ -475,9 +475,10 @@
    "all_day": false,
    "location": "",
    "url": "https://www.minidoka.id.us/Calendar.aspx?EID=918",
-   "agenda_url": "",
+   "agenda_url": "https://www.minidoka.id.us/AgendaCenter/ViewFile/Agenda/_12282026-1205",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 4
   },
   {
    "id": "3f230eb3d08e",
@@ -1325,9 +1326,14 @@
    "all_day": false,
    "location": "451 Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=4891",
-   "agenda_url": "",
+   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12302026-6207",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "ICRMP Update (Discussion) Leslie Duncan"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 4
   },
   {
    "id": "3da13e3d3288",
@@ -1343,9 +1349,17 @@
    "all_day": false,
    "location": "451 Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=4943",
-   "agenda_url": "",
+   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_12302026-6206",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Motorola Flex Subscription Proposal / Contract - 5 Years / Motorola Solutions / 9 1 1",
+    "Financial/Budget: BoCC Appropriation, Finding of Necessity & Authorization/Delegation to Contract for Outside Attorney Services / Assessor",
+    "Resolution 2026-108 / Classify Records - Background Applications / Sheriff"
+   ],
+   "highlights_more": 2,
+   "agenda_text": "Motorola Flex Subscription Proposal / Contract - 5 Years / Motorola Solutions / 9 1 1 \u00b7 Financial/Budget: BoCC Appropriation, Finding of Necessity & Authorization/Delegation to Contract for Outside Attorney Services / Assessor \u00b7 Resolution 2026-108 / Classify Records - Background Applications / Sheriff \u00b7 Resolution 2026-109 / Destroy Records - Background Applications / Sheriff \u00b7 Board Approval Request",
+   "agenda_read": 4
   },
   {
    "id": "2831429be89b",
@@ -1403,10 +1417,11 @@
    "cancelled": false,
    "highlights": [
     "Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items",
-    "Meeting with DSD for General Business and to Consider an Action Item",
-    "Public Hearing to Consider FY2026 Budget Amendments"
+    "Meeting to Consider Matters Related to County Assistance",
+    "Meeting with DSD for General Business and to Consider an Action Item"
    ],
-   "highlights_more": 0
+   "highlights_more": 1,
+   "agenda_text": "Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items \u00b7 Meeting to Consider Matters Related to County Assistance \u00b7 Meeting with DSD for General Business and to Consider an Action Item \u00b7 Public Hearing to Consider FY2026 Budget Amendments"
   },
   {
    "id": "4215c252b193",
@@ -1686,8 +1701,8 @@
    "end": "2027-01-04T17:00:00-07:00",
    "all_day": false,
    "location": "City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd",
-   "url": "https://pub-cityofboise.escribemeetings.com/",
-   "agenda_url": "",
+   "url": "https://pub-cityofboise.escribemeetings.com/MeetingsCalendarView.aspx/Meeting?Id=ca493f45-6ee0-483b-add2-fddce54cc632",
+   "agenda_url": "https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=ca493f45-6ee0-483b-add2-fddce54cc632&Agenda=Agenda&lang=English",
    "note": "",
    "cancelled": false
   },
@@ -1875,6 +1890,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "4cf6bbeafbb4",
+   "title": "LJSD Policy Committee",
+   "host": "Lakeland Joint School District 272",
+   "source": "lakeland-schools",
+   "area": "Rathdrum",
+   "county": "Kootenai",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-04T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Administrative Offices, 15506 N. Washington St.",
+   "url": "https://meetings.boardbook.org/Public/Agenda/2129?meeting=783956",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "b65a0a8602c7",
@@ -3409,9 +3442,14 @@
    "all_day": false,
    "location": "451 N Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=5618",
-   "agenda_url": "",
+   "agenda_url": "https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_01072027-6208",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "CUP24-0010 Heiberger Storage Justus Mac George"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 4
   },
   {
    "id": "f2343eef2613",
@@ -8424,24 +8462,6 @@
    "cancelled": false
   },
   {
-   "id": "a6acc6bcc629",
-   "title": "Planning & Zoning Commission",
-   "host": "City of Ketchum",
-   "source": "ketchum",
-   "area": "Ketchum",
-   "county": "Blaine",
-   "tz": "MT",
-   "category": "council",
-   "start": "2027-01-21T16:30:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "191 5th Street",
-   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1404",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "2f295a84dfda",
    "title": "Special Board Meeting",
    "host": "Blaine County School District 61",
@@ -12112,24 +12132,6 @@
    "regular": true
   },
   {
-   "id": "47adbbc65946",
-   "title": "Planning & Zoning Commission",
-   "host": "City of Ketchum",
-   "source": "ketchum",
-   "area": "Ketchum",
-   "county": "Blaine",
-   "tz": "MT",
-   "category": "council",
-   "start": "2027-02-04T16:30:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "191 5th Street",
-   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1412",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "9925e25aed1b",
    "title": "Library Board of Trustees",
    "host": "Mountain Home Public Library",
@@ -12164,24 +12166,6 @@
    "url": "https://moscowid.portal.civicclerk.com/event/3790/overview",
    "agenda_url": "",
    "note": "First Thursday of the month at 5:15 PM",
-   "cancelled": false
-  },
-  {
-   "id": "0d8ee5322dda",
-   "title": "City Council",
-   "host": "City of Ketchum",
-   "source": "ketchum",
-   "area": "Ketchum",
-   "county": "Blaine",
-   "tz": "MT",
-   "category": "council",
-   "start": "2027-02-04T17:30:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "191 5th Street",
-   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=828",
-   "agenda_url": "",
-   "note": "",
    "cancelled": false
   },
   {
@@ -16534,24 +16518,6 @@
    "cancelled": false
   },
   {
-   "id": "f5a28f8c90de",
-   "title": "Traffic Authority",
-   "host": "City of Ketchum",
-   "source": "ketchum",
-   "area": "Ketchum",
-   "county": "Blaine",
-   "tz": "MT",
-   "category": "council",
-   "start": "2027-02-18T09:00:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "191 5th Street West",
-   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=916",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "195a7eb80374",
    "title": "Post Falls Urban Renewal Agency Meeting",
    "host": "City of Post Falls",
@@ -16710,24 +16676,6 @@
    "all_day": false,
    "location": "451 N Government Way",
    "url": "https://www.kcgov.us/Calendar.aspx?EID=5411",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "b3621c9fdc09",
-   "title": "Planning & Zoning Commission",
-   "host": "City of Ketchum",
-   "source": "ketchum",
-   "area": "Ketchum",
-   "county": "Blaine",
-   "tz": "MT",
-   "category": "council",
-   "start": "2027-02-18T16:30:00-07:00",
-   "end": null,
-   "all_day": false,
-   "location": "191 5th Street",
-   "url": "https://ketchumidaho.gov/Calendar.aspx?EID=1414",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -18622,6 +18570,25 @@
    "all_day": false,
    "location": "St. Anthony city building, 420 N. Bridge Street",
    "url": "https://www.cityofstanthony.org/page/city-council",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
+   "id": "1107e9163f97",
+   "title": "Bingham County Commission",
+   "host": "Bingham County",
+   "source": "bingham-county",
+   "area": "countywide",
+   "county": "Bingham",
+   "tz": "MT",
+   "category": "council",
+   "start": "2027-02-26T08:15:00-07:00",
+   "end": null,
+   "all_day": false,
+   "location": "501 N. Maple, Blackfoot",
+   "url": "https://www.binghamid.gov/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
