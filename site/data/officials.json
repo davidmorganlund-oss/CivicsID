@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:36:00-07:00",
+ "generated": "2026-12-29T11:55:38-07:00",
  "legislators": {
   "26": {
    "senate": [
@@ -14,15 +14,15 @@
     {
      "name": "Anita Janis",
      "party": "Democrat",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1174",
+     "email": "ajanis@house.idaho.gov",
      "seat": "A"
     },
     {
      "name": "Kevin Marsh",
      "party": "Democrat",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1032",
+     "email": "kmarsh@house.idaho.gov",
      "seat": "B"
     }
    ]
@@ -40,8 +40,8 @@
     {
      "name": "Megan Woller",
      "party": "Democrat",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1083",
+     "email": "mwoller@house.idaho.gov",
      "seat": "A"
     },
     {
@@ -196,8 +196,8 @@
     {
      "name": "Kim Royer",
      "party": "Republican",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1166",
+     "email": "kroyer@house.idaho.gov",
      "seat": "A"
     },
     {
@@ -240,8 +240,8 @@
     {
      "name": "Brent Reinke",
      "party": "Republican",
-     "phone": "",
-     "email": ""
+     "phone": "208-332-1347",
+     "email": "breinke@senate.idaho.gov"
     }
    ],
    "house": [
@@ -255,8 +255,8 @@
     {
      "name": "Chance Requa",
      "party": "Republican",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1061",
+     "email": "crequa@house.idaho.gov",
      "seat": "B"
     }
    ]
@@ -411,8 +411,8 @@
     {
      "name": "Debbie Geyer",
      "party": "Republican",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1044",
+     "email": "dgeyer@house.idaho.gov",
      "seat": "B"
     }
    ]
@@ -474,23 +474,23 @@
     {
      "name": "Casey Swensen",
      "party": "Republican",
-     "phone": "",
-     "email": ""
+     "phone": "208-332-1318",
+     "email": "cswensen@senate.idaho.gov"
     }
    ],
    "house": [
     {
      "name": "Grayson Stone",
      "party": "Republican",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1188",
+     "email": "gstone@house.idaho.gov",
      "seat": "A"
     },
     {
      "name": "Cherie Vollmer",
      "party": "Republican",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1182",
+     "email": "cvollmer@house.idaho.gov",
      "seat": "B"
     }
    ]
@@ -612,8 +612,8 @@
     {
      "name": "Jane Sauter",
      "party": "Republican",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1035",
+     "email": "jsauter@house.idaho.gov",
      "seat": "A"
     },
     {
@@ -734,8 +734,8 @@
     {
      "name": "Nancy Gregory",
      "party": "Democrat",
-     "phone": "",
-     "email": ""
+     "phone": "208-332-1407",
+     "email": "ngregory@senate.idaho.gov"
     }
    ],
    "house": [
@@ -749,8 +749,8 @@
     {
      "name": "Jae Etchart",
      "party": "Democrat",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1176",
+     "email": "jetchart@house.idaho.gov",
      "seat": "B"
     }
    ]
@@ -846,8 +846,8 @@
     {
      "name": "Kelly Walton",
      "party": "Republican",
-     "phone": "",
-     "email": "",
+     "phone": "208-332-1037",
+     "email": "kwalton@house.idaho.gov",
      "seat": "A"
     },
     {

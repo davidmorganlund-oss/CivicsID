@@ -4,28 +4,56 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-28T14:31:11-07:00</updated>
+  <updated>2026-12-29T11:51:47-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:8fa8f75fecbb:new</id>
+    <title>New meeting: Weiser Ambulance District (2027-02-16 10:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/Calendar.aspx?EID=1715"/>
+    <summary>Washington County · 2027-02-16 10:00 (MT) · 256 East Court Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:47dda96204b1:new</id>
+    <title>New meeting: Weiser Ambulance District (2027-02-01 10:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/Calendar.aspx?EID=1714"/>
+    <summary>Washington County · 2027-02-01 10:00 (MT) · 256 East Court Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:994d9eccd1a6:new</id>
+    <title>New meeting: Weiser Ambulance District (2027-01-19 10:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/Calendar.aspx?EID=1713"/>
+    <summary>Washington County · 2027-01-19 10:00 (MT) · 256 East Court Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:bb719c6aa071:new</id>
+    <title>New meeting: Washington County Commissioners (2027-01-19 08:45)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/Calendar.aspx?EID=1512"/>
+    <summary>Washington County · 2027-01-19 08:45 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:21964b51f45e:new</id>
+    <title>New meeting: Weiser Ambulance District (2027-01-04 10:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/Calendar.aspx?EID=1712"/>
+    <summary>Washington County · 2027-01-04 10:00 (MT) · 256 East Court Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:21964b51f45e:agenda</id>
+    <title>Agenda posted: Weiser Ambulance District (2027-01-04 10:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/AgendaCenter/ViewFile/Agenda/_01042027-1465"/>
+    <summary>Washington County · 2027-01-04 10:00 (MT) · 256 East Court Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:8a516e40490c:new</id>
     <title>New meeting: Washington County Commissioners (2027-02-22 08:45)</title>
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://www.co.washington.id.us/Calendar.aspx?EID=1517"/>
     <summary>Washington County · 2027-02-22 08:45 (MT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:0a0b6f0601f0:agenda</id>
-    <title>Agenda posted: Weiser Ambulance District Meeting (2026-12-28 10:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://www.co.washington.id.us/AgendaCenter/ViewFile/Agenda/_12282026-1463"/>
-    <summary>Washington County · 2026-12-28 10:00 (MT) · 256 E. Court Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:a2cadcbf915f:agenda</id>
-    <title>Agenda posted: Washington County Commissioners (2026-12-28 08:45)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://www.co.washington.id.us/AgendaCenter/ViewFile/Agenda/_12282026-1462"/>
-    <summary>Washington County · 2026-12-28 08:45 (MT)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:05e4e4516cff:new</id>

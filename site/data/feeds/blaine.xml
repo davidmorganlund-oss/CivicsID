@@ -4,15 +4,8 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-28T14:31:11-07:00</updated>
+  <updated>2026-12-29T11:51:47-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-  <entry>
-    <id>tag:civicsid.org,2026:43b6e131c908:new</id>
-    <title>New meeting: City Council (2027-02-18 17:30)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=880"/>
-    <summary>City of Ketchum · 2027-02-18 17:30 (MT) · 191 5th Street</summary>
-  </entry>
   <entry>
     <id>tag:civicsid.org,2026:2f295a84dfda:new</id>
     <title>New meeting: Special Board Meeting (2027-01-21 17:00)</title>
@@ -70,25 +63,11 @@
     <summary>City of Carey · 2027-01-19 19:00 (MT) · 20482 N Main Street, Carey</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:bb816a93a6f1:new</id>
-    <title>New meeting: Traffic Authority (2027-01-21 09:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=920"/>
-    <summary>City of Ketchum · 2027-01-21 09:00 (MT) · 191 5th Street West</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:b73d977a5fac:new</id>
     <title>New meeting: Planning and Zoning Meeting (2027-02-02 19:00)</title>
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://careyid.portal.civicclerk.com/event/1025/overview"/>
     <summary>City of Carey · 2027-02-02 19:00 (MT) · 20482 N Main Street, Carey</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:ec51873b4dd3:new</id>
-    <title>New meeting: City Council (2027-01-21 17:30)</title>
-    <updated>2026-12-04T12:00:00Z</updated>
-    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=878"/>
-    <summary>City of Ketchum · 2027-01-21 17:30 (MT) · 191 5th Street</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:66433ea71dff:new</id>

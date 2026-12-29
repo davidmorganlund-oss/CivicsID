@@ -3,35 +3,24 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Clearwater County
 BEGIN:VEVENT
-UID:2901b5ba32f4@civicsid
-DTSTAMP:20261228T213111Z
-DTSTART:20261228T160000Z
-DTEND:20261228T170000Z
-SUMMARY:Board of County Commissioners (Clearwater County)
+UID:3964216ad0a0@civicsid
+DTSTAMP:20261229T185147Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:Commissioner's Meeting (Clearwater County)
 LOCATION:
 URL:https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php
 END:VEVENT
 BEGIN:VEVENT
-UID:bc127de19fc0@civicsid
-DTSTAMP:20261228T213111Z
-DTSTART:20270104T160000Z
-DTEND:20270104T170000Z
-SUMMARY:Board of County Commissioners (Clearwater County)
-LOCATION:
-URL:https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php
-END:VEVENT
-BEGIN:VEVENT
-UID:b885c7e1c1cb@civicsid
-DTSTAMP:20261228T213111Z
-DTSTART:20270111T160000Z
-DTEND:20270111T170000Z
-SUMMARY:Board of County Commissioners (Clearwater County)
+UID:4aeed6d7eb92@civicsid
+DTSTAMP:20261229T185147Z
+DTSTART;VALUE=DATE:20270111
+SUMMARY:Commissioner's Meeting (Clearwater County)
 LOCATION:
 URL:https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php
 END:VEVENT
 BEGIN:VEVENT
 UID:e2fafe14207f@civicsid
-DTSTAMP:20261228T213111Z
+DTSTAMP:20261229T185147Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:Library Board of Trustees (Clearwater County Free Library District)
@@ -41,7 +30,7 @@ URL:https://ccfldatweippe.lili.org/about-us/board-of-trustees/board-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:e0b298c380eb@civicsid
-DTSTAMP:20261228T213111Z
+DTSTAMP:20261229T185147Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Council Meeting (City of Orofino)
@@ -49,17 +38,24 @@ LOCATION:Orofino City Hall
 URL:https://cityoforofino.org/document-center/
 END:VEVENT
 BEGIN:VEVENT
-UID:ca157718e21c@civicsid
-DTSTAMP:20261228T213111Z
-DTSTART:20270125T160000Z
-DTEND:20270125T170000Z
-SUMMARY:Board of County Commissioners (Clearwater County)
+UID:f1c119e904d7@civicsid
+DTSTAMP:20261229T185147Z
+DTSTART;VALUE=DATE:20270119
+SUMMARY:Commissioner's Meeting (Clearwater County)
+LOCATION:
+URL:https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php
+END:VEVENT
+BEGIN:VEVENT
+UID:88555a02c304@civicsid
+DTSTAMP:20261229T185147Z
+DTSTART;VALUE=DATE:20270125
+SUMMARY:Commissioner's Meeting (Clearwater County)
 LOCATION:
 URL:https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php
 END:VEVENT
 BEGIN:VEVENT
 UID:fe1cf540cd51@civicsid
-DTSTAMP:20261228T213111Z
+DTSTAMP:20261229T185147Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:City Council Meeting (City of Orofino)
@@ -67,26 +63,24 @@ LOCATION:Orofino City Hall
 URL:https://cityoforofino.org/document-center/
 END:VEVENT
 BEGIN:VEVENT
-UID:818181b23df2@civicsid
-DTSTAMP:20261228T213111Z
-DTSTART:20270201T160000Z
-DTEND:20270201T170000Z
-SUMMARY:Board of County Commissioners (Clearwater County)
+UID:855f39e74890@civicsid
+DTSTAMP:20261229T185147Z
+DTSTART;VALUE=DATE:20270201
+SUMMARY:Commissioner's Meeting (Clearwater County)
 LOCATION:
 URL:https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php
 END:VEVENT
 BEGIN:VEVENT
-UID:0fbf6a9ddf05@civicsid
-DTSTAMP:20261228T213111Z
-DTSTART:20270208T160000Z
-DTEND:20270208T170000Z
-SUMMARY:Board of County Commissioners (Clearwater County)
+UID:669f923691c4@civicsid
+DTSTAMP:20261229T185147Z
+DTSTART;VALUE=DATE:20270208
+SUMMARY:Commissioner's Meeting (Clearwater County)
 LOCATION:
 URL:https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php
 END:VEVENT
 BEGIN:VEVENT
 UID:6a3e455058b6@civicsid
-DTSTAMP:20261228T213111Z
+DTSTAMP:20261229T185147Z
 DTSTART:20270210T010000Z
 DTEND:20270210T020000Z
 SUMMARY:Library Board of Trustees (Clearwater County Free Library District)
@@ -96,7 +90,7 @@ URL:https://ccfldatweippe.lili.org/about-us/board-of-trustees/board-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:cb0b38650bbc@civicsid
-DTSTAMP:20261228T213111Z
+DTSTAMP:20261229T185147Z
 DTSTART:20270210T020000Z
 DTEND:20270210T030000Z
 SUMMARY:City Council Meeting (City of Orofino)
@@ -104,17 +98,24 @@ LOCATION:Orofino City Hall
 URL:https://cityoforofino.org/document-center/
 END:VEVENT
 BEGIN:VEVENT
-UID:12894dec6fb8@civicsid
-DTSTAMP:20261228T213111Z
-DTSTART:20270222T160000Z
-DTEND:20270222T170000Z
-SUMMARY:Board of County Commissioners (Clearwater County)
+UID:2e57f5e25b2e@civicsid
+DTSTAMP:20261229T185147Z
+DTSTART;VALUE=DATE:20270216
+SUMMARY:Commissioner's Meeting (Clearwater County)
+LOCATION:
+URL:https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php
+END:VEVENT
+BEGIN:VEVENT
+UID:f6b3c0620ef1@civicsid
+DTSTAMP:20261229T185147Z
+DTSTART;VALUE=DATE:20270222
+SUMMARY:Commissioner's Meeting (Clearwater County)
 LOCATION:
 URL:https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php
 END:VEVENT
 BEGIN:VEVENT
 UID:983c15119702@civicsid
-DTSTAMP:20261228T213111Z
+DTSTAMP:20261229T185147Z
 DTSTART:20270224T020000Z
 DTEND:20270224T030000Z
 SUMMARY:City Council Meeting (City of Orofino)

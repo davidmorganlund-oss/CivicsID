@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-28T14:31:11-07:00</updated>
+  <updated>2026-12-29T11:51:47-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:01714e905145:agenda</id>
+    <title>Agenda posted: Hearing Examiner: Community Development - Public Hearing (2027-02-04 18:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_02042027-6210"/>
+    <summary>Kootenai County · 2027-02-04 18:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:01714e905145:cancelled</id>
+    <title>Cancelled: Hearing Examiner: Community Development - Public Hearing (2027-02-04 18:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5619"/>
+    <summary>Kootenai County · 2027-02-04 18:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ef7361bdbb60:agenda</id>
+    <title>Agenda posted: Hearing Examiner: Community Development - Public Hearing (2027-01-21 18:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_01212027-6209"/>
+    <summary>Kootenai County · 2027-01-21 18:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ef7361bdbb60:cancelled</id>
+    <title>Cancelled: Hearing Examiner: Community Development - Public Hearing (2027-01-21 18:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5496"/>
+    <summary>Kootenai County · 2027-01-21 18:00 (PT) · 451 N Government Way</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:e3c3556038c1:agenda</id>
     <title>Agenda posted: Hearing Examiner: Community Development - Public Hearing (2027-01-07 18:00)</title>

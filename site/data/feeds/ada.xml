@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-28T14:31:11-07:00</updated>
+  <updated>2026-12-29T11:51:47-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:27c13fecba13:agenda</id>
+    <title>Agenda posted: Planning and Zoning Commission (2027-01-04 18:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=2f74adf3-fd23-4b49-88c8-cdccc835b482&amp;Agenda=Agenda&amp;lang=English"/>
+    <summary>City of Boise · 2027-01-04 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:46147b5223c3:agenda</id>
+    <title>Agenda posted: Planning and Zoning Commission Work Session (2027-01-04 17:45)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=8ccd3601-18cc-402e-932b-3607903d13b6&amp;Agenda=Agenda&amp;lang=English"/>
+    <summary>City of Boise · 2027-01-04 17:45 (MT) · City Hall - 3rd Floor Tablerock Room, 150 N. Capitol Blvd</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:19ec27f7979c:agenda</id>
     <title>Agenda posted: Hearing Examiner (2027-01-04 15:00)</title>
@@ -66,29 +80,29 @@
     <id>tag:civicsid.org,2026:6a379d9b70e6:new</id>
     <title>New meeting: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2026-12-29 09:15)</title>
     <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-29-26_Open_Business_Mtg.pdf&amp;puid=null"/>
-    <summary>Ada County · 2026-12-29 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Procurement; Award of Bid 27007, Re-Bid of Ada County Weed, Pest and Mosquito Drone Shop and Parking Lot 2027 (Tabled from 12/22/2026); Ordinance</summary>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-29 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:6a379d9b70e6:agenda</id>
     <title>Agenda posted: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2026-12-29 09:15)</title>
     <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-29-26_Open_Business_Mtg.pdf&amp;puid=null"/>
-    <summary>Ada County · 2026-12-29 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Procurement; Award of Bid 27007, Re-Bid of Ada County Weed, Pest and Mosquito Drone Shop and Parking Lot 2027 (Tabled from 12/22/2026); Ordinance</summary>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-29 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:b4332bdefe4b:new</id>
     <title>New meeting: Board of County Commissioners: Open Business Meeting (2026-12-29 09:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-29-26_Open_Business_Mtg.pdf&amp;puid=null"/>
-    <summary>Ada County · 2026-12-29 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Procurement; Award of Bid 27007, Re-Bid of Ada County Weed, Pest and Mosquito Drone Shop and Parking Lot 2027 (Tabled from 12/22/2026); Ordinance</summary>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-29 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:b4332bdefe4b:agenda</id>
     <title>Agenda posted: Board of County Commissioners: Open Business Meeting (2026-12-29 09:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2026%5C12+December%5C12-29-26_Open_Business_Mtg.pdf&amp;puid=null"/>
-    <summary>Ada County · 2026-12-29 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Procurement; Award of Bid 27007, Re-Bid of Ada County Weed, Pest and Mosquito Drone Shop and Parking Lot 2027 (Tabled from 12/22/2026); Ordinance</summary>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-29 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:d876f00b4ac9:new</id>
@@ -103,20 +117,6 @@
     <updated>2026-12-21T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/"/>
     <summary>City of Boise · 2027-02-03 16:00 (MT) · Boise Depot Meeting Station, 2603 W. Eastover Terrace</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:739a5cfd24f1:agenda</id>
-    <title>Agenda posted: Historic Preservation Commission (2026-12-28 18:00)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=39185089-dd69-418a-b9d7-b99ed2bf2c3c&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-28 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:66095ae8c634:agenda</id>
-    <title>Agenda posted: Historic Preservation Commission Work Session (2026-12-28 17:45)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=2d5cec44-4eb4-414a-a8dd-f1c69884b7af&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2026-12-28 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:4a91e520d3ef:new</id>
@@ -460,19 +460,5 @@
     <updated>2026-12-01T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/"/>
     <summary>City of Boise · 2027-01-13 12:00 (MT) · Boise Depot Meeting Station, 2603 W. Eastover Terrace</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:f14df3ae40b3:new</id>
-    <title>New meeting: City Council Regular Evening Meeting (2027-01-26 18:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/"/>
-    <summary>City of Boise · 2027-01-26 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:eeb2b3daac36:new</id>
-    <title>New meeting: City Council Work Session (2027-01-26 15:30)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/"/>
-    <summary>City of Boise · 2027-01-26 15:30 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
   </entry>
 </feed>

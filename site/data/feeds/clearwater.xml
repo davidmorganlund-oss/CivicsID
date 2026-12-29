@@ -4,7 +4,62 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-28T14:31:11-07:00</updated>
+  <updated>2026-12-29T11:51:47-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicsid.org,2026:f6b3c0620ef1:new</id>
+    <title>New meeting: Commissioner's Meeting (2027-02-22)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php"/>
+    <summary>Clearwater County · 2027-02-22 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:2e57f5e25b2e:new</id>
+    <title>New meeting: Commissioner's Meeting (2027-02-16)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php"/>
+    <summary>Clearwater County · 2027-02-16 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:669f923691c4:new</id>
+    <title>New meeting: Commissioner's Meeting (2027-02-08)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php"/>
+    <summary>Clearwater County · 2027-02-08 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:855f39e74890:new</id>
+    <title>New meeting: Commissioner's Meeting (2027-02-01)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php"/>
+    <summary>Clearwater County · 2027-02-01 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:88555a02c304:new</id>
+    <title>New meeting: Commissioner's Meeting (2027-01-25)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php"/>
+    <summary>Clearwater County · 2027-01-25 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f1c119e904d7:new</id>
+    <title>New meeting: Commissioner's Meeting (2027-01-19)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php"/>
+    <summary>Clearwater County · 2027-01-19 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:4aeed6d7eb92:new</id>
+    <title>New meeting: Commissioner's Meeting (2027-01-11)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php"/>
+    <summary>Clearwater County · 2027-01-11 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3964216ad0a0:new</id>
+    <title>New meeting: Commissioner's Meeting (2027-01-04)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.clearwatercounty.org/meetings_and_amp_agenda_s/index.php"/>
+    <summary>Clearwater County · 2027-01-04 (PT)</summary>
+  </entry>
 </feed>

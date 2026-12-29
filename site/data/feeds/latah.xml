@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-28T14:31:11-07:00</updated>
+  <updated>2026-12-29T11:51:47-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:b48887138149:new</id>
+    <title>New meeting: Climate Action Working Group Subcommittee Meeting (2027-02-16 18:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4139/overview"/>
+    <summary>City of Moscow · 2027-02-16 18:00 (PT) · Mayor's Conference Room, First Floor, 206 E 3rd St, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:463ebfe3ba73:new</id>
+    <title>New meeting: Sustainable Environment Commission Regular Meeting (2027-02-16 18:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4115/overview"/>
+    <summary>City of Moscow · 2027-02-16 18:00 (PT) · Mayor's Conference Room, First Floor, 206 E 3rd St, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:c7a7aa03c7e7:new</id>
+    <title>New meeting: Climate Action Working Group Subcommittee Meeting (2027-01-19 18:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4138/overview"/>
+    <summary>City of Moscow · 2027-01-19 18:00 (PT) · Mayor's Conference Room, First Floor, 206 E 3rd St, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:e6097fb2a9f2:new</id>
+    <title>New meeting: Sustainable Environment Commission Regular Meeting (2027-01-19 18:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4114/overview"/>
+    <summary>City of Moscow · 2027-01-19 18:00 (PT) · Mayor's Conference Room, First Floor, 206 E 3rd St, Moscow</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:bf10c5bb811e:new</id>
     <title>New meeting: Parks &amp; Recreation Commission Regular Meeting (2027-02-25 17:15)</title>
@@ -84,13 +112,6 @@
     <summary>City of Moscow · 2027-02-08 16:00 (PT) · Second Floor, Council Chambers, 206 E 3rd St, Moscow</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:744736e6af92:cancelled</id>
-    <title>Cancelled: Administrative Committee Regular Meeting (2026-12-28 16:00)</title>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <link href="https://moscowid.portal.civicclerk.com/event/3676/overview"/>
-    <summary>City of Moscow · 2026-12-28 16:00 (PT) · 206 E 3rd St, Second Floor, Council Chambers, Moscow</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:c676367fbb7c:new</id>
     <title>New meeting: Fair &amp; Affordable Housing Commission Regular Meeting (2027-02-04 17:15)</title>
     <updated>2026-12-06T12:00:00Z</updated>
@@ -138,12 +159,5 @@
     <updated>2026-11-29T12:00:00Z</updated>
     <link href="https://moscowid.portal.civicclerk.com/event/3998/overview"/>
     <summary>City of Moscow · 2027-01-28 16:30 (PT) · Mayor's Conference Room, 206 E Third Street, Moscow</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:642c91c09911:new</id>
-    <title>New meeting: Planning &amp; Zoning Commission Regular Meeting (2027-01-27 19:00)</title>
-    <updated>2026-11-28T12:00:00Z</updated>
-    <link href="https://moscowid.portal.civicclerk.com/event/3909/overview"/>
-    <summary>City of Moscow · 2027-01-27 19:00 (PT) · Council Chambers, 206 E Third Street, Moscow</summary>
   </entry>
 </feed>

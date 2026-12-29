@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-28T14:31:11-07:00</updated>
+  <updated>2026-12-29T11:51:47-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:a1aa39bf1c57:agenda</id>
+    <title>Agenda posted: Public Art Commission (2027-01-05 12:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6959/files/agenda/14674"/>
+    <summary>City of Twin Falls · 2027-01-05 12:00 (MT) · On the agenda: Review of subcommittees and determine next steps; Review proposed resolution language; Art Brochure and Public Art Tour</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:322e21694c94:new</id>
+    <title>New meeting: Board of County Commissioners (2026-12-31)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
+    <summary>Twin Falls County · 2026-12-31 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:322e21694c94:agenda</id>
+    <title>Agenda posted: Board of County Commissioners (2026-12-31)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/wp-content/uploads/Thursday-12.31.26.pdf"/>
+    <summary>Twin Falls County · 2026-12-31 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:0dc5d4c3f9b9:new</id>
     <title>New meeting: Planning and Zoning Commission Meeting (2027-02-23 18:00)</title>
@@ -33,27 +54,6 @@
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://twinfallscounty.org/wp-content/uploads/Tuesday-12.29.26.pdf"/>
     <summary>Twin Falls County · 2026-12-29 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; minutes; 2. Consideration of an agreement with Stephenson Computer Consulting, Inc; 3. Consideration of an Affiliation Agreement with ISU</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:1a50b3822ae7:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-28)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
-    <summary>Twin Falls County · 2026-12-28 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; Award Agreement; 4. Consideration of annual solid waste fee waivers; 6. Consideration of a Hardship Application for Rhonda McFarland</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:1a50b3822ae7:agenda</id>
-    <title>Agenda posted: Board of County Commissioners (2026-12-28)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/wp-content/uploads/Monday-12.28.26.pdf"/>
-    <summary>Twin Falls County · 2026-12-28 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes; Award Agreement; 4. Consideration of annual solid waste fee waivers; 6. Consideration of a Hardship Application for Rhonda McFarland</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:3c145af2ff5b:agenda</id>
-    <title>Agenda posted: City Council Meeting (2026-12-28 17:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/6408/files/agenda/14672"/>
-    <summary>City of Twin Falls · 2026-12-28 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:e8f2150c8dd2:new</id>
@@ -117,13 +117,6 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://twinfallsid.portal.civicclerk.com/event/7149/overview"/>
     <summary>City of Twin Falls · 2027-02-16 12:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:3c145af2ff5b:cancelled</id>
-    <title>Cancelled: City Council Meeting (2026-12-28 17:00)</title>
-    <updated>2026-12-15T12:00:00Z</updated>
-    <link href="https://twinfallsid.portal.civicclerk.com/event/6408/overview"/>
-    <summary>City of Twin Falls · 2026-12-28 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:7417b93f990b:new</id>
