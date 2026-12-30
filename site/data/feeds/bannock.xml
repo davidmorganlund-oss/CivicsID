@@ -4,14 +4,14 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-29T11:51:47-07:00</updated>
+  <updated>2026-12-30T11:28:38-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
-    <id>tag:civicsid.org,2026:c77608501b59:new</id>
-    <title>New meeting: On the Record Review (2026-12-29 10:00)</title>
-    <updated>2026-12-25T12:00:00Z</updated>
-    <link href="https://www.bannockcounty.gov/event/on-the-record-review-action-item/"/>
-    <summary>Bannock County · 2026-12-29 10:00 (MT)</summary>
+    <id>tag:civicsid.org,2026:539c762674ac:new</id>
+    <title>New meeting: Pocatello Mayor's Youth Advisory Council Special Meeting (2027-01-04 15:15)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.pocatello.gov/Calendar.aspx?EID=11148"/>
+    <summary>City of Pocatello · 2027-01-04 15:15 (MT) · Council Chambers, 911 N 7th Ave</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:be8dec1aa6c4:new</id>
@@ -154,13 +154,6 @@
     <summary>City of Pocatello · 2027-02-08 15:15 (MT) · Council Chambers, 911 N 7th Ave</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:a125754e0013:new</id>
-    <title>New meeting: Public Hearing – Transfer of Rights of Development Application – Mitchell (2026-12-29 11:00)</title>
-    <updated>2026-12-09T12:00:00Z</updated>
-    <link href="https://www.bannockcounty.gov/event/public-hearing-transfer-of-rights-of-development-application-mitchell/"/>
-    <summary>Bannock County · 2026-12-29 11:00 (MT) · Bannock County Courthouse, room 119</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:942eb2f991e4:new</id>
     <title>New meeting: City Council Meeting (2027-02-04 18:00)</title>
     <updated>2026-12-06T12:00:00Z</updated>
@@ -187,13 +180,6 @@
     <updated>2026-12-05T12:00:00Z</updated>
     <link href="https://www.pocatello.gov/Calendar.aspx?EID=9111"/>
     <summary>City of Pocatello · 2027-02-03 18:00 (MT) · Council Chambers, 911 N 7th Ave</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:0a7482635f3f:new</id>
-    <title>New meeting: Bannock County Commissioners’ – Meeting (2026-12-29 09:00)</title>
-    <updated>2026-12-05T12:00:00Z</updated>
-    <link href="https://www.bannockcounty.gov/event/meeting-29dec-2026/"/>
-    <summary>Bannock County · 2026-12-29 09:00 (MT) · Bannock County Courthouse, room 119</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:d578634c2d05:new</id>

@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-29T11:51:47-07:00</updated>
+  <updated>2026-12-30T11:28:38-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:332a7c38f6a0:new</id>
+    <title>New meeting: Waterways Committee Meeting (2027-01-12 09:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/events/18460/"/>
+    <summary>Valley County · 2027-01-12 09:00 (MT) · Valley County Emergency Operations Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:332a7c38f6a0:agenda</id>
+    <title>Agenda posted: Waterways Committee Meeting (2027-01-12 09:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/meetingfiles/18460/agendas/b76580407626479b8ca6d49c507db5f5.docx"/>
+    <summary>Valley County · 2027-01-12 09:00 (MT) · Valley County Emergency Operations Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3c8ad8ad75e2:agenda</id>
+    <title>Agenda posted: Planning &amp; Zoning Commission (2027-01-05 16:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_01052027-495?html=true"/>
+    <summary>City of McCall · 2027-01-05 16:30 (MT) · Community Room, 218 Park Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:b9bf60264152:new</id>
     <title>New meeting: Regular City Council Meeting (2027-02-25 17:30)</title>

@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-29T11:51:47-07:00</updated>
+  <updated>2026-12-30T11:28:38-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:a1aa39bf1c57:agenda</id>
@@ -40,20 +40,6 @@
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://twinfallsid.portal.civicclerk.com/event/7059/overview"/>
     <summary>City of Twin Falls · 2027-02-22 17:00 (MT) · 203 Main Ave E , Council Chambers, Twin Falls</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:b51ac739239e:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-29 09:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
-    <summary>Twin Falls County · 2026-12-29 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; minutes; 2. Consideration of an agreement with Stephenson Computer Consulting, Inc; 3. Consideration of an Affiliation Agreement with ISU</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:b51ac739239e:agenda</id>
-    <title>Agenda posted: Board of County Commissioners (2026-12-29 09:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/wp-content/uploads/Tuesday-12.29.26.pdf"/>
-    <summary>Twin Falls County · 2026-12-29 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; minutes; 2. Consideration of an agreement with Stephenson Computer Consulting, Inc; 3. Consideration of an Affiliation Agreement with ISU</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:e8f2150c8dd2:new</id>

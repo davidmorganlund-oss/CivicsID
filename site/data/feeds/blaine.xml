@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-29T11:51:47-07:00</updated>
+  <updated>2026-12-30T11:28:38-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:70033e8d61ed:new</id>
+    <title>New meeting: City Council (2027-02-25 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=1460"/>
+    <summary>City of Ketchum · 2027-02-25 17:30 (MT) · 191 5th Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3d2b9bc9a4a7:new</id>
+    <title>New meeting: City Council (2027-02-11 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=1461"/>
+    <summary>City of Ketchum · 2027-02-11 17:30 (MT) · 191 5th Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:30e441f1f445:new</id>
+    <title>New meeting: City Council (2027-01-28 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=1457"/>
+    <summary>City of Ketchum · 2027-01-28 17:30 (MT) · 191 5th Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:2ec2494b1ab3:new</id>
+    <title>New meeting: City Council (2027-01-14 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=1458"/>
+    <summary>City of Ketchum · 2027-01-14 17:30 (MT) · 191 5th Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:5de4fbfbc11c:agenda</id>
+    <title>Agenda posted: Planning and Zoning Meeting (2027-01-05 19:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://careyid.portal.civicclerk.com/event/1024/files/agenda/79"/>
+    <summary>City of Carey · 2027-01-05 19:00 (MT) · 20482 N Main Street, Carey · On the agenda: Adopting the Transportation System Plan by resolution as an amendment to the Transportation Element of the 2026 Carey Comprehensive Plan; Great West Zoning Re-Write Kickoff | Scope of Work, Timelines, etc; Zoning Code Rewrite -- Community Involvement</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:e8c311c3b50c:new</id>
+    <title>New meeting: City Council (2026-12-31 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://ketchumidaho.gov/Calendar.aspx?EID=1473"/>
+    <summary>City of Ketchum · 2026-12-31 17:30 (MT) · 191 5th Street</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:2f295a84dfda:new</id>
     <title>New meeting: Special Board Meeting (2027-01-21 17:00)</title>

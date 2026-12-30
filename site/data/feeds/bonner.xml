@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-29T11:51:47-07:00</updated>
+  <updated>2026-12-30T11:28:38-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:e5a2bec7ce99:new</id>
+    <title>New meeting: BOCC - Land Use Hearing (2027-02-03 10:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/104266/"/>
+    <summary>Bonner County · 2027-02-03 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:9f71de39955d:agenda</id>
+    <title>Agenda posted: BCWC Special Meeting (2027-01-08 10:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/102242/agendas/b0c17c7878b6472bbf4c54d7f5d800bf.pdf"/>
+    <summary>Bonner County · 2027-01-08 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:2b07aeea04e8:agenda</id>
+    <title>Agenda posted: BCASD Meeting (2027-01-07 11:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/102309/agendas/713f49ea69734f01aebf5fedfa242f75.pdf"/>
+    <summary>Bonner County · 2027-01-07 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: FY27 Claims Batch #06; Totaling $49,660.18 PUBLIC COMMENT</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:09a9ef2b8831:new</id>
+    <title>New meeting: BOCC - Land Use Hearing (2027-01-06 10:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/104274/"/>
+    <summary>Bonner County · 2027-01-06 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:09a9ef2b8831:agenda</id>
+    <title>Agenda posted: BOCC - Land Use Hearing (2027-01-06 10:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/104274/agendas/95740a4239214513b029856b2a4e8130.pdf"/>
+    <summary>Bonner County · 2027-01-06 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:07f93435dc55:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-05 16:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/104269/"/>
+    <summary>Bonner County · 2027-01-05 16:30 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Discussion… Code Amendment for domestic wells in restricted groundwater management areas. Per Senate Bill 1222; Discussion/review of Title 12 Chapters 2 &amp; 3; Planning Commission Priority List Update and New Action Items</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:07f93435dc55:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (2027-01-05 16:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/104269/agendas/e5afa80786c34273a94035744e1b7f3c.pdf"/>
+    <summary>Bonner County · 2027-01-05 16:30 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Discussion… Code Amendment for domestic wells in restricted groundwater management areas. Per Senate Bill 1222; Discussion/review of Title 12 Chapters 2 &amp; 3; Planning Commission Priority List Update and New Action Items</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:a5ad39f2fb0e:new</id>
     <title>New meeting: Tax Cancellations (2027-02-24 09:00)</title>
@@ -26,13 +75,6 @@
     <updated>2026-12-25T12:00:00Z</updated>
     <link href="https://www.bonnercountyid.gov/events/102256/"/>
     <summary>Bonner County · 2027-02-23 09:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:108292a4b313:agenda</id>
-    <title>Agenda posted: Bonner County - Business Meeting (2026-12-29 09:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://www.bonnercountyid.gov/meetingfiles/99436/agendas/1ef68a4481804b979cc04474dbcf91f4.pdf"/>
-    <summary>Bonner County · 2026-12-29 09:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Invoice(s) Over $5k: Risk 2 (NW Autobody, $6,387.49 &amp; Fox Autobody $6,978.44); Liquor License(s): Cavanaugh’s at Priest Lake, Coolin JUSTICE SERVICES; Juvenile Detention Purchase of Ethernet Switch Provision and Installation; $16,257.52 FACILITIES</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:f186d560e05b:new</id>

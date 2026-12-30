@@ -4,13 +4,13 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-29T11:51:47-07:00</updated>
+  <updated>2026-12-30T11:28:38-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
   <entry>
     <id>tag:civicsid.org,2026:01714e905145:agenda</id>
     <title>Agenda posted: Hearing Examiner: Community Development - Public Hearing (2027-02-04 18:00)</title>
     <updated>2026-12-29T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_02042027-6210"/>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_02042027-6211"/>
     <summary>Kootenai County · 2027-02-04 18:00 (PT) · 451 N Government Way</summary>
   </entry>
   <entry>
@@ -334,26 +334,5 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://www.kcgov.us/Calendar.aspx?EID=5339"/>
     <summary>Kootenai County · 2027-02-02 10:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:deeae499811e:new</id>
-    <title>New meeting: BOCC: Community Development (2027-01-28 10:00)</title>
-    <updated>2026-11-29T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5588"/>
-    <summary>Kootenai County · 2027-01-28 10:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:deeae499811e:agenda</id>
-    <title>Agenda posted: BOCC: Community Development (2027-01-28 10:00)</title>
-    <updated>2026-11-29T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_01282027-6173"/>
-    <summary>Kootenai County · 2027-01-28 10:00 (PT) · 451 N Government Way</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:deeae499811e:cancelled</id>
-    <title>Cancelled: BOCC: Community Development (2027-01-28 10:00)</title>
-    <updated>2026-11-29T12:00:00Z</updated>
-    <link href="https://www.kcgov.us/Calendar.aspx?EID=5588"/>
-    <summary>Kootenai County · 2027-01-28 10:00 (PT) · 451 N Government Way</summary>
   </entry>
 </feed>

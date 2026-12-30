@@ -3,8 +3,17 @@ VERSION:2.0
 PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Blaine County
 BEGIN:VEVENT
+UID:e8c311c3b50c@civicsid
+DTSTAMP:20261230T182838Z
+DTSTART:20270101T003000Z
+DTEND:20270101T013000Z
+SUMMARY:City Council (City of Ketchum)
+LOCATION:191 5th Street
+URL:https://ketchumidaho.gov/Calendar.aspx?EID=1473
+END:VEVENT
+BEGIN:VEVENT
 UID:bba4fd467fcd@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART;VALUE=DATE:20270105
 SUMMARY:Board of County Commissioners Meeting (Blaine County)
 LOCATION:Old County Courthouse\, 206 South 1st Avenue\, Hailey
@@ -12,7 +21,7 @@ URL:https://www.blainecountyid.gov/352/County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:58881adda657@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270106T000000Z
 DTEND:20270106T010000Z
 SUMMARY:Special Board Meeting (Blaine County School District 61)
@@ -23,7 +32,7 @@ URL:https://blaineschools.community.diligentoneplatform.com/Portal/MeetingI
 END:VEVENT
 BEGIN:VEVENT
 UID:5de4fbfbc11c@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:Planning and Zoning Meeting (City of Carey)
@@ -32,7 +41,7 @@ URL:https://careyid.portal.civicclerk.com/event/1024/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:33390b46526b@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270107T230000Z
 DTEND:20270108T000000Z
 SUMMARY:City Council Meeting (City of Sun Valley)
@@ -41,7 +50,7 @@ URL:https://sunvalleyidaho.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:4eb3e079da34@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270107T233000Z
 DTEND:20270108T003000Z
 SUMMARY:Planning & Zoning Commission (City of Ketchum)
@@ -50,7 +59,7 @@ URL:https://ketchumidaho.gov/Calendar.aspx?EID=1427
 END:VEVENT
 BEGIN:VEVENT
 UID:66433ea71dff@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270108T003000Z
 DTEND:20270108T013000Z
 SUMMARY:City Council (City of Ketchum)
@@ -59,7 +68,7 @@ URL:https://ketchumidaho.gov/Calendar.aspx?EID=847
 END:VEVENT
 BEGIN:VEVENT
 UID:5afc42e16a21@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Board of County Commissioners Meeting (Blaine County)
 LOCATION:Old County Courthouse\, 206 South 1st Avenue\, Hailey
@@ -67,7 +76,7 @@ URL:https://www.blainecountyid.gov/352/County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:ef6d36369c28@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:Regular Board Meeting (Blaine County School District 61)
@@ -78,7 +87,7 @@ URL:https://blaineschools.community.diligentoneplatform.com/Portal/MeetingI
 END:VEVENT
 BEGIN:VEVENT
 UID:6e7e84916c64@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270114T000000Z
 DTEND:20270114T010000Z
 SUMMARY:Special Board Meeting (Blaine County School District 61)
@@ -89,7 +98,7 @@ URL:https://blaineschools.community.diligentoneplatform.com/Portal/MeetingI
 END:VEVENT
 BEGIN:VEVENT
 UID:9b9b396aedfe@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270114T010000Z
 DTEND:20270114T020000Z
 SUMMARY:Planning and Zoning Commission Meeting (Blaine County)
@@ -100,7 +109,7 @@ URL:https://www.blainecountyid.gov/1110/Planning-Zoning-Commission-Regular-
 END:VEVENT
 BEGIN:VEVENT
 UID:6cd4c87e002d@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270114T160000Z
 DTEND:20270114T170000Z
 SUMMARY:Planning and Zoning Commission (City of Sun Valley)
@@ -109,7 +118,7 @@ URL:https://sunvalleyidaho.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:ffafa81d785f@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270115T000000Z
 DTEND:20270115T010000Z
 SUMMARY:Special Board Meeting (Blaine County School District 61)
@@ -119,8 +128,17 @@ URL:https://blaineschools.community.diligentoneplatform.com/Portal/MeetingI
  nformation.aspx?Org=Cal&Id=403
 END:VEVENT
 BEGIN:VEVENT
+UID:2ec2494b1ab3@civicsid
+DTSTAMP:20261230T182838Z
+DTSTART:20270115T003000Z
+DTEND:20270115T013000Z
+SUMMARY:City Council (City of Ketchum)
+LOCATION:191 5th Street
+URL:https://ketchumidaho.gov/Calendar.aspx?EID=1458
+END:VEVENT
+BEGIN:VEVENT
 UID:94bed027deae@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270119T020000Z
 DTEND:20270119T030000Z
 SUMMARY:City Council Meeting (City of Carey)
@@ -129,7 +147,7 @@ URL:https://careyid.portal.civicclerk.com/event/24/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:10dfef78cbc4@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Board of County Commissioners Meeting (Blaine County)
 LOCATION:Old County Courthouse\, 206 South 1st Avenue\, Hailey
@@ -137,7 +155,7 @@ URL:https://www.blainecountyid.gov/352/County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:7bf6689fbfc8@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270120T000000Z
 DTEND:20270120T010000Z
 SUMMARY:Special Board Meeting (Blaine County School District 61)
@@ -148,7 +166,7 @@ URL:https://blaineschools.community.diligentoneplatform.com/Portal/MeetingI
 END:VEVENT
 BEGIN:VEVENT
 UID:0b27eab9d310@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council (City of Carey)
@@ -157,7 +175,7 @@ URL:https://careyid.portal.civicclerk.com/event/1037/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:2f295a84dfda@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270122T000000Z
 DTEND:20270122T010000Z
 SUMMARY:Special Board Meeting (Blaine County School District 61)
@@ -168,7 +186,7 @@ URL:https://blaineschools.community.diligentoneplatform.com/Portal/MeetingI
 END:VEVENT
 BEGIN:VEVENT
 UID:517f28453891@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270122T003000Z
 DTEND:20270122T020000Z
 SUMMARY:Idaho Legislative Preview (The Community Library (Ketchum))
@@ -177,7 +195,7 @@ URL:https://thecommunitylibrary.libcal.com/event/17833183
 END:VEVENT
 BEGIN:VEVENT
 UID:bb680b06b85f@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART;VALUE=DATE:20270126
 SUMMARY:Board of County Commissioners Meeting (Blaine County)
 LOCATION:Old County Courthouse\, 206 South 1st Avenue\, Hailey
@@ -185,7 +203,7 @@ URL:https://www.blainecountyid.gov/352/County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:bf311eb7382d@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270128T010000Z
 DTEND:20270128T020000Z
 SUMMARY:Planning and Zoning Commission Meeting (Blaine County)
@@ -196,7 +214,7 @@ URL:https://www.blainecountyid.gov/1110/Planning-Zoning-Commission-Regular-
 END:VEVENT
 BEGIN:VEVENT
 UID:e8fc5e649030@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270128T160000Z
 DTEND:20270128T170000Z
 SUMMARY:Planning and Zoning Commission (City of Sun Valley)
@@ -204,8 +222,17 @@ LOCATION:Sun Valley City Hall
 URL:https://sunvalleyidaho.gov/
 END:VEVENT
 BEGIN:VEVENT
+UID:30e441f1f445@civicsid
+DTSTAMP:20261230T182838Z
+DTSTART:20270129T003000Z
+DTEND:20270129T013000Z
+SUMMARY:City Council (City of Ketchum)
+LOCATION:191 5th Street
+URL:https://ketchumidaho.gov/Calendar.aspx?EID=1457
+END:VEVENT
+BEGIN:VEVENT
 UID:e024f58a804d@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART;VALUE=DATE:20270202
 SUMMARY:Board of County Commissioners Meeting (Blaine County)
 LOCATION:Old County Courthouse\, 206 South 1st Avenue\, Hailey
@@ -213,7 +240,7 @@ URL:https://www.blainecountyid.gov/352/County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:b73d977a5fac@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:Planning and Zoning Meeting (City of Carey)
@@ -222,7 +249,7 @@ URL:https://careyid.portal.civicclerk.com/event/1025/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:287b191488d6@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270204T230000Z
 DTEND:20270205T000000Z
 SUMMARY:City Council Meeting (City of Sun Valley)
@@ -231,7 +258,7 @@ URL:https://sunvalleyidaho.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:153910aee905@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART;VALUE=DATE:20270209
 SUMMARY:Board of County Commissioners Meeting (Blaine County)
 LOCATION:Old County Courthouse\, 206 South 1st Avenue\, Hailey
@@ -239,7 +266,7 @@ URL:https://www.blainecountyid.gov/352/County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:243cc28f4906@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270211T010000Z
 DTEND:20270211T020000Z
 SUMMARY:Planning and Zoning Commission Meeting (Blaine County)
@@ -250,7 +277,7 @@ URL:https://www.blainecountyid.gov/1110/Planning-Zoning-Commission-Regular-
 END:VEVENT
 BEGIN:VEVENT
 UID:832e36f5b9ce@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270211T160000Z
 DTEND:20270211T170000Z
 SUMMARY:Planning and Zoning Commission (City of Sun Valley)
@@ -258,8 +285,17 @@ LOCATION:Sun Valley City Hall
 URL:https://sunvalleyidaho.gov/
 END:VEVENT
 BEGIN:VEVENT
+UID:3d2b9bc9a4a7@civicsid
+DTSTAMP:20261230T182838Z
+DTSTART:20270212T003000Z
+DTEND:20270212T013000Z
+SUMMARY:City Council (City of Ketchum)
+LOCATION:191 5th Street
+URL:https://ketchumidaho.gov/Calendar.aspx?EID=1461
+END:VEVENT
+BEGIN:VEVENT
 UID:69f13833150f@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270216T020000Z
 DTEND:20270216T030000Z
 SUMMARY:City Council Meeting (City of Carey)
@@ -268,7 +304,7 @@ URL:https://careyid.portal.civicclerk.com/event/25/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b769171e5d3c@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART;VALUE=DATE:20270216
 SUMMARY:Board of County Commissioners Meeting (Blaine County)
 LOCATION:Old County Courthouse\, 206 South 1st Avenue\, Hailey
@@ -276,7 +312,7 @@ URL:https://www.blainecountyid.gov/352/County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:b1194ae4d345@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART;VALUE=DATE:20270223
 SUMMARY:Board of County Commissioners Meeting (Blaine County)
 LOCATION:Old County Courthouse\, 206 South 1st Avenue\, Hailey
@@ -284,7 +320,7 @@ URL:https://www.blainecountyid.gov/352/County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:92a8f95caa9b@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270225T010000Z
 DTEND:20270225T020000Z
 SUMMARY:Planning and Zoning Commission Meeting (Blaine County)
@@ -295,11 +331,20 @@ URL:https://www.blainecountyid.gov/1110/Planning-Zoning-Commission-Regular-
 END:VEVENT
 BEGIN:VEVENT
 UID:469f8a2dc5f0@civicsid
-DTSTAMP:20261229T185147Z
+DTSTAMP:20261230T182838Z
 DTSTART:20270225T160000Z
 DTEND:20270225T170000Z
 SUMMARY:Planning and Zoning Commission (City of Sun Valley)
 LOCATION:Sun Valley City Hall
 URL:https://sunvalleyidaho.gov/
+END:VEVENT
+BEGIN:VEVENT
+UID:70033e8d61ed@civicsid
+DTSTAMP:20261230T182838Z
+DTSTART:20270226T003000Z
+DTEND:20270226T013000Z
+SUMMARY:City Council (City of Ketchum)
+LOCATION:191 5th Street
+URL:https://ketchumidaho.gov/Calendar.aspx?EID=1460
 END:VEVENT
 END:VCALENDAR
