@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-30T11:28:38-07:00</updated>
+  <updated>2026-12-31T11:48:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:ea198908f959:new</id>
+    <title>New meeting: County Commissioner Meeting (2027-03-01 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.jcgov.us/Calendar.aspx?EID=5589"/>
+    <summary>Jefferson County · 2027-03-01 09:00 (MT) · Annex Meeting Room, 210 Courthouse Way, Suite 240</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:9ad8c3b02934:new</id>
+    <title>New meeting: County Commissioner Meeting (2027-02-16 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.jcgov.us/Calendar.aspx?EID=5587"/>
+    <summary>Jefferson County · 2027-02-16 09:00 (MT) · Annex Meeting Room, 210 Courthouse Way, Suite 240</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:e1b4df233003:new</id>
+    <title>New meeting: County Commissioner Meeting (2027-01-19 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.jcgov.us/Calendar.aspx?EID=5583"/>
+    <summary>Jefferson County · 2027-01-19 09:00 (MT) · Annex Meeting Room, 210 Courthouse Way, Suite 240</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:ece7c3fc0034:agenda</id>
+    <title>Agenda posted: County Commissioner Meeting (2027-01-04 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.jcgov.us/AgendaCenter/ViewFile/Agenda/_01042027-538"/>
+    <summary>Jefferson County · 2027-01-04 09:00 (MT) · Annex Meeting Room, 210 Courthouse Way, Suite 240 · On the agenda: Quarterly Jail Inspection INFORMATION TECHNOLOGY (Garn Herrick); Approve Microsoft 365; Approve back-up services purchase</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:152004b77685:new</id>
     <title>New meeting: County Commissioner Meeting (2027-02-22 09:00)</title>
@@ -19,13 +47,6 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://www.jcgov.us/Calendar.aspx?EID=5640"/>
     <summary>Jefferson County · 2027-02-17 18:00 (MT) · Annex Meeting Room, 210 Courthouse Way, Suite 240</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:07177ec1da17:new</id>
-    <title>New meeting: County Commissioner Meeting (2027-02-15 09:00)</title>
-    <updated>2026-12-17T12:00:00Z</updated>
-    <link href="https://www.jcgov.us/Calendar.aspx?EID=5587"/>
-    <summary>Jefferson County · 2027-02-15 09:00 (MT) · Annex Meeting Room, 210 Courthouse Way, Suite 240</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:3b96776f3f1b:new</id>

@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-30T11:28:38-07:00</updated>
+  <updated>2026-12-31T11:48:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:d3b3853834cf:new</id>
+    <title>New meeting: Weiser Ambulance District (2027-03-01 10:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/Calendar.aspx?EID=1716"/>
+    <summary>Washington County · 2027-03-01 10:00 (MT) · 256 East Court Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:2fd052015f84:new</id>
+    <title>New meeting: Washington County Commissioners (2027-03-01 08:45)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.co.washington.id.us/Calendar.aspx?EID=1518"/>
+    <summary>Washington County · 2027-03-01 08:45 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:8fa8f75fecbb:new</id>
     <title>New meeting: Weiser Ambulance District (2027-02-16 10:00)</title>

@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-30T11:28:38-07:00</updated>
+  <updated>2026-12-31T11:48:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:91851e3d691a:new</id>
+    <title>New meeting: BOCC/Solid Waste Hearing (2027-01-13 10:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/104295/"/>
+    <summary>Bonner County · 2027-01-13 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:0f5e229fdb79:agenda</id>
+    <title>Agenda posted: Executive Session - Records Exempt &amp; Litigation (2027-01-07 10:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/102327/agendas/1ff3c529b6a148e0ac6db1693b76973f.pdf"/>
+    <summary>Bonner County · 2027-01-07 10:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Litigation &amp; Records Exempt</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d6832823b956:new</id>
+    <title>New meeting: Executive Session - Litigation &amp; Records Exempt (2027-01-05 14:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/events/104290/"/>
+    <summary>Bonner County · 2027-01-05 14:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Records Exempt &amp; Litigation</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d6832823b956:agenda</id>
+    <title>Agenda posted: Executive Session - Litigation &amp; Records Exempt (2027-01-05 14:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/104290/agendas/ef44420fcbdf4c61a5badfa67b05ee84.pdf"/>
+    <summary>Bonner County · 2027-01-05 14:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Records Exempt &amp; Litigation</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:291f575cdfa5:agenda</id>
+    <title>Agenda posted: Special Meeting with Justice Services (2027-01-05 13:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/103469/agendas/222ed67ea9944d6b9b9032b858e347f4.pdf"/>
+    <summary>Bonner County · 2027-01-05 13:00 (PT) · On the agenda: Discussion Regarding Proposed New Pay Scales</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:f186d560e05b:agenda</id>
+    <title>Agenda posted: Executive Session - Litigation &amp; Records Exempt (2027-01-05 11:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/104053/agendas/10add5f25bac4cc994de01eef19840b5.pdf"/>
+    <summary>Bonner County · 2027-01-05 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Records Exempt &amp; Litigation</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:9877e0b037db:agenda</id>
+    <title>Agenda posted: Bonner County Business Meeting (2027-01-05 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bonnercountyid.gov/meetingfiles/102249/agendas/b9c5e51c34b745f09709604b243257c8.pdf"/>
+    <summary>Bonner County · 2027-01-05 09:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Liquor License(s): The Hive Sandpoint, Sandpoint; Surf Shack, Blanchard; Priest Lake Service Center, Priest Lake; Human Resources: Annual ACA Reporting Renewal Agreement, $1,898.50; Plat(s) for Approval: S0006-22, Golden Teee Estates, 12th Addition CLERK</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:e5a2bec7ce99:new</id>
     <title>New meeting: BOCC - Land Use Hearing (2027-02-03 10:00)</title>
@@ -81,7 +130,7 @@
     <title>New meeting: Executive Session - Litigation &amp; Records Exempt (2027-01-05 11:00)</title>
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://www.bonnercountyid.gov/events/104053/"/>
-    <summary>Bonner County · 2027-01-05 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint</summary>
+    <summary>Bonner County · 2027-01-05 11:00 (PT) · Bonner County Administrative Building, 1500 US-2, Sandpoint · On the agenda: Records Exempt &amp; Litigation</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:4b318dabe7da:new</id>
@@ -137,7 +186,7 @@
     <title>New meeting: Special Meeting with Justice Services (2027-01-05 13:00)</title>
     <updated>2026-12-11T12:00:00Z</updated>
     <link href="https://www.bonnercountyid.gov/events/103469/"/>
-    <summary>Bonner County · 2027-01-05 13:00 (PT)</summary>
+    <summary>Bonner County · 2027-01-05 13:00 (PT) · On the agenda: Discussion Regarding Proposed New Pay Scales</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:6d48c6f1e6d8:new</id>

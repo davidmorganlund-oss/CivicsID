@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-30T11:28:38-07:00</updated>
+  <updated>2026-12-31T11:48:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:04598ddf135a:new</id>
+    <title>New meeting: Board of Commissioners Regular Meeting for Administrative Business (2027-01-05 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
+    <summary>Bonneville County · 2027-01-05 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Acceptance of Agreement Award with USFS for Bonneville County Cooperative Law Enforcement; Authorization of Cancellation of Landfill Fees; Authorization of Addition of Landfill Fees; Discussion Concerning Public Records Requests</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:7c24b288a529:new</id>
     <title>New meeting: City Council Meeting (2027-02-25 18:30)</title>
@@ -26,13 +33,6 @@
     <updated>2026-12-25T12:00:00Z</updated>
     <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
     <summary>Bonneville County · 2027-02-23 10:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:469c3e7c5f55:new</id>
-    <title>New meeting: Board of Commissioners Regular Meeting (2026-12-30 09:00)</title>
-    <updated>2026-12-25T12:00:00Z</updated>
-    <link href="https://www.bonnevillecountyidaho.gov/calendar"/>
-    <summary>Bonneville County · 2026-12-30 09:00 (MT) · Commissioners Hearing Room, Bonneville County Courthouse · On the agenda: Review/Approval of Claims, as needed; PLT-1253 Melaleuca Country Division #2 Final Plat (ACTION ITEM); MGM Condominium Plat (ACTION ITEM); Indigent Services: Executive Session IC 74-206(1)(d) Consider records that are exempt from public disclosure (ACTION ITEM)</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:cbe4614c4921:new</id>

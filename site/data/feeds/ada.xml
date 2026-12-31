@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-30T11:28:38-07:00</updated>
+  <updated>2026-12-31T11:48:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:be84a7719d11:new</id>
+    <title>New meeting: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2027-01-05 09:15)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2027%5C01+January%5C01-05-27_Open_Business_Mtg.pdf&amp;puid=null"/>
+    <summary>Ada County · 2027-01-05 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Development Services; 202601317-A, GEORGE &amp; LINDA MANSFELD; Procurement</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:be84a7719d11:agenda</id>
+    <title>Agenda posted: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2027-01-05 09:15)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2027%5C01+January%5C01-05-27_Open_Business_Mtg.pdf&amp;puid=null"/>
+    <summary>Ada County · 2027-01-05 09:15 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Development Services; 202601317-A, GEORGE &amp; LINDA MANSFELD; Procurement</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:da3f1c279b57:new</id>
+    <title>New meeting: Board of County Commissioners: Open Business Meeting (2027-01-05 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2027%5C01+January%5C01-05-27_Open_Business_Mtg.pdf&amp;puid=null"/>
+    <summary>Ada County · 2027-01-05 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Development Services; 202601317-A, GEORGE &amp; LINDA MANSFELD; Procurement</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:da3f1c279b57:agenda</id>
+    <title>Agenda posted: Board of County Commissioners: Open Business Meeting (2027-01-05 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://apps.adacounty.id.gov/AdaFileBrowse/Home/OpenDocument?papp=BOCCAgendas&amp;doc=%5C2027%5C01+January%5C01-05-27_Open_Business_Mtg.pdf&amp;puid=null"/>
+    <summary>Ada County · 2027-01-05 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Development Services; 202601317-A, GEORGE &amp; LINDA MANSFELD; Procurement</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d91544fa5d9b:new</id>
+    <title>New meeting: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-31 10:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-31 10:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d91544fa5d9b:cancelled</id>
+    <title>Cancelled: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-31 10:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://adacounty.id.gov/commissioners/"/>
+    <summary>Ada County · 2026-12-31 10:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:27c13fecba13:agenda</id>
     <title>Agenda posted: Planning and Zoning Commission (2027-01-04 18:00)</title>

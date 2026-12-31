@@ -4,8 +4,43 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-30T11:28:38-07:00</updated>
+  <updated>2026-12-31T11:48:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:94c43502002f:new</id>
+    <title>New meeting: Board of County Commissioners Meeting (2027-03-01 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.valleycountyid.gov/events/18452/"/>
+    <summary>Valley County · 2027-03-01 09:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:fe3e4240826c:new</id>
+    <title>New meeting: Special City Council Meeting (2027-01-06 08:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2584"/>
+    <summary>City of McCall · 2027-01-06 08:30 (MT) · Hershberger Room, 218 Park Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:fe3e4240826c:agenda</id>
+    <title>Agenda posted: Special City Council Meeting (2027-01-06 08:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_01062027-497?html=true"/>
+    <summary>City of McCall · 2027-01-06 08:30 (MT) · Hershberger Room, 218 Park Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:e8da659bd126:new</id>
+    <title>New meeting: Notice of Council Quorum (2027-01-05 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/Calendar.aspx?EID=2583"/>
+    <summary>City of McCall · 2027-01-05 17:00 (MT) · The Evergreen Hotel</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:e8da659bd126:agenda</id>
+    <title>Agenda posted: Notice of Council Quorum (2027-01-05 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.mccall.id.us/AgendaCenter/ViewFile/Agenda/_01052027-496?html=true"/>
+    <summary>City of McCall · 2027-01-05 17:00 (MT) · The Evergreen Hotel</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:332a7c38f6a0:new</id>
     <title>New meeting: Waterways Committee Meeting (2027-01-12 09:00)</title>
@@ -214,14 +249,14 @@
     <title>New meeting: P&amp;Z Commissioner Meeting (2027-01-14 16:00)</title>
     <updated>2026-12-16T12:00:00Z</updated>
     <link href="https://www.valleycountyid.gov/events/18804/"/>
-    <summary>Valley County · 2027-01-14 16:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade</summary>
+    <summary>Valley County · 2027-01-14 16:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade · On the agenda: PUD 98-1 Tamarack Resort Planned Unit Development - SUB 26-013 Phase 4.1; CUP 21-02 Hamblin Multiple Residences – Extension Request; CUP 22-23 Keller Multiple Residences – Extension Request</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:670577827238:agenda</id>
     <title>Agenda posted: P&amp;Z Commissioner Meeting (2027-01-14 16:00)</title>
     <updated>2026-12-16T12:00:00Z</updated>
     <link href="https://www.valleycountyid.gov/meetingfiles/18804/agendas/ff67d24b8508424d9cb4a4ec4bbba739.pdf"/>
-    <summary>Valley County · 2027-01-14 16:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade</summary>
+    <summary>Valley County · 2027-01-14 16:00 (MT) · Valley County Courthouse, 219 N. Main St., Cascade · On the agenda: PUD 98-1 Tamarack Resort Planned Unit Development - SUB 26-013 Phase 4.1; CUP 21-02 Hamblin Multiple Residences – Extension Request; CUP 22-23 Keller Multiple Residences – Extension Request</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:baec65828cee:new</id>

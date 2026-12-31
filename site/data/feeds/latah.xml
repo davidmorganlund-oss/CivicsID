@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-30T11:28:38-07:00</updated>
+  <updated>2026-12-31T11:48:10-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:99b41a8ea623:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-03-01 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3763/overview"/>
+    <summary>City of Moscow · 2027-03-01 19:00 (PT) · 206 E 3rd St, Council Chambers, Second Floor, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:11d2595ecce6:new</id>
+    <title>New meeting: City Council Workshop - Liaison Assignments (2027-01-11 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4150/overview"/>
+    <summary>City of Moscow · 2027-01-11 17:00 (PT) · Council Chambers, Second Floor, 206 E 3rd St, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:550a4002e112:agenda</id>
+    <title>Agenda posted: City Council Regular Meeting (2027-01-04 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3761/files/agenda/10165"/>
+    <summary>City of Moscow · 2027-01-04 19:00 (PT) · 206 E 3rd St, Council Chambers, Second Floor, Moscow · On the agenda: Mayors Appointments (ACTION ITEM); Presentation of Life-Saving Awards – Anthony Dahlinger; 2027 Council Organization (ACTION ITEM) - Bill Belknap</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:2bc4496a1504:new</id>
     <title>New meeting: Climate Action Working Group Subcommittee Meeting (2027-01-11 18:00)</title>
