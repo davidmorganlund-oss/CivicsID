@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-31T11:48:10-07:00</updated>
+  <updated>2027-01-01T11:53:13-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:e2b63a95ce8d:new</id>
+    <title>New meeting: Public Art Commission (2027-03-02 12:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/6961/overview"/>
+    <summary>City of Twin Falls · 2027-03-02 12:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:e85571bac5a0:new</id>
+    <title>New meeting: Airport Advisory Board (2027-03-02 11:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://twinfallsid.portal.civicclerk.com/event/7136/overview"/>
+    <summary>City of Twin Falls · 2027-03-02 11:30 (MT) · Snake River Room (Terminal), 492 Airport Loop, Twin Falls</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a9e583de3201:new</id>
+    <title>New meeting: Board of County Commissioners (2027-01-05 09:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
+    <summary>Twin Falls County · 2027-01-05 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; minutes; fee increases as per IC 31-870; increases as per IC 31-870</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:a9e583de3201:agenda</id>
+    <title>Agenda posted: Board of County Commissioners (2027-01-05 09:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://twinfallscounty.org/wp-content/uploads/Tuesday-1.5.27.pdf"/>
+    <summary>Twin Falls County · 2027-01-05 09:00 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Consideration of County Assistance applications; minutes; fee increases as per IC 31-870; increases as per IC 31-870</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:fa0cfc127e40:new</id>
     <title>New meeting: City Council Meeting (2027-03-01 17:00)</title>
@@ -61,20 +89,6 @@
     <updated>2026-12-29T12:00:00Z</updated>
     <link href="https://twinfallsid.portal.civicclerk.com/event/6959/files/agenda/14674"/>
     <summary>City of Twin Falls · 2027-01-05 12:00 (MT) · On the agenda: Review of subcommittees and determine next steps; Review proposed resolution language; Art Brochure and Public Art Tour</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:322e21694c94:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-31)</title>
-    <updated>2026-12-29T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/commissioners/agenda/"/>
-    <summary>Twin Falls County · 2026-12-31 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:322e21694c94:agenda</id>
-    <title>Agenda posted: Board of County Commissioners (2026-12-31)</title>
-    <updated>2026-12-29T12:00:00Z</updated>
-    <link href="https://twinfallscounty.org/wp-content/uploads/Thursday-12.31.26.pdf"/>
-    <summary>Twin Falls County · 2026-12-31 (MT) · Twin Falls County Commissioners, 630 Addison Ave W., Twin Falls · On the agenda: Commissioner minutes</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:0dc5d4c3f9b9:new</id>

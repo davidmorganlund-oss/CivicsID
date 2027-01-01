@@ -4,7 +4,7 @@ PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Benewah County
 BEGIN:VEVENT
 UID:d3623d209a30@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270106T010000Z
 DTEND:20270106T020000Z
 SUMMARY:Library Board of Trustees (Plummer Public Library)
@@ -12,37 +12,37 @@ LOCATION:Plummer Public Library
 URL:https://plummer.lili.org/about-us/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
-UID:ae958e4d1841@civicsid
-DTSTAMP:20261231T184810Z
+UID:4e13d0ead21d@civicsid
+DTSTAMP:20270101T185313Z
 DTSTART:20270111T160000Z
 DTEND:20270111T170000Z
 SUMMARY:Commissioners Meeting (Benewah County)
 LOCATION:Commissioners Office 701 W College Ave\, Suite 106 St Maries ID 83
  861
 URL:https://benewahcountyid.gov/mc-events/commissioners-meeting-2/?mc_id=24
- 6
+ 7
 END:VEVENT
 BEGIN:VEVENT
 UID:cf5e8f2bba97@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:City Council Meeting (City of Plummer)
 LOCATION:Plummer City Hall
 URL:https://www.cityofplummer.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:dec2e6458abc@civicsid
-DTSTAMP:20261231T184810Z
+UID:c0cb2e63fb05@civicsid
+DTSTAMP:20270101T185313Z
 DTSTART:20270125T160000Z
 DTEND:20270125T170000Z
 SUMMARY:Commissioners Meeting (Benewah County)
 LOCATION:Commissioners Office 701 W College Ave\, Suite 106 St Maries ID 83
  861
-URL:https://benewahcountyid.gov/mc-events/commissioners-meeting/?mc_id=5
+URL:https://benewahcountyid.gov/mc-events/commissioners-meeting/?mc_id=6
 END:VEVENT
 BEGIN:VEVENT
 UID:857ef8cf3dca@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270203T010000Z
 DTEND:20270203T020000Z
 SUMMARY:Library Board of Trustees (Plummer Public Library)
@@ -50,32 +50,41 @@ LOCATION:Plummer Public Library
 URL:https://plummer.lili.org/about-us/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
-UID:16131f8457e5@civicsid
-DTSTAMP:20261231T184810Z
+UID:7bb154c31196@civicsid
+DTSTAMP:20270101T185313Z
 DTSTART:20270208T160000Z
 DTEND:20270208T170000Z
 SUMMARY:Commissioners Meeting (Benewah County)
 LOCATION:Commissioners Office 701 W College Ave\, Suite 106 St Maries ID 83
  861
 URL:https://benewahcountyid.gov/mc-events/commissioners-meeting-2/?mc_id=24
- 6
+ 7
 END:VEVENT
 BEGIN:VEVENT
 UID:e9ea9f2e3c77@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:City Council Meeting (City of Plummer)
 LOCATION:Plummer City Hall
 URL:https://www.cityofplummer.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:9840a526be84@civicsid
-DTSTAMP:20261231T184810Z
+UID:e974d4fde699@civicsid
+DTSTAMP:20270101T185313Z
 DTSTART:20270222T160000Z
 DTEND:20270222T170000Z
 SUMMARY:Commissioners Meeting (Benewah County)
 LOCATION:Commissioners Office 701 W College Ave\, Suite 106 St Maries ID 83
  861
-URL:https://benewahcountyid.gov/mc-events/commissioners-meeting/?mc_id=5
+URL:https://benewahcountyid.gov/mc-events/commissioners-meeting/?mc_id=6
+END:VEVENT
+BEGIN:VEVENT
+UID:906811221020@civicsid
+DTSTAMP:20270101T185313Z
+DTSTART:20270303T010000Z
+DTEND:20270303T020000Z
+SUMMARY:Library Board of Trustees (Plummer Public Library)
+LOCATION:Plummer Public Library
+URL:https://plummer.lili.org/about-us/board-of-trustees/
 END:VEVENT
 END:VCALENDAR

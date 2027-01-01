@@ -4,7 +4,34 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-31T11:48:10-07:00</updated>
+  <updated>2027-01-01T11:53:13-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicsid.org,2026:0baf7e8ca133:new</id>
+    <title>New meeting: Regular City Council Meeting (2027-01-05 19:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.burleyidaho.org/AgendaCenter"/>
+    <summary>City of Burley · 2027-01-05 19:00 (MT) · Burley City Hall, 1401 Overland Avenue · On the agenda: DISCUSSION: Presentation on Kratom Erin Bingham State Representative, Bonneville County; Approval of Life Flight Lease Agreement with the City of Burley and allow the Mayor to sign Brett Boyer City Administrator; Approval of Resolution 01-27 for the Filing of Judicial Petition for Wastewater System Improvements Stephanie J. Bonney MSBT Law</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:0baf7e8ca133:agenda</id>
+    <title>Agenda posted: Regular City Council Meeting (2027-01-05 19:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.burleyidaho.org/AgendaCenter/ViewFile/Agenda/_01052027-504"/>
+    <summary>City of Burley · 2027-01-05 19:00 (MT) · Burley City Hall, 1401 Overland Avenue · On the agenda: DISCUSSION: Presentation on Kratom Erin Bingham State Representative, Bonneville County; Approval of Life Flight Lease Agreement with the City of Burley and allow the Mayor to sign Brett Boyer City Administrator; Approval of Resolution 01-27 for the Filing of Judicial Petition for Wastewater System Improvements Stephanie J. Bonney MSBT Law</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:faa7a53e3cd1:new</id>
+    <title>New meeting: BoCC Regularly Scheduled Meeting (2027-01-04 09:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.cassia.gov/events/101382/"/>
+    <summary>Cassia County · 2027-01-04 09:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:faa7a53e3cd1:agenda</id>
+    <title>Agenda posted: BoCC Regularly Scheduled Meeting (2027-01-04 09:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.cassia.gov/meetingfiles/101382/agendas/d58f7630e7c3462bb8e0fb123b4a9ece.pdf"/>
+    <summary>Cassia County · 2027-01-04 09:00 (MT)</summary>
+  </entry>
 </feed>

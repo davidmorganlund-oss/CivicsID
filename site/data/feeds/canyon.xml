@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-31T11:48:10-07:00</updated>
+  <updated>2027-01-01T11:53:13-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:8acbbb17600c:new</id>
+    <title>New meeting: Board of County Commissioners (2027-01-21 13:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2027-01-21"/>
+    <summary>Canyon County · 2027-01-21 13:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Public hearing to consider a comprehensive plan map amendment and conditional rezone request by Weeks Investments, LLC and Blome Family…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:52dae7c2b16d:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-04 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://caldwellid.portal.civicclerk.com/event/1017/files/agenda/6326"/>
+    <summary>City of Caldwell · 2027-01-04 18:00 (MT) · Caldwell City Hall Council Chambers, 205 S 6th Ave, Caldwell · On the agenda: Provided by Jim Porter; Proclamation: Stalking Awareness Month; Action Item: Consider the Administrative Appeal filed by Security Services, LLC</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3144a9842cf3:new</id>
+    <title>New meeting: City Council - Regular Meeting (2027-01-04 17:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://nampa.primegov.com/public/portal"/>
+    <summary>City of Nampa · 2027-01-04 17:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:3144a9842cf3:agenda</id>
+    <title>Agenda posted: City Council - Regular Meeting (2027-01-04 17:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://nampa.primegov.com/Portal/Meeting?meetingTemplateId=10454"/>
+    <summary>City of Nampa · 2027-01-04 17:00 (MT)</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:da46610b2b13:new</id>
     <title>New meeting: City Council Meeting (2027-03-01 18:00)</title>
@@ -61,13 +89,6 @@
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2027-01-01"/>
     <summary>Canyon County · 2027-01-01 08:00 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Commissioners' Office Closed in Observance of the New Year</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:6a82dffc4c83:new</id>
-    <title>New meeting: Board of County Commissioners (2026-12-31 09:30)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://agenda.canyoncounty.id.gov/Agenda/Index?date=2026-12-31"/>
-    <summary>Canyon County · 2026-12-31 09:30 (MT) · County Courthouse, 1115 Albany Street, Caldwell · On the agenda: Meeting with County Attorneys for a Legal Staff Update and to Consider Action Items; Meeting to Consider Matters Related to County Assistance; Meeting with DSD for General Business and to Consider an Action Item</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:f1ed88a29487:new</id>

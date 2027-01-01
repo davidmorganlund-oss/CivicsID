@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-31T11:48:10-07:00</updated>
+  <updated>2027-01-01T11:53:13-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:1ae1190d2d67:new</id>
+    <title>New meeting: City Council Meeting (2027-03-02 19:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.staridaho.org/Calendar.aspx?EID=346"/>
+    <summary>City of Star · 2027-03-02 19:00 (MT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:bf1a1b97238e:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/55/overview"/>
+    <summary>City of Meridian · 2027-03-02 18:00 (MT) · Meridian City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:b392148aa51f:new</id>
+    <title>New meeting: City Council Work Session (2027-03-02 16:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/108/overview"/>
+    <summary>City of Meridian · 2027-03-02 16:30 (MT) · Meridian City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:e0943a7d1964:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-03-02 15:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://meridianid.portal.civicclerk.com/event/299/overview"/>
+    <summary>City of Meridian · 2027-03-02 15:00 (MT) · 33 E. Broadway Ave., Meridian</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:6af835f80646:new</id>
+    <title>New meeting: Planning and Zoning Commission (2027-03-01 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-03-01 18:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:c6241f57d434:new</id>
+    <title>New meeting: Planning and Zoning Commission Work Session (2027-03-01 17:45)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-03-01 17:45 (MT) · City Hall - 3rd Floor Tablerock Room, 150 N. Capitol Blvd</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:c80e204d7b07:new</id>
+    <title>New meeting: Hearing Examiner (2027-03-01 15:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://pub-cityofboise.escribemeetings.com/"/>
+    <summary>City of Boise · 2027-03-01 15:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:be84a7719d11:new</id>
     <title>New meeting: Board of County Commissioners: Emergency Medical Services District Open Business Meeting (2027-01-05 09:15)</title>
@@ -35,20 +84,6 @@
     <summary>Ada County · 2027-01-05 09:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise · On the agenda: Development Services; 202601317-A, GEORGE &amp; LINDA MANSFELD; Procurement</summary>
   </entry>
   <entry>
-    <id>tag:civicsid.org,2026:d91544fa5d9b:new</id>
-    <title>New meeting: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-31 10:00)</title>
-    <updated>2026-12-31T12:00:00Z</updated>
-    <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-31 10:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:d91544fa5d9b:cancelled</id>
-    <title>Cancelled: Board of County Commissioners: Legal Staff/Executive Session (Idaho Code § 74-206 (1))CANCELLED (2026-12-31 10:00)</title>
-    <updated>2026-12-31T12:00:00Z</updated>
-    <link href="https://adacounty.id.gov/commissioners/"/>
-    <summary>Ada County · 2026-12-31 10:00 (MT) · Commissioners' Conference Room 3255, Ada County Courthouse, 200 W. Front St, Boise</summary>
-  </entry>
-  <entry>
     <id>tag:civicsid.org,2026:27c13fecba13:agenda</id>
     <title>Agenda posted: Planning and Zoning Commission (2027-01-04 18:00)</title>
     <updated>2026-12-29T12:00:00Z</updated>
@@ -60,7 +95,7 @@
     <title>Agenda posted: Planning and Zoning Commission Work Session (2027-01-04 17:45)</title>
     <updated>2026-12-29T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/Meeting.aspx?Id=8ccd3601-18cc-402e-932b-3607903d13b6&amp;Agenda=Agenda&amp;lang=English"/>
-    <summary>City of Boise · 2027-01-04 17:45 (MT) · City Hall - 3rd Floor Tablerock Room, 150 N. Capitol Blvd</summary>
+    <summary>City of Boise · 2027-01-04 17:45 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
   </entry>
   <entry>
     <id>tag:civicsid.org,2026:19ec27f7979c:agenda</id>
@@ -432,12 +467,5 @@
     <updated>2026-12-04T12:00:00Z</updated>
     <link href="https://pub-cityofboise.escribemeetings.com/"/>
     <summary>City of Boise · 2027-02-01 15:00 (MT) · City Hall - Maryanne Jordan City Council Chambers, 150 N. Capitol Blvd</summary>
-  </entry>
-  <entry>
-    <id>tag:civicsid.org,2026:7271b1197296:new</id>
-    <title>New meeting: Development Impact Fee Advisory Committee (2027-01-13 12:00)</title>
-    <updated>2026-12-01T12:00:00Z</updated>
-    <link href="https://pub-cityofboise.escribemeetings.com/"/>
-    <summary>City of Boise · 2027-01-13 12:00 (MT) · Boise Depot Meeting Station, 2603 W. Eastover Terrace</summary>
   </entry>
 </feed>

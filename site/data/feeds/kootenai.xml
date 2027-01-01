@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-31T11:48:10-07:00</updated>
+  <updated>2027-01-01T11:53:13-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:1d711843f5b1:new</id>
+    <title>New meeting: City Council Meeting (2027-03-02 17:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.postfalls.gov/Calendar.aspx?EID=1436"/>
+    <summary>City of Post Falls · 2027-03-02 17:00 (PT) · City Council Chambers, 408 N. Spokane Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:cbb2d5ae363b:new</id>
+    <title>New meeting: BOCC: Business Meeting (2027-03-02 14:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5291"/>
+    <summary>Kootenai County · 2027-03-02 14:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:0a0ae8b92d4b:new</id>
+    <title>New meeting: BOCC: Status Update (2027-03-02 10:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/Calendar.aspx?EID=5343"/>
+    <summary>Kootenai County · 2027-03-02 10:00 (PT) · 451 N Government Way</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:81dcaff8bf38:agenda</id>
+    <title>Agenda posted: BOCC: Business Meeting (2027-01-05 14:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_01052027-6217"/>
+    <summary>Kootenai County · 2027-01-05 14:00 (PT) · 451 N Government Way · On the agenda: Grant Application / Funding for Runway 2/20 Pavement Maintenance / Federal Aviation Administration (FAA) $594,480 / Cash Match Fund 30…; Airport Work Order 26-011 / Ardurra Group Inc. / Airport (Action) Kim Stevenson; Board Approval Request: Smart Lockers / Sheriff - Jail (Action) Lt. Wagar</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:10e2f1cae930:agenda</id>
+    <title>Agenda posted: BOCC: Solid Waste (2027-01-05 11:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.kcgov.us/AgendaCenter/ViewFile/Agenda/_01052027-6215"/>
+    <summary>Kootenai County · 2027-01-05 11:00 (PT) · 451 N Government Way · On the agenda: Projects; Landfill Closure Turf and Interim Top Cap Project; Wolf Lodge Property ± Future Rural Garbage Collection Site</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:63162a81e390:new</id>
+    <title>New meeting: Planning and Zoning Commission Meeting (2027-01-04 17:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://meetings.boardbook.org/Public/Agenda/2366?meeting=784429"/>
+    <summary>City of Hayden · 2027-01-04 17:30 (PT) · Hayden City Hall Council Chambers, 8930 N. Government Way · On the agenda: Public hearing: PZE-26-0027 Hayden Canyon 3rd Addition ACTION ITEM - this public hearing is for the next phase of the Hayden Canyon Final…</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:b31be50e57b8:new</id>
     <title>New meeting: BOE: Board of Equalization (2027-02-09 11:10)</title>

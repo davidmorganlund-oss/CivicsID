@@ -4,7 +4,7 @@ PRODID:-//CivicsID//Public meetings//EN
 X-WR-CALNAME:CivicsID Idaho County
 BEGIN:VEVENT
 UID:7b98141c0a2e@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:City Council Meeting (City of Grangeville)
@@ -13,7 +13,7 @@ URL:https://grangeville.us/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:9f19d99ed7bb@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270105T170000Z
 DTEND:20270105T180000Z
 SUMMARY:Idaho County Commissioners (Idaho County)
@@ -23,7 +23,7 @@ URL:https://idahocounty.org/planb/commissioners/meeting-agendas-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:64923f64c47d@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270112T170000Z
 DTEND:20270112T180000Z
 SUMMARY:Idaho County Commissioners (Idaho County)
@@ -33,7 +33,7 @@ URL:https://idahocounty.org/planb/commissioners/meeting-agendas-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:451a94d170a2@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270119T170000Z
 DTEND:20270119T180000Z
 SUMMARY:Idaho County Commissioners (Idaho County)
@@ -43,7 +43,7 @@ URL:https://idahocounty.org/planb/commissioners/meeting-agendas-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:67913ff64806@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council Meeting (City of Grangeville)
@@ -52,7 +52,7 @@ URL:https://grangeville.us/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:31c5e2208baa@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270126T170000Z
 DTEND:20270126T180000Z
 SUMMARY:Idaho County Commissioners (Idaho County)
@@ -62,7 +62,7 @@ URL:https://idahocounty.org/planb/commissioners/meeting-agendas-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:18a897f015d4@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:Planning and Zoning Commission (City of Grangeville)
@@ -71,7 +71,7 @@ URL:https://grangeville.us/city-council-agendas/planning-zoning-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:c24c538bd2e1@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:City Council Meeting (City of Grangeville)
@@ -80,7 +80,7 @@ URL:https://grangeville.us/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:b4b2b1baca8d@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270202T170000Z
 DTEND:20270202T180000Z
 SUMMARY:Idaho County Commissioners (Idaho County)
@@ -90,7 +90,7 @@ URL:https://idahocounty.org/planb/commissioners/meeting-agendas-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:ccaefd4667c3@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270209T170000Z
 DTEND:20270209T180000Z
 SUMMARY:Idaho County Commissioners (Idaho County)
@@ -100,7 +100,7 @@ URL:https://idahocounty.org/planb/commissioners/meeting-agendas-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:0d5912152961@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270216T170000Z
 DTEND:20270216T180000Z
 SUMMARY:Idaho County Commissioners (Idaho County)
@@ -110,7 +110,7 @@ URL:https://idahocounty.org/planb/commissioners/meeting-agendas-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:dff2cd911ba2@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:City Council Meeting (City of Grangeville)
@@ -119,7 +119,7 @@ URL:https://grangeville.us/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:c2d50bd1bb2e@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270223T170000Z
 DTEND:20270223T180000Z
 SUMMARY:Idaho County Commissioners (Idaho County)
@@ -129,7 +129,7 @@ URL:https://idahocounty.org/planb/commissioners/meeting-agendas-and-minutes
 END:VEVENT
 BEGIN:VEVENT
 UID:47520ebd04cd@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270224T020000Z
 DTEND:20270224T030000Z
 SUMMARY:Planning and Zoning Commission (City of Grangeville)
@@ -138,11 +138,21 @@ URL:https://grangeville.us/city-council-agendas/planning-zoning-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:7a829781cba6@civicsid
-DTSTAMP:20261231T184810Z
+DTSTAMP:20270101T185313Z
 DTSTART:20270302T020000Z
 DTEND:20270302T030000Z
 SUMMARY:City Council Meeting (City of Grangeville)
 LOCATION:Grangeville City Hall\, 225 W. North Street
 URL:https://grangeville.us/city-council-agendas/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca4281eaf78d@civicsid
+DTSTAMP:20270101T185313Z
+DTSTART:20270302T170000Z
+DTEND:20270302T180000Z
+SUMMARY:Idaho County Commissioners (Idaho County)
+LOCATION:Idaho County Courthouse\, 320 West Main Street\, Grangeville
+URL:https://idahocounty.org/planb/commissioners/meeting-agendas-and-minutes
+ /
 END:VEVENT
 END:VCALENDAR

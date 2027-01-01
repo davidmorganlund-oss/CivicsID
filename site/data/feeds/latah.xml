@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsID</subtitle>
   <id>https://civicsid.org/</id>
   <link href="https://civicsid.org/"/>
-  <updated>2026-12-31T11:48:10-07:00</updated>
+  <updated>2027-01-01T11:53:13-07:00</updated>
   <author><name>CivicsID (BarNone)</name></author>
+  <entry>
+    <id>tag:civicsid.org,2026:7c52ad9c7d61:new</id>
+    <title>New meeting: Moscow Tree Commission (2027-03-02 17:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3847/overview"/>
+    <summary>City of Moscow · 2027-03-02 17:00 (PT) · 206 E Third</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:8c64bf96a47b:new</id>
+    <title>New meeting: Farmers Market Commission Regular Meeting (2027-03-02 16:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/4102/overview"/>
+    <summary>City of Moscow · 2027-03-02 16:00 (PT) · Council Chambers, Second Floor, 206 E 3rd St, Moscow</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:8bcbc678fd57:agenda</id>
+    <title>Agenda posted: Fair &amp; Affordable Housing Commission Regular Meeting (2027-01-07 17:15)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3789/files/agenda/10172"/>
+    <summary>City of Moscow · 2027-01-07 17:15 (PT) · Council Chambers, 206 E Third Street, Moscow · On the agenda: Election of Officers for 2027</summary>
+  </entry>
+  <entry>
+    <id>tag:civicsid.org,2026:d846b1448aed:agenda</id>
+    <title>Agenda posted: Moscow Tree Commission Regular Meeting (2027-01-05 17:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://moscowid.portal.civicclerk.com/event/3845/files/agenda/10170"/>
+    <summary>City of Moscow · 2027-01-05 17:00 (PT) · Mayor's Conference Room, 206 E Third St, Moscow</summary>
+  </entry>
   <entry>
     <id>tag:civicsid.org,2026:99b41a8ea623:new</id>
     <title>New meeting: City Council Regular Meeting (2027-03-01 19:00)</title>
